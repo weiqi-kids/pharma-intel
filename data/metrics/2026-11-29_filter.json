@@ -1,0 +1,16 @@
+{
+  "total_raw": 382,
+  "dup_title": 239,
+  "no_date": 0,
+  "too_old": 93,
+  "gate1_fail": 14,
+  "gate2_fail": 16,
+  "passed": 20,
+  "gate2_samples": [
+    "News by CNBC TV18 on TradingView, 2026-11-28 — cnbctv:b379d3f2b094b:0 - TradingView",
+    "TCI Co., Ltd. Introduces Jellie Platform at SupplySide Global and Cosmoprof Asia 2026 - www.marketsc",
+    "Lonza Group AG (LONN.VI) Seasonal returns chart - Yahoo Finance UK",
+    "Johnson & Johnson, EXL, Dover Make Procurement Appointments - Procurement Magazine",
+    "Felipe Reyes and Johnson & Johnson share a day at the Physical Activity Program for Seniors - Real M"
+  ]
+}
