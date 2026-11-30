@@ -1,0 +1,260 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T21:01:57.790951Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "novartis-2026-11-30-022",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Novartis vs AstraZeneca: growth, value, and profitability compared - Investing.com",
+      "companies": [
+        "novartis",
+        "astrazeneca"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUd3d0U5R0FKa2g1MDhNZHY2TTBINlFZYnR5Yk02b0wwaGViTllNTE4wQnBGUDhIZ0g3TV9SWkZfVTNPejJtREdtQ3NvU2VXdTJZLWFsZV9KQ0lQT2FkWU5hMkNCYXhVWnZwTnJWM1RZc055UEVhdExYLXVKWG5kZnlyYmppTk5HV2U5Z2lsRWtMeUU0eXZLMUNlbkNtUmoxZjBzM2VWM0ZUbS01d2NINVN4dzI2N2I1QkNWTXVZbFJSM1E?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "mckesson-2026-11-30-032",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Key facts: McKesson Corporation's shares rose 2.6% after it raised its fiscal 2026 profit forecast, now expecting adjusted earnings per share between $38.05 and $38.55, surpassing previous estimates. - TradingView",
+      "companies": [
+        "mckesson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQZ0xQcGpQN0ZkQlg0XzFQS2FWdEhhVVFzSk1LS2FLMUZ5OGhGdHZyam5KUXh0Z2x5SFpYRE1NWWVMRHJaZ2dQU0RHSmhqMlZhOEtxV3phTWlnMThDX3Y2U0tpZS0yblpfOER4NGIyaDNidjFqMlJaeWJSU0NTdk5HYjAtNE1RYUFKalNDREJ3RFpWR0IwcE0yZlVDRG5MNFFqbjdNdEJXRjV0c0Nsc2p5TFV5TFlGRkd4Tmk0VHo1Z25ibk02bUROenFqb0Vmbm5xQ0x2QUVrLWR6OHpGUDBIZVpYcUhrN1B6WDlvLXp4NEtZN3F2bjl3WDNrY2wwM1FkRXFzSEVlX0wtcVJmRmdVT1NKZlVWcGw4cDBJS3ZPY3lLOGpYd3dKRlRZYlhQamJqX1d3MmNjUUQ5dDVVVkJKUEdaY21LWjI0ZkJKdHZHRHZuQnJSMTlieW43WUtPazAtN1ZZUk96QlFHTlBOd2xF?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "jnj-2026-11-30-010",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "How Johnson & Johnson Stacks Up Against Eli Lilly And Merck, And The Rest Of The Pharmaceuticals Sector. - Benzinga",
+      "companies": [
+        "jnj",
+        "merck",
+        "eli_lilly"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcHN2OG02RDNwdjN4VjVya1lXSnJ1bkFfY01DVlNNMDdVYWhkaFM5MzFoX2w3ZXNBRlJvYmZSeFVmSEFYallQTGdabVhYNXNnZ1VJOFhVNlgxTkZpNmZpaHBTNGN4dUtyWkJqbjJFSVoyS21LaXRWbWFUY0h5TmY1bUlnNFZCZ0NiVDBhX0tGSUltYTBsaGJlM2puWG92OVdualhlb29TaWs2VmcwRUhDN0hmaHMtZm5pdFo4MThiYUswaWE0UG9lcFJ2M0ZvVmFWalRyWGNENllnRW5EcHc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "sanofi-2026-11-30-031",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Sanofi’s One-Company Bet Tops Lilly’s Acquisition Spree - AIM Media House",
+      "companies": [
+        "sanofi",
+        "eli_lilly"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHBQc3BHX3dESGlDX0VhVnZ2dExQZ2Uxa2d1NERkMWRhcEtpLThaTmxWNmRHamZpbkNiSFdvQmg3VS1pX2JjRVhKN25uZXJzblcwb25DYVc5am5sM3hrN1NLTnZZazdkUGFxNF8xSGFIYlRBXzhDaHFtUUxJVWg1Szl4LXJEeVhyNFl3S1ByWlVJUlE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "novo_nordisk-2026-11-30-028",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Scotiabank initiates coverage of Novo Nordisk at Sector Outperform - TradingView",
+      "companies": [
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjFoTnRUeG9pQ2tmVlZ3SU0tSThoSXJWM2ZfVG51UXZxWV96azVBUW5ldURoVU9FcjlyeTF0b1F2Yl8yQjM1NVByS2JMZEdzeFVKamwzX0V5UGJEbDg1Sk9TTFpoUEdMeXlxUHNIeFdiUzJobXdpWVJQdmU0SkFDMlp0cDJ2T0tDT3dWVFdsSEx1NWZKTW9HY0ZlYzdaRE1WUVpaSURQSlNYWlQ1OG8zUl9MS0t4ZmVwTGIwc2xvS09lRWlFMU9r?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 38,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 44,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.01,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "glp1_obesity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 51,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 40,
+      "negative": 6
+    },
+    "top_companies": [
+      {
+        "id": "jnj",
+        "count": 11
+      },
+      {
+        "id": "astrazeneca",
+        "count": 9
+      },
+      {
+        "id": "novo_nordisk",
+        "count": 5
+      },
+      {
+        "id": "teva",
+        "count": 3
+      },
+      {
+        "id": "merck",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 44
+      },
+      {
+        "id": "drug_approval",
+        "count": 38
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "glp1_obesity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 366,
+    "dup_title": 200,
+    "too_old": 80,
+    "gate1_blocked": 12,
+    "gate2_blocked": 10,
+    "passed": 64,
+    "pass_rate": "38.6%",
+    "gate2_block_rate": "6.0%",
+    "gate2_samples": [
+      "Lonza Group AG (LONN.VI) Seasonal returns chart - Yahoo Finance UK",
+      "Johnson & Johnson’s Bispecific Antibody Meets Phase2B Goal in AD - The Dermatology Digest",
+      "📸: Jaguars 2026 Sight for Kids Spooktacular - Jacksonville Jaguars",
+      "Johnson & Johnson’s JNJ-7528 Meets Phase 2B Goal in Atopic Dermatitis - Securities.io",
+      "FDA Grants Priority Review to AstraZeneca’s Orpathys-Tagrisso Filing - Securities.io"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 51 則事件，焦點為J&J、AZ、Novo相關動態：「Novartis vs AstraZeneca: growth, value, and profitability...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Novartis vs AstraZeneca: growth, value, and profitability compared - Investin...（藥物核准、法說會）",
+        "level": "red"
+      },
+      {
+        "text": "Key facts: McKesson Corporation's shares rose 2.6% after it raised its fiscal...（法說會、產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

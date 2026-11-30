@@ -1,0 +1,16 @@
+{
+  "total_raw": 366,
+  "dup_title": 200,
+  "no_date": 0,
+  "too_old": 80,
+  "gate1_fail": 12,
+  "gate2_fail": 10,
+  "passed": 64,
+  "gate2_samples": [
+    "Lonza Group AG (LONN.VI) Seasonal returns chart - Yahoo Finance UK",
+    "Johnson & Johnson’s Bispecific Antibody Meets Phase2B Goal in AD - The Dermatology Digest",
+    "📸: Jaguars 2026 Sight for Kids Spooktacular - Jacksonville Jaguars",
+    "Johnson & Johnson’s JNJ-7528 Meets Phase 2B Goal in Atopic Dermatitis - Securities.io",
+    "FDA Grants Priority Review to AstraZeneca’s Orpathys-Tagrisso Filing - Securities.io"
+  ]
+}
