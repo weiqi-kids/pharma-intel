@@ -1,0 +1,16 @@
+{
+  "total_raw": 420,
+  "dup_title": 179,
+  "no_date": 0,
+  "too_old": 95,
+  "gate1_fail": 12,
+  "gate2_fail": 18,
+  "passed": 116,
+  "gate2_samples": [
+    "News by CNBC TV18 on TradingView, 2026-11-28 — cnbctv:b379d3f2b094b:0 - TradingView",
+    "Top Gainers & Losers Today, December 1, 2026 at 12:00 PM IST - HDFC Sky",
+    "Roche wins FDA EUA for first point-of-care test for syphilis - BioWorld News",
+    "Roche Holding AG (RHOA.SG) Seasonal returns chart - Yahoo Finance UK",
+    "REG - AstraZeneca PLC - Admission of Further Securities to Trading - TradingView"
+  ]
+}
