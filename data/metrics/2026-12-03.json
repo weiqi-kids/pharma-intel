@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-03",
+  "total_events": 19,
+  "by_company": {
+    "jnj": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "merck": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "novo_nordisk": {
+      "count": 10,
+      "sentiment_avg": 0.03
+    },
+    "pfizer": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "drug_approval": {
+      "count": 16,
+      "sentiment_avg": 0.05
+    },
+    "industry_general": {
+      "count": 11,
+      "sentiment_avg": 0.05
+    },
+    "glp1_obesity": {
+      "count": 9,
+      "sentiment_avg": 0.03
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

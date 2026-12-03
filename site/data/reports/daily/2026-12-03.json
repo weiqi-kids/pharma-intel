@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T10:02:44.917513Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "jnj-2026-12-03-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Johnson & Johnson to invest additional $850 million in US manufacturing, R&D - Today's Medical Developments",
+      "companies": [
+        "jnj"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGoxYktqZ3N3SzJsY2VLVXhSeDRCbkpsTERyY3BTUWNwUnp0WEVwbW9yNVRHVVh5a1lYNUliekxrZ19wT1I2c01pZjRrUkk4aXIxR1hvUm1yWEcyNkc0RkNjc3F5MXJYTmNQN1V3VEdoWG1lTVBtSHMxeXltelNfY1pQNVRNYlhiTVVSTjRyQ1BhWlNtMkZpdjdRTzhNcHR2SWdZUUhOMkVWdDZMOWZkQnBiYlc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "merck-2026-12-03-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Merck & Co. Outlines Growth Plans for WINREVAIR, Cholesterol Drug and HIV Pipeline - Yahoo Finance",
+      "companies": [
+        "merck"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVdybGtaSE1qS0RxQ3h6SFZQRzBqOWkwS3VnbkRzdTdxdTBlV3lyNGFuRUZvQWlNMlk2TmFyX2x3VjR2c01mdWJDX1ZMMzdEZ2hmNjJta3dCQUl6X3hheWhXYnV1MXc1ZVE5VmQ1eGhPSXFTc1QxaHNveGdTT2xMSldVUnlHa1AxYUNMUzRPZ2VydFRnM3c?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "merck-2026-12-03-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Merck & Co., Inc. (NYSE:MRK) Stock Sale Reported by Rep. William R. Keating - MarketBeat",
+      "companies": [
+        "merck"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXFjTFNoOGJWYTY5c0NVQy1JNHU1WWl2VkVIME55T3lBUndGTEhXdnl3MFoyQV9WU1JtYmtlZWVyY3lvSVRjOWsyWjg4T0laS3RSRGhsTmhVS2hHbHQzbGl6SUltZzZsODVxLXhfOGxjUkxQMVNXN3c3Y2poTXN4UkZsRzZ4UnJRRTlVYlJwalczNEdTZ0RkWmtvOENvQlhZdWMwLTZVdWw4VURBcDNmdmFBMWI2T2VFTFNFRzYyaFVjUVV6NXlpeg?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "novo_nordisk-2026-12-03-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "British drug-cost watchdog recommends use of Novo's Wegovy for liver disease - Reuters",
+      "companies": [
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "glp1_obesity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcWlFSVpvczVMSGtBV2NqVTdjdGdKNFJzWmtyQWQwRy1fczlEUUFrakF0R3pfWnl1WGFCblctaWRzTDJrQmwxeENUU0VjTjJFbWFXaGNiM0FTNUlKeFFaSkFBTk5MLXpOaEhaNGs2alI5bS1tZ0JZcUVnZmtDTUU1R2U4aFM4MzFCZi04ZmZtMC1XYVJGUzJIUHV1ODI1OXZmWGEtVkdHN3h6aURhVG82cG9KanczblpkN3VWVEg4WUduclRySWJOUnJCNDZrd0RUZnMzczhhMA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "novo_nordisk-2026-12-03-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Novo Nordisk Gets U.S. Approval For Higher Dose Ozempic Pill to Treat Diabetes - WSJ",
+      "companies": [
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "glp1_obesity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlEtaTB5a2tUam83S1FnNmJYVXlaUUFKRzB2RFBtdDVNUVh1UkppUFBIck9GTXFoQWVtclgwQXhvV0VLSW91a1hacDVLRGtGWjRWQ1V5YzEyT3V6UkVmcGowUzdKSXhWOUdiRGpNUE5yamNMRW5UTHZZamN6TGhHdElucHREa3NHZEtRbW96WjhrSlQwTjROcEVnRlluYU1XcEVBMFZQSlcxYkl0eG1OdHlUY3h1MDZCNEJhbw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "glp1_obesity": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 19,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 17,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "novo_nordisk",
+        "count": 10
+      },
+      {
+        "id": "merck",
+        "count": 2
+      },
+      {
+        "id": "pfizer",
+        "count": 2
+      },
+      {
+        "id": "jnj",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "drug_approval",
+        "count": 16
+      },
+      {
+        "id": "industry_general",
+        "count": 11
+      },
+      {
+        "id": "glp1_obesity",
+        "count": 9
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 367,
+    "dup_title": 181,
+    "too_old": 67,
+    "gate1_blocked": 14,
+    "gate2_blocked": 21,
+    "passed": 84,
+    "pass_rate": "45.2%",
+    "gate2_block_rate": "11.3%",
+    "gate2_samples": [
+      "News by CNBC TV18 on TradingView, 2026-11-28 — cnbctv:b379d3f2b094b:0 - TradingView",
+      "Lonza Group Closes CHF2 Billion Capsules & Health Ingredients Unit Sale - marketscreener.com",
+      "Lonza Group AG (LO3A.F) Seasonal returns chart - Yahoo Finance UK",
+      "Lonza Completes Divestment of Capsules & Health Ingredients Business to Lone Star Funds - TradingVie",
+      "Pfizer sells North Carolina property for $46 million to Italian company planning 200-job facility - "
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 19 則事件，焦點為Novo、Merck、輝瑞相關動態：「Johnson & Johnson to invest additional $850 million in US...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Johnson & Johnson to invest additional $850 million in US manufacturing, R&D ...（藥物核准、產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Merck & Co. Outlines Growth Plans for WINREVAIR, Cholesterol Drug and HIV Pip...（藥物核准、產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
