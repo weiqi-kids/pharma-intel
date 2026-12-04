@@ -1,5 +1,629 @@
 [
   {
+    "id": "teva-2026-12-04-001",
+    "date": "2026-12-04",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New Medicine Launch Plans Might Change The Case For Investing In Teva (TEVA) - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOGVDU3hNS3RmaTQ3Y3phWTBwc0s5S0FSRnB2bm80VlQzcEhyLV9haWluQVhGZVJFcTREWGY3ZlBiMXlzLVpSbVZ3cXNaRDhCdFY5VFZETm1tN0FEdW1BRnJfYW0xcHhoRGhTdXpZb2",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOGVDU3hNS3RmaTQ3Y3phWTBwc0s5S0FSRnB2bm80VlQzcEhyLV9haWluQVhGZVJFcTREWGY3ZlBiMXlzLVpSbVZ3cXNaRDhCdFY5VFZETm1tN0FEdW1BRnJfYW0xcHhoRGhTdXpZb2xISE9pc2xrREJ4QVhXNUtfSFNHTGd0YWV5Z1hIc0NtamZmT19HWk8ybG9rZzh4NEJBWDhmZE5JZklzem0zMlYwWi1iQ25zQ1hLR2hqaVBhV1IzRmtnY1VIVlN1bDB2MEN0UFNxN2p5Z0hNOTVHbGRhT0xkTUlBT214ZldGM0N3RGZ6QjhkR1MtT1FB0gH6AUFVX3lxTFA4ZUNTeE1LdGZpNDdjemFZMHBzSzlLQVJGcHZubzRWVDNwSHItX2FpaW5BWEZlUkVxNERYZjdmUGIxeXMtWlJtVndxc1pEOEJ0VjlUVkRObW03QUR1bUFGcl9hbTFweGhEaFN1ellvbEhIT2lzbGtEQnhBWFc1S19IU0dMZ3RhZXlnWEhzQ21qZmZPX0daTzJsb2tnOHg0QkFYOGZkTklmSXN6bTMyVjBaLWJDbnNDWEtHaGppUGFXUjNGa2djVUhWU3VsMHYwQ3RQU3E3anlnSE05NUdsZGFPTGRNSUFPbXhmV0YzQ3dEZnpCOGRHUy1PUUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dr_reddy-2026-12-04-002",
+    "date": "2026-12-04",
+    "companies": [
+      "dr_reddy"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Dr. Reddy's Laboratories falls Friday, outperforms competitors - MarketWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOQkdjcTcyNTRVaDNyaXA4dC1TbjJIbmhDWmhwUEdDY2Ryek5oU0x1bzN0ZGVERmF1Y0dCYlBRbjViVXRCdkVqaTdRekJNMWtwazgzcU54bXdIQ2o2OTQxeHNGZTBIcUM2WnF5bVNobU",
+    "sources": [
+      {
+        "name": "dr_reddy",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQkdjcTcyNTRVaDNyaXA4dC1TbjJIbmhDWmhwUEdDY2Ryek5oU0x1bzN0ZGVERmF1Y0dCYlBRbjViVXRCdkVqaTdRekJNMWtwazgzcU54bXdIQ2o2OTQxeHNGZTBIcUM2WnF5bVNobUpPLXpiLU81dE5NQlVKcGJwQ3IxZmotNUtqS0d6bmljVU1PUG8zeFNEbERLc0x0dEFUd0ZKVHhGMzVqQjhqVTlGMzVmZ2ZqLWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-003",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dr. Reddy’s Appoints S. Damodharan as API Business CEO - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOQkFTU21fek5wMUl5TlpOZ21qdWhLZkZ0ak9aR3B0aTZmYWYyVU42Tm9uWUxNSndSLV9TNkREV2FyTXpibjREdk9ZSVJSQzU1YWhUSXdMYk14ODZ4NnctcEhYQmJSd2R1dTdObTV3U1",
+    "sources": [
+      {
+        "name": "dr_reddy",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQkFTU21fek5wMUl5TlpOZ21qdWhLZkZ0ak9aR3B0aTZmYWYyVU42Tm9uWUxNSndSLV9TNkREV2FyTXpibjREdk9ZSVJSQzU1YWhUSXdMYk14ODZ4NnctcEhYQmJSd2R1dTdObTV3U193ZEJtWXZlelE4VmdrbXlnTFJwNUtjQVZWbTNHS3hsQXFjdXpVWDR3SUtLQWhrSGl1MEF5Q3Q5NjNqSWo3UGtIUW5OQ3g0NVdvdzFQZVYtWFZRNW1ldjdld2E4cVA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tci-2026-12-04-004",
+    "date": "2026-12-04",
+    "companies": [
+      "tci"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "TCI Announces USD 18 Million Machinery Investment Plan for U.S. Subsidiary - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYTFwZTBQQ3hJX1I3aDNXX3BDbjNfNnQtNWFDNms4Y1BmMWlzQmY0eHZKQjQxUlh1LUxzcHY1a3o3Vk9zcFl2NzB4TEtyYWx4YS1JM0hDSklGVGdvc0RtdFpEUHk4WFByT2I1Zlg3ZX",
+    "sources": [
+      {
+        "name": "tci",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYTFwZTBQQ3hJX1I3aDNXX3BDbjNfNnQtNWFDNms4Y1BmMWlzQmY0eHZKQjQxUlh1LUxzcHY1a3o3Vk9zcFl2NzB4TEtyYWx4YS1JM0hDSklGVGdvc0RtdFpEUHk4WFByT2I1Zlg3ZXlPOGVZZFJ1cU5mSm9qaEhZVERtaWx6Zk0zdG1tSFVUaTRpN3JURkZCRFkxWmVaZWd6Y1JRbHM0WVd4enVoYVFZV29rUjg0T0xDeW9qNDR5RVFZR1k?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-04-005",
+    "date": "2026-12-04",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rx Rundown: Jazz Pharmaceuticals, Johnson & Johnson, Summit Therapeutics and more - Medical Marketing and Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNRC1sU0R6VTZIT3hhOWtSdWtwM05JUWxzaGdkcXlabmZNaFVZak9NTllIXzJmY0piLTdPSl9Sdk9lN01ValVfZW1IRFVfUUVvOW1EUnNUN2Qtc29TVGRWRE93b2hoZnB5d2taOS00LU",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRC1sU0R6VTZIT3hhOWtSdWtwM05JUWxzaGdkcXlabmZNaFVZak9NTllIXzJmY0piLTdPSl9Sdk9lN01ValVfZW1IRFVfUUVvOW1EUnNUN2Qtc29TVGRWRE93b2hoZnB5d2taOS00LUc3ZVJrVXo2a2VBOU96aTZSTUwzQVBtc3FlOGRmZXFpVDJzaXR5WF9uVnU1a2lVZElFUVFWdmlsVV9RQU1iX3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-04-006",
+    "date": "2026-12-04",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Johnson & Johnson unveils $850M investments in California, Puerto Rico as part of $55B R&D commitment - HealthExec",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTzM4SHB5NXNOSkFReS1PbWpMUDhqRGVUOGMwTlh2Zk9EUVl2R2VKQnhpUnRIYVlJYWxQN19SUWoxSEExcm5DaFRBRnM1RmNORmd0azlqbVM5ZU5VY2E4X3IyMjM4UF8wZi1MLUhEWn",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTzM4SHB5NXNOSkFReS1PbWpMUDhqRGVUOGMwTlh2Zk9EUVl2R2VKQnhpUnRIYVlJYWxQN19SUWoxSEExcm5DaFRBRnM1RmNORmd0azlqbVM5ZU5VY2E4X3IyMjM4UF8wZi1MLUhEWnRSTkNZX0llbFl1YTBxV1dJNFlGd3Y2U21jTVpyNWd1aVg5ZUg3b3BxY1BNcm8yQUYtNXNCSnlZdWtoSXF4bjZKR1hNcDM4dUFOWWJ2Y1Ayd2FyU0RXalZSYXh5UzR6VUYtcVhhd3puYTRHSmR4cnRlT3R1dFotQXZuSGdPa1dLNkQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-04-007",
+    "date": "2026-12-04",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Johnson & Johnson’s Targeted Therapy Improves Disease-Free Survival in Intermediate-Risk Bladder Cancer - Oncodaily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQbUR4RHF3NXJzUjZQV2gyVjdtNUFQYU1leHV0bGN2bW96OEw1bExHU2NlVG5fVDQyM0hLYWZEZFhETHc0VXBrZ3lCcEdUbXBjTU1Hb1ZXbzIwZV9kNWltQW1sNC1hSjN4WjgxcXdCRH",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbUR4RHF3NXJzUjZQV2gyVjdtNUFQYU1leHV0bGN2bW96OEw1bExHU2NlVG5fVDQyM0hLYWZEZFhETHc0VXBrZ3lCcEdUbXBjTU1Hb1ZXbzIwZV9kNWltQW1sNC1hSjN4WjgxcXdCRHB3Q0pFUU9MSU5OVV94SE85bQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "roche-2026-12-04-008",
+    "date": "2026-12-04",
+    "companies": [
+      "roche"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Roche Holding AG : Downgraded to Neutral by Barclays - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzBiRzRqRVhiTHhjYmJ0bVZoUWlhUHkteFllb3VfOWFRZUJfZ0dYcWdZX09jeDZlTUJsM3FRWWFOSEo5S1VFYm5WLVhUY3o0anp1MmVuckRlaEdnaEtJMk16bWt5dVZKNmNYbl9uQU",
+    "sources": [
+      {
+        "name": "roche",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzBiRzRqRVhiTHhjYmJ0bVZoUWlhUHkteFllb3VfOWFRZUJfZ0dYcWdZX09jeDZlTUJsM3FRWWFOSEo5S1VFYm5WLVhUY3o0anp1MmVuckRlaEdnaEtJMk16bWt5dVZKNmNYbl9uQU9IRExzN3locGxCTFdkQTkxdEg5djVpdmtUMlJlWXRQMnVHYk1PWFBVR1dzRlk1UjJsZk5GRHVn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-04-009",
+    "date": "2026-12-04",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AstraZeneca Shares Five-Year Survival Data for Tagrisso Combination in Lung Cancer Trial - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOazhZZkVkUWtJUl9VYmdydmt0Yk1yclZXdE9KU3BUZTV0Xzl5WjZNQ1FVNTMyeW9DeS1ONjlxRjZwaWhPeWF2VmRXSk1QZFpsZEsza3FGOFdmOUxxdW1JRm1kU29FQkhxQVVTYXVzY3",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOazhZZkVkUWtJUl9VYmdydmt0Yk1yclZXdE9KU3BUZTV0Xzl5WjZNQ1FVNTMyeW9DeS1ONjlxRjZwaWhPeWF2VmRXSk1QZFpsZEsza3FGOFdmOUxxdW1JRm1kU29FQkhxQVVTYXVzY3RZNTVrcDJYZ0EtNDJPeERUN3JCdDFoU0FiaC1QSHNTZzlQWmZqZkt0QzBtNHJaLWpPSlBZSnhQblEyenZheFNLdVZEbTF0eFBfNVNDNGc0cEFRMW1fNXlwTXcwckcwM2lhRE82U0dlWTZkNFhF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tagrisso plus chemotherapy demonstrated unprecedented landmark survival in EGFR-mutated advanced lung cancer with more than 40% of patients alive at five years - AstraZeneca",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPVGl2V0liS3dXOWZnVGF0RTRQMjE3NDMyV3AxSXpkU2Y0c1hjeTNnczYxcEJUSkxYR2FPOENxSXdiazNKU3ZKUl83ZGI4S3ZaR3hXNnNfQ2w2dkNEbGxUR2lGMmtSbUsxWkJkUFlyWj",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVGl2V0liS3dXOWZnVGF0RTRQMjE3NDMyV3AxSXpkU2Y0c1hjeTNnczYxcEJUSkxYR2FPOENxSXdiazNKU3ZKUl83ZGI4S3ZaR3hXNnNfQ2w2dkNEbGxUR2lGMmtSbUsxWkJkUFlyWjFNazJHajNTMDJzQU9ndGF2U1l3RWhkQjlVVlFYbm8yazFFRk92Zk1Tbkc0bHQ3a2d6N25oZE8wV2Y1cXhISTE4Ri1mQ0dJa21TTzNmbVB4SlJIMjVfWl8xSllXOVBaNXJvb0tNOVZSalhMTUtVbU5yd1VaT0xnUFdjdEdrSmJPOE50MS1yNTZ3RUc5V1pVNkp6QmxlOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-04-011",
+    "date": "2026-12-04",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AstraZeneca PLC Stock 12‑Month Price Target Cut to $211.37, Implies 13% Upside - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYW1nRmM4ZDY4Nkxnd05nQ19ueDlhMjJGT0FxRE9JUEl0bmlLWXRwSktOVTY0RlBsaWhNV1l3di1iYmFRdUhpaXAwUldZT2FOTDBsMzc3d1NzOFBKMy1kXzRzTVVZQnZRbkFvUDk3Q2",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYW1nRmM4ZDY4Nkxnd05nQ19ueDlhMjJGT0FxRE9JUEl0bmlLWXRwSktOVTY0RlBsaWhNV1l3di1iYmFRdUhpaXAwUldZT2FOTDBsMzc3d1NzOFBKMy1kXzRzTVVZQnZRbkFvUDk3Q2N1ZnZ2YUxlTkQtbjhiQ2p3ZW9Ta1VCcEpWb3RmbWlWdHFfVWFEOTl6RGhDMmpGQ3dlQ25UVDI1QjhablBZOEQ2UTV4OTFKNTVlZjZGNzBHVXByUnNuRzc4d0dhU0VWSjhsYlFB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-04-012",
+    "date": "2026-12-04",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "AACR–AstraZeneca START Grants 2027 - Oncodaily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wNzhUQWlYeUxLeEgyZnN1T0hhZWV0ZU56VHNYSjdYV3JlR25aLVBGZjJXalhkOEFwT0UwSWVfTElTSndkNDNYa1JxZ1RiUDVi?oc=5\" target=\"_blank\">AACR–AstraZeneca ST",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wNzhUQWlYeUxLeEgyZnN1T0hhZWV0ZU56VHNYSjdYV3JlR25aLVBGZjJXalhkOEFwT0UwSWVfTElTSndkNDNYa1JxZ1RiUDVi?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-04-013",
+    "date": "2026-12-04",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New Positive Lung Cancer Data for AstraZeneca - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPWnpDallMT09OcnJGWURiaGQ1dFhWU3Y0UEhmWVo2emY3c2NtM3NYUUpIMWgxelpoX1JmLW1sOVFtREtHVWFSYTZMcVJPQjdWTXp6QzIxMlNnSUVHMy1VdlVsX0ZrVXgyZEQyYlpIWH",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWnpDallMT09OcnJGWURiaGQ1dFhWU3Y0UEhmWVo2emY3c2NtM3NYUUpIMWgxelpoX1JmLW1sOVFtREtHVWFSYTZMcVJPQjdWTXp6QzIxMlNnSUVHMy1VdlVsX0ZrVXgyZEQyYlpIWHdicm82THozMnNLcUk3cEZPd0lJRk9HcVNKYXV4RFJYdVNyZ0RUSjNnS3BJamN4MHhpRDE1SXlHMDhaT2lVbUhzX0lKNGE1eWJ3VUxvcm5wSlJEZnllVVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "merck-2026-12-04-014",
+    "date": "2026-12-04",
+    "companies": [
+      "merck"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Merck & Co. stock gains 1.72% to EUR 132.91 - AD HOC NEWS",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPSF9GTWlhRHQ5d2lQTWg4YkQxU0dtNGNaMzE1ZzZSZ05oOVdtdk1odHdiSFB0cEt1dEltNUFIbUQxYUQxVE5EeFI1dGZYcldrajJUZGtpaWZUV2JvQWVFY0RLLTFLdWxzdDRkRUZyND",
+    "sources": [
+      {
+        "name": "merck",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSF9GTWlhRHQ5d2lQTWg4YkQxU0dtNGNaMzE1ZzZSZ05oOVdtdk1odHdiSFB0cEt1dEltNUFIbUQxYUQxVE5EeFI1dGZYcldrajJUZGtpaWZUV2JvQWVFY0RLLTFLdWxzdDRkRUZyNDk1QlFsN25qRi1venRkM29ndUM4U09wS0Zwc0M0a3lLZWhUWVA2S09wR2gtbFlWQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-04-015",
+    "date": "2026-12-04",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "31 jobs cut in Bloomington amidst Novo Nordisk layoffs - Fox 59",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUh6eTNZNlJ0bG9fZHE5cXhsbkI5X2RXTU5ETWhTM3RkWS0tX1FoYkVTN25ObmplZzM3SUpEOE8wWXFBOGZ1UVNWTGZYV3BfRWFVSHU4dXlCNGlKUFR5UkN2NFQwTmM4RTUxWko0Z0",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUh6eTNZNlJ0bG9fZHE5cXhsbkI5X2RXTU5ETWhTM3RkWS0tX1FoYkVTN25ObmplZzM3SUpEOE8wWXFBOGZ1UVNWTGZYV3BfRWFVSHU4dXlCNGlKUFR5UkN2NFQwTmM4RTUxWko0Z0FXamhCMXVkcWZUcHJpZXREQURUUXbSAYoBQVVfeXFMTUhaUFJubzZtd2Rra3BwLThvWFNBRUR2SFQwdDBxWjctSHBkRUp1c01vc09kRkZBV2ltc0hxckw5Z2lDRF9Hem9SYk5uSmlldFZoYUtvQTEtMDJxTU95a2RmRm5JMnF6UkFBMlhNZ01iall2X0paRjljRGF3V3ZxMjBXN0k4SmJ1bTlR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-04-016",
+    "date": "2026-12-04",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Novo Nordisk partner moves new obesity drug into first human trial - MedWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE91NnY5VFQwRXpJTmFMS2pvcU5hNG1VTG82S2VfYXpabFE3cEMtOFZqMGFoLXA0YV9Wc1NscW1CQ1B6SGd4SFA5c0FpQ05rZjkxVGVXNkJmQ3laSm5lRGJFS185WW5mbVJYWmNPVnVKWQ",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91NnY5VFQwRXpJTmFMS2pvcU5hNG1VTG82S2VfYXpabFE3cEMtOFZqMGFoLXA0YV9Wc1NscW1CQ1B6SGd4SFA5c0FpQ05rZjkxVGVXNkJmQ3laSm5lRGJFS185WW5mbVJYWmNPVnVKWQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-04-017",
+    "date": "2026-12-04",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "patent_cliff",
+      "glp1_obesity"
+    ],
+    "impact": "neutral",
+    "title": "Novo Nordisk (NYSE: NVO) Clears FDA Hurdle For Highest-Dose Ozempic Pill, With Medicare Coverage Set For January 2027 - Foreign Policy Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSmo3ZzlSU3ZlRG96cUtlU0tzZDFKWG81XzIxbWhFNmFRa3NkYWY1VTRHZTlvQ3BKMU9iWkpsZVBVYlhhNTF0dzNJOGM0Y21FMkVYdGNPa2d0cmJpdG5tTWg4OUhObnY3cWN5dlZDRU",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSmo3ZzlSU3ZlRG96cUtlU0tzZDFKWG81XzIxbWhFNmFRa3NkYWY1VTRHZTlvQ3BKMU9iWkpsZVBVYlhhNTF0dzNJOGM0Y21FMkVYdGNPa2d0cmJpdG5tTWg4OUhObnY3cWN5dlZDRUpkVThFVWo3NDk5ZmJHX1hBS2V3dHhjSmhuR0Q4d3RUeXZhMGpKcUprZXQ1M0EzUmo3ZnhScjhqc25KNFlJZTF6aXA5bWY1Q0ZDMXhJRk9JZ1dLMFVBUWlTa0JJajF4ZmxDNWhVN3A4Z1hHWm9TOUJLOEs0eDNwX0NzSXFMcnFhb0Jha3hF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "eli_lilly-2026-12-04-018",
+    "date": "2026-12-04",
+    "companies": [
+      "eli_lilly",
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Video: 'It's an Eli Lilly vs Novo Nordisk market' in weight loss drugs - livetube.tv",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEdUclNYb0NlX3g2Q1hSakxVRXV0UFUyWWNFU1JEUHVEOWYwNnhaLXU5MlZwdzBLR3hwcERhY2Q3bl9kT2RyeWpvYm83OFFjVG9CQ1VDVHU3TVpBOGlTeXBUNkZQcFVsSXNiai1nWW",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEdUclNYb0NlX3g2Q1hSakxVRXV0UFUyWWNFU1JEUHVEOWYwNnhaLXU5MlZwdzBLR3hwcERhY2Q3bl9kT2RyeWpvYm83OFFjVG9CQ1VDVHU3TVpBOGlTeXBUNkZQcFVsSXNiai1nWWZZYTlxbFY2cDFMb3dRcUZuejNyLW9uTTdiUTBYaGJGc0p5RWdUWmVYdWdwOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sanofi-2026-12-04-019",
+    "date": "2026-12-04",
+    "companies": [
+      "sanofi"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sanofi Shares Have Jumped 25% in a Month. Is the Pharma Giant a Buy Now? - Morningstar",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOcnp6bWlxTmtTbkZBZi03aEhBaHQzLUxGQl9RbHJ6NUtMOE52UlpBdGZmUGdiUGFkdHdvaFNCWVlkU09mT0tLaUZvX1lueTJIbkZ2SXl3bC1aOEVWd2doSVhDNG9xMGRaVEhyUl9UX0",
+    "sources": [
+      {
+        "name": "sanofi",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcnp6bWlxTmtTbkZBZi03aEhBaHQzLUxGQl9RbHJ6NUtMOE52UlpBdGZmUGdiUGFkdHdvaFNCWVlkU09mT0tLaUZvX1lueTJIbkZ2SXl3bC1aOEVWd2doSVhDNG9xMGRaVEhyUl9UX05OWWFsbDBmMnFWbXVxRTRXMWt6LURoRFQ1TThRVE9rUWF2SE1Jbk5aNEgwcUYtcUgxb0VCTw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sanofi-2026-12-04-020",
+    "date": "2026-12-04",
+    "companies": [
+      "sanofi"
+    ],
+    "topics": [
+      "drug_approval",
+      "biotech_funding",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sanofi to acquire Insmed: The Biggest Pharma M&A Deal of 2026 - The Financial World",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDBDQmxwUW9IQUVINUpYQmY3RUlrOTVucTRmR1JnS0c0YU55UTlRMEdsel9aS1JBQzhWbmhDcFZRUlJ5dmoxSXBiQ0FISVdVdUlpYUdWaVNUcHFVZ21LeUY3RThGV3hiS3hxbVVvMV",
+    "sources": [
+      {
+        "name": "sanofi",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDBDQmxwUW9IQUVINUpYQmY3RUlrOTVucTRmR1JnS0c0YU55UTlRMEdsel9aS1JBQzhWbmhDcFZRUlJ5dmoxSXBiQ0FISVdVdUlpYUdWaVNUcHFVZ21LeUY3RThGV3hiS3hxbVVvMVlHeENiT2VpNVVPUW9MZWJWTkZYOC1ucWxKX3RvVXZNOGkzUDRjY0ExVmZn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mckesson-2026-12-04-021",
+    "date": "2026-12-04",
+    "companies": [
+      "mckesson"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "McKesson Corporation (MCK.MX) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kR2lhTm5Ld1ZybzRtY3dZZWY0Z0JvQVdPNHo3VnJldVZ1WXZTeHhabUxzOE5xX1o5clJnbF9wT1EtVVRVWXRxdXhWUlZrQkZ1ZmxrWDVtOTdnMGlzNjhtZEJUNjA?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "mckesson",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kR2lhTm5Ld1ZybzRtY3dZZWY0Z0JvQVdPNHo3VnJldVZ1WXZTeHhabUxzOE5xX1o5clJnbF9wT1EtVVRVWXRxdXhWUlZrQkZ1ZmxrWDVtOTdnMGlzNjhtZEJUNjA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-022",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The week in charts: the FDA’s revolving door",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/pYD3j5yHNQKa20_p-YozLhgHtUmmjO5JVAIccUnyifU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjgxODMyMjUyXzBlaExS",
+    "sources": [
+      {
+        "name": "biopharma_dive",
+        "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-023",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Google deepens clinical AI push with new open model for developers",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/BLYJjXav5QNFK7Kan6cI3p-W_AE7r0PczWrcsbK-Cxc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZC",
+    "sources": [
+      {
+        "name": "biopharma_dive",
+        "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-024",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
+    "summary": "Jazz Pharmaceuticals said its experimental drug JZP6979 reduced seizure frequency by at least 50% in a small group of patients with a rare form of genetic epilepsy.\n\n The results came from the first 1",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-025",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Details about gene therapy death raise questions about brain-targeting approach",
+    "summary": "Last year, a promising new technology for delivering genes into the brain through a simple blood infusion led to a young child’s death. The therapy, developed by Capsida Biotherapeutics, was the first",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "roche-2026-12-04-026",
+    "date": "2026-12-04",
+    "companies": [
+      "roche"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+    "summary": "Plus, news about Johnson &amp; Johnson, Incyte and Heron Therapeutics.\n\n Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard pro",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-027",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+    "summary": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ...",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-028",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
+    "summary": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "roche-2026-12-04-029",
+    "date": "2026-12-04",
+    "companies": [
+      "roche"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+    "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-030",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Gearing up for the first FDA-approved psychedelics",
+    "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-031",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+    "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "jnj-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [
@@ -383,6 +1007,1195 @@
       {
         "name": "statnews",
         "url": "https://www.statnews.com/2026/12/03/acgme-medical-residents-pain-management-addiction-training-dropped/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-03-020",
+    "date": "2026-12-03",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Teva Pharmaceutical Industries Limited (0LER.IL) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhS3ZRRjFSbFA0SGdsQm9yaExrOWdYRHpDNHM5QTRidEhIRl9zYkowN2l1R0FBVDU1SXZ6RVhjSHNkTWZwS1BuNmtsZWVhczRSNG1QOVNMWlNmYjZNRHR0eC11dEd0Zw?oc=5\" targe",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhS3ZRRjFSbFA0SGdsQm9yaExrOWdYRHpDNHM5QTRidEhIRl9zYkowN2l1R0FBVDU1SXZ6RVhjSHNkTWZwS1BuNmtsZWVhczRSNG1QOVNMWlNmYjZNRHR0eC11dEd0Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dr_reddy-2026-12-03-021",
+    "date": "2026-12-03",
+    "companies": [
+      "dr_reddy"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dr. Reddy's Laboratories (RDY): Dr. Reddy's appoints S. Damodharan as CEO of API business - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEtQbGtrckxUM256N3htU0NaemNZWFVzTnh1ZGQ1d2M0WlBsN2VzUmU3ZWppOGdDX1ZWMHVDa2Z4dnp1dnp5Q2E0cndEYkdXVmxGXzduYm9ISENHZzladjhFWkVrbFhqWXlMRlJaRm",
+    "sources": [
+      {
+        "name": "dr_reddy",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEtQbGtrckxUM256N3htU0NaemNZWFVzTnh1ZGQ1d2M0WlBsN2VzUmU3ZWppOGdDX1ZWMHVDa2Z4dnp1dnp5Q2E0cndEYkdXVmxGXzduYm9ISENHZzladjhFWkVrbFhqWXlMRlJaRm43UW94bnZiMGdZWl9wT19BTVpIQzl3ZmpyM01NaC1wMmNTYUdEQnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sun_pharma-2026-12-03-022",
+    "date": "2026-12-03",
+    "companies": [
+      "sun_pharma"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The executive who led Sun Pharma’s 11-site drug ingredient business takes the same role at Dr. Reddy’s (RDY). - Stock Titan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQRFZhZWRLNVRJeDFxV1p0THlBRzFTOTZEYUh6bzFpNkt4cUlNaDdoeUgtUnlhTGlKUmlSbzVKanllMkoxclZWWm15WXZRSnhJN0p0YzNVYndrZVRqTFJfamZxMFMwcFgtZnZwSXQ1Vn",
+    "sources": [
+      {
+        "name": "dr_reddy",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRFZhZWRLNVRJeDFxV1p0THlBRzFTOTZEYUh6bzFpNkt4cUlNaDdoeUgtUnlhTGlKUmlSbzVKanllMkoxclZWWm15WXZRSnhJN0p0YzNVYndrZVRqTFJfamZxMFMwcFgtZnZwSXQ1VnVOdHFnWGltLTVRNDdXWEpLeHRsbXpxMUhtTmo1QUJXMDFZOTNIT3VtQnI3TDRKSk5Sb2hGRDdZdnltRFJ4MWtvWVNwZUcxQ2NZdDRtaFRB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-023",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dr Reddy's appoints S. Damodharan as CEO, API Business - scanx.trade",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXRfVnZXTWZYZlJQTm5SREJjZ21GSzN4d0xfaVhtSU1PSGoyS0FCdFV1R1hPOG9XcHhkQnBGWldBNzVDVWE1Zm5sNjI1WmZudC1nVDJFUEFlMkVST29OZHJHejd1cTBOdThWRVBSVH",
+    "sources": [
+      {
+        "name": "dr_reddy",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXRfVnZXTWZYZlJQTm5SREJjZ21GSzN4d0xfaVhtSU1PSGoyS0FCdFV1R1hPOG9XcHhkQnBGWldBNzVDVWE1Zm5sNjI1WmZudC1nVDJFUEFlMkVST29OZHJHejd1cTBOdThWRVBSVHJPYTBWeXR1RjJVM2c5TGRHRV9jWWVaMFJ4RjFNX2NYTE5tTThRUy00NC1ZSjhxMk56NHVQUnJIeTVBQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sun_pharma-2026-12-03-024",
+    "date": "2026-12-03",
+    "companies": [
+      "sun_pharma"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A Homecoming At Dr Reddy’s: Ex-Sun Pharma Executive Returns To Lead API Business - NDTV Profit",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc21fNWlJZnc3VVBZc0VqYjVyTy0yWWJ0ZE9RTmNSQkVZaGxzT2U4TUhvTnF5a3ppOVBzbmlueGNrUU1ZM0FacnlJSVF0X3NIeXQ3T25QZ3BPNHpFY1ZNLTJHd2E3VmlNckhFMUk1cj",
+    "sources": [
+      {
+        "name": "sun_pharma",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc21fNWlJZnc3VVBZc0VqYjVyTy0yWWJ0ZE9RTmNSQkVZaGxzT2U4TUhvTnF5a3ppOVBzbmlueGNrUU1ZM0FacnlJSVF0X3NIeXQ3T25QZ3BPNHpFY1ZNLTJHd2E3VmlNckhFMUk1cjNGQTdsOEwya3N5X2tMUFV1QnJ0aWlqblcxOEluSnViZ1VDQXhTN0VlM1RtQXduNW02SjZuZTRuYVJvWF9vMW1lbFpJQ2dkT0hIeUdJU0ZKczJkUdIBygFBVV95cUxPOTM4Q1RNNWt0MUpzZFFvVk9jLTRMVEwyZTJRUlB1bDV5X0F4em5DRDFDX29VNi1EMVUtY1lleWdtMlJ2UlVIVTc5RnQwejN5NWlaUlRkTW41a1JfZm41U0RSYXJyTjJqZ09HcDd4SURvWV8zN2hMOUJobUtsWlpkMzFUY2p6b3hRWXV6bGFRNEFPS1lvZDZpQW5lcFlzWkUzRWtJUVQ3aWVRTDJOeXZ0dTRzb3ZQRWF1Z01Kd0ROYVMwa1JFSVZ0WExB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sanofi-2026-12-03-025",
+    "date": "2026-12-03",
+    "companies": [
+      "sanofi",
+      "pfizer"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Sanofi faces audit after Pfizer clash exposes culture concerns - Fierce Pharma",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOazFkYTZBSmpwV2ZMSzM5a1pZVXRMZ09QeUM0RlBUeXlJOE9TN1FtdGdlV0pZa2NjQnJIai1sakpySWVFSmhib3I4dGZvbGd1VXA2WFI2dlNEZEVpUWZ3N2VtOF9obTNWNlJJcTdNY0",
+    "sources": [
+      {
+        "name": "pfizer",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazFkYTZBSmpwV2ZMSzM5a1pZVXRMZ09QeUM0RlBUeXlJOE9TN1FtdGdlV0pZa2NjQnJIai1sakpySWVFSmhib3I4dGZvbGd1VXA2WFI2dlNEZEVpUWZ3N2VtOF9obTNWNlJJcTdNY0xqd0Q1YUpNVXFKREZBcHVkQmRQVlJQRkdwSlY1S3J4elNWa1laM0sxUTgzZFZscnNRd3Jj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pfizer-2026-12-03-026",
+    "date": "2026-12-03",
+    "companies": [
+      "pfizer"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Could Pfizer Stock Double by 2031? Here's What It Would Take - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdU85SDZadmFIV3ZhZ2Z0WmRMejZhLWhUem44RXhlVmFIajlsNnlXLWYtaE5FVXpnOHN5YWdtZUpNZW9jS25ndERfUVNGQUVyMWQxX1BqSzRJeTVyUkdQYXIwVGNrNUljbTVEa0lMLV",
+    "sources": [
+      {
+        "name": "pfizer",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdU85SDZadmFIV3ZhZ2Z0WmRMejZhLWhUem44RXhlVmFIajlsNnlXLWYtaE5FVXpnOHN5YWdtZUpNZW9jS25ndERfUVNGQUVyMWQxX1BqSzRJeTVyUkdQYXIwVGNrNUljbTVEa0lMLVo1TS01djJkVGRQSTVqb250ZHdiZlQtUTRaWDRsRDljMTZXSnE5TmZUS2FoYTd3a3p6YjN2dVltQnJUZk1VNVVkUjJyd2hUOFlqbnZJNjE5X3BwNndqaElVQVFVeGlKbDhLaVQ5N3dmNWRBdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-03-027",
+    "date": "2026-12-03",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "J&J's treatment delays bladder cancer return in late-stage trial - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZFhjNFJjdjFhcnppSFZwVmh1NlEtM216RWVILVRZN3NVSGRfeGl5b0I1bDJ0Uy0yU0gyRG1FYjNYaEZhNU1tS2JIM013ZElQV0hqZHdlYk1QQk8xMUNOLVI1M0tjYUNvYnh3UlBTUW",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZFhjNFJjdjFhcnppSFZwVmh1NlEtM216RWVILVRZN3NVSGRfeGl5b0I1bDJ0Uy0yU0gyRG1FYjNYaEZhNU1tS2JIM013ZElQV0hqZHdlYk1QQk8xMUNOLVI1M0tjYUNvYnh3UlBTUWdjcDZybTVhYkp2ZlFWM0xBR3Q5a04taF85MTR0a0hWd1puRlFzazA1eHd3TUQ3d3VQTkc3dUZ2LTNjX2ptUnhjbXktZWpNZW84dzN0SWdOc0hUZWpNZ0lfYlFLS0kycEdyN3ZNbWZxTm1adkF5?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-03-028",
+    "date": "2026-12-03",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "J&J’s intravesical Balversa beats chemo in phase 3 bladder cancer trial - Fierce Pharma",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISn",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-03-029",
+    "date": "2026-12-03",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Johnson & Johnson Launches MONARCH™ Platform for Urology in the U.S.; First Commercial Cases Completed - Johnson & Johnson",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcnl1NmpPU1BVYnRBRHRtR2lobTUyaVZBbFJOSWZ3TEFEcUN2bGZIcklWY0JDc0Z1Zlhzc1dUT3lRQ3hQSEV4SkFucXFrX2UyU0h1TENYWjdSVGpMdVNESHBmQzRpQ3czZUl4WUV4RE",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcnl1NmpPU1BVYnRBRHRtR2lobTUyaVZBbFJOSWZ3TEFEcUN2bGZIcklWY0JDc0Z1Zlhzc1dUT3lRQ3hQSEV4SkFucXFrX2UyU0h1TENYWjdSVGpMdVNESHBmQzRpQ3czZUl4WUV4REhlTjkyZWNNMk5DZzNEZ0VFVzlzODBzUWxCaFlwWklxNHYzU0ZTOEVkZE5DOFFSOHNpcDRmSTEyX1BGaldGZU9NS2k2ZUNBeWpiRmMzeDI4cFNOa2Y4VXhhZG9QejhxYkRhYWJhcmJrb1JocDY1U1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-03-030",
+    "date": "2026-12-03",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What happens to San Diego biotech if Johnson & Johnson closes flagship incubator? - San Diego Union-Tribune",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPWHBTRXhhTGRibVNGUDl2ZFI3WS0tanlWTkt6blBHZDBYaFJxMTU3MnRKN1dMWVpOY2lGVGVlYzNhajVXdlpaWFlTNHNmYThLTGJZcm5ma2FHcDdsVmtmc25hdmRnZHNHcWJ6VjNtVD",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWHBTRXhhTGRibVNGUDl2ZFI3WS0tanlWTkt6blBHZDBYaFJxMTU3MnRKN1dMWVpOY2lGVGVlYzNhajVXdlpaWFlTNHNmYThLTGJZcm5ma2FHcDdsVmtmc25hdmRnZHNHcWJ6VjNtVDNMaEx5U0ppeDBBVVR0blV1YzdMTFBJSndpMW56Y0paYzhyUHJUTFdnVjF4TGIyd3pWT21URjJmVnVGMDkwX1ptSm51ZERMV2RTOUp5OWVDeWV5TWRlY3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-03-031",
+    "date": "2026-12-03",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What Makes Johnson & Johnson (JNJ) One of the Top Dow Jones Stocks in 2026? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzl4eEFpVi1KanhLSGxGc0hYZF9Cc1Rzc2hnZWRXRlRtbUxqOWlLSmJtZThEYmxpZF9jZUs4SFBUQXV5ZGc2bF9qanh1c21QRnUtV0t1Wnk5NHVvakotWGlfTVRLWVRqdmMzNm5yMm",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzl4eEFpVi1KanhLSGxGc0hYZF9Cc1Rzc2hnZWRXRlRtbUxqOWlLSmJtZThEYmxpZF9jZUs4SFBUQXV5ZGc2bF9qanh1c21QRnUtV0t1Wnk5NHVvakotWGlfTVRLWVRqdmMzNm5yMmlXR1FWb0xURjlWR1lpTkVWRlMwNVZJd2FrcDdZWGl5M2EtZ0Vx?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-03-032",
+    "date": "2026-12-03",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Why Johnson & Johnson’s Dividend Has Less Slack - Trefis",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTJ4dFlpNDdqRENDQW9QaFU3eENWWU8tcGxMamh1ZExud244NW9ER3NNVzJoS3h0bHdPU3hvcGxNdWdwWHFBbnB0UkZ3enhVNkJvQW80Q0hlUGtKMXM4R01seDlwZ2NxMnpSRTFDWk",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTJ4dFlpNDdqRENDQW9QaFU3eENWWU8tcGxMamh1ZExud244NW9ER3NNVzJoS3h0bHdPU3hvcGxNdWdwWHFBbnB0UkZ3enhVNkJvQW80Q0hlUGtKMXM4R01seDlwZ2NxMnpSRTFDWk56MUk4ckExZ0UwdjI2aDRJWVU4bDBPak95ZnFUc0NzUy1QV2VyaEt2SGx0empqVkJhQlAxMy1ZZ2g?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-03-033",
+    "date": "2026-12-03",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "positive",
+    "title": "Johnson & Johnson: The FY 2027 Dip Is Deal Costs, Not Decline - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVVWNW9HLTY2VEdWcjQxdjR5dGdDMndrUmI3QmJVRUw5ckhkU1VXSEtndmRmTVBJT0JkSHhMMTJrMWdaMGJwbFhscTBtd1paZWo2ZGlGSnFoMERydzBDd0phMjlEYm85MnBpV1Y4eH",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVVWNW9HLTY2VEdWcjQxdjR5dGdDMndrUmI3QmJVRUw5ckhkU1VXSEtndmRmTVBJT0JkSHhMMTJrMWdaMGJwbFhscTBtd1paZWo2ZGlGSnFoMERydzBDd0phMjlEYm85MnBpV1Y4eHRKSnhwMGJVYmJocGlkRkJ1TXJRVXNBWHF6TE03T1ZtZUFEcGRDMDBpZGRDUHpBdHlR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "roche-2026-12-03-034",
+    "date": "2026-12-03",
+    "companies": [
+      "roche"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Roche Holding AG : JP Morgan is Neutral - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOU25wOEhHdE44NEtKNnpEbF9sN1REdi13Znp6V1pSeGcxcVVhck1KUVFrc3NzYy1xNEJpSzdZQ3gtaFpLYkN5YjNxQmM0RV9kNEhmWGc1SDN3S1VvcXN6S1kwaFM4cFJVZm1GcTF1Wk",
+    "sources": [
+      {
+        "name": "roche",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU25wOEhHdE44NEtKNnpEbF9sN1REdi13Znp6V1pSeGcxcVVhck1KUVFrc3NzYy1xNEJpSzdZQ3gtaFpLYkN5YjNxQmM0RV9kNEhmWGc1SDN3S1VvcXN6S1kwaFM4cFJVZm1GcTF1WkJ1U1BiVEIyVm5IU1BJbjQ4cVV1NlVvRlRFdVBMY3Z2ZElqeUhw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-03-035",
+    "date": "2026-12-03",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "First Alert Forward: STL biotech startup acquired by AstraZeneca - KMOV",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGdfQkx1UHk4UEZkUnNvVWcxQmltTVFsTHhYUnhRYmFTTVpnQzNrNlJyb0pZQXdCUW9IdGw3MXN6TUNuMklaVzJLcUVsQ0xxMzhxZGVUQUNXc1BFaUYyYi1MblBuQ08wVUo2cGV5eX",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGdfQkx1UHk4UEZkUnNvVWcxQmltTVFsTHhYUnhRYmFTTVpnQzNrNlJyb0pZQXdCUW9IdGw3MXN6TUNuMklaVzJLcUVsQ0xxMzhxZGVUQUNXc1BFaUYyYi1MblBuQ08wVUo2cGV5eXRjNHNQdjB6dUphVG44bEpuVkEtcFZyT0JYUjYxYWhLNk52bXhrbnJnaDJwUUhGUVhVTVZWX1VB0gG6AUFVX3lxTFBzaDRlVWFrbXlNS1RUamdDUzU2eFdfRGNuSTI3R2Q5d2t4NzhyYzhqTU5YQXQ3RzRSTGkyUHJpd0tRNXhnMmtwRU4xYVJiMGEzZWJJUXZqa2VjQ0FRMkhLdVZHTW9iLUJmOGh6c0JzMUQ4XzZoUl9JcHpSdUVuM3F0LVZsdWxBRlJuaVlFcDFXVGtadVFTVVFNblEycnN3RXVCbHNNWlBlRjdsdnhwbEtKREJOd3BHTjJKZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-03-036",
+    "date": "2026-12-03",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "AstraZeneca tops JPMorgan's pharma picks as $20 billion drug pipeline offers growth potential - Proactive financial news",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeTN4OXFJVWx5VzVUZHFzMGJ1aFdDSjNFaXhaTlN2QlZlYXpPNHhIVUdFRFNXSGYxVllxN0diWkRpLUp2LXZEOFdWQlFYNjJBTXMxR3daUFJCejZzajQ3ekozTUFfcHc4M0QzVWRVYU",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeTN4OXFJVWx5VzVUZHFzMGJ1aFdDSjNFaXhaTlN2QlZlYXpPNHhIVUdFRFNXSGYxVllxN0diWkRpLUp2LXZEOFdWQlFYNjJBTXMxR3daUFJCejZzajQ3ekozTUFfcHc4M0QzVWRVYU1iZHVxbGFqenZCczlNTzJHTzgyMlJUUlg0M1FTZThrTDVMc2t4SHgzZzhrUjBEZUE3TEJ2ajZJOUhLZUVyZkNWM2U1eW0xTDNGZTRoakduWENPNmZ0V1ZkQ2tYOWg1cnRqNGVHeGhhQzJYSURXRkVnWHpHbHRDUU1aVEttSTl5c3FBUl9VM1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "merck-2026-12-03-037",
+    "date": "2026-12-03",
+    "companies": [
+      "merck"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Merck (NYSE:MRK) Strengthens Its Clinical Pipeline With New Survival Data - Kalkine Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOMHhlbTBrSVJzYVNwS25VNElLZm5OWWZCd3ktOEd3QUJ6dGJBZG1TWVgwTS1KZ251dFRWMWNGbmZvalJ4YThyYXhqS1lYR01DUXNhZlVKQXgtRFJFX2xOQmVRMTN2LXNxWklfZDZuTk",
+    "sources": [
+      {
+        "name": "merck",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMHhlbTBrSVJzYVNwS25VNElLZm5OWWZCd3ktOEd3QUJ6dGJBZG1TWVgwTS1KZ251dFRWMWNGbmZvalJ4YThyYXhqS1lYR01DUXNhZlVKQXgtRFJFX2xOQmVRMTN2LXNxWklfZDZuTkJXSmpMUGMyWi1ILVZicUR5dHFzZnl0Tkt1V0FMWGc0Q3J0MFFHdDktcDhuVDl0TEc4b2F5T0MyZXhvQ251WjNidWNmYTl1Y1U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "merck-2026-12-03-038",
+    "date": "2026-12-03",
+    "companies": [
+      "merck"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Merck bid to expand Keytruda label in endometrial cancer undergoes FDA review - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRWtaQ1FGTHlGQXVXdkZaTFR6WDJmSTZmSUVHRFdNSlhiNU1TYlNKRjQxdGNCN1kyckRoYi1BWDNubjktTEZrVjVtdTFYVFRUd2lLYkJaQkF6a0hQRFcxb291VlRNWkNwMDBtdDFTeF",
+    "sources": [
+      {
+        "name": "merck",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRWtaQ1FGTHlGQXVXdkZaTFR6WDJmSTZmSUVHRFdNSlhiNU1TYlNKRjQxdGNCN1kyckRoYi1BWDNubjktTEZrVjVtdTFYVFRUd2lLYkJaQkF6a0hQRFcxb291VlRNWkNwMDBtdDFTeF9KTjBIMWlZR2NCZUZ0ZTZwMWVZbm1DUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "merck-2026-12-03-039",
+    "date": "2026-12-03",
+    "companies": [
+      "merck"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Merck & Co. stock slips 1.87% to EUR 131.45 premarket - AD HOC NEWS",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkw4MmlMU1BxY0VBYXFzNXJUdy1xWXYyTmtWX2ZmNFgxbzdDZDF3azdROVBqLUxmdm1KREZOdFhWWklFWmF0V3BHb0NfbnotVWhyakptdVhCSktZMnZhZGNlcGx0WXNfMWU2ZDI0Ml",
+    "sources": [
+      {
+        "name": "merck",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkw4MmlMU1BxY0VBYXFzNXJUdy1xWXYyTmtWX2ZmNFgxbzdDZDF3azdROVBqLUxmdm1KREZOdFhWWklFWmF0V3BHb0NfbnotVWhyakptdVhCSktZMnZhZGNlcGx0WXNfMWU2ZDI0Ml9FeXlDR3E1Uk5zWmNTbE1zdGh3ZnVVbUFSdTkwQjdyWFpNT2tPN3EwQ2tKa1QzZkJkV1pyUjExMnQyRDQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-03-040",
+    "date": "2026-12-03",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOajZzX2NibjhmWVRXbXRvSFhONTBVTFNFX1JmS3Z6NmZXdFpPTExQZEp3MGo5eml5NjFKbTNsT3lkS0hxakl5NFczSUlvNXZwS080V0J6ZlVnbEtkdTdrQTIyRG51MW5DeGR6NFJJMj",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOajZzX2NibjhmWVRXbXRvSFhONTBVTFNFX1JmS3Z6NmZXdFpPTExQZEp3MGo5eml5NjFKbTNsT3lkS0hxakl5NFczSUlvNXZwS080V0J6ZlVnbEtkdTdrQTIyRG51MW5DeGR6NFJJMjRDQXRCUUdsRVlTT0UydklrWEhuUmRCVDhqQU9HWGdDcHFjUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-03-041",
+    "date": "2026-12-03",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes - Fierce Pharma",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWw5X2QzY1ZBNklDX0FMcVl6OGJTcVlTN1JKNmVvQWY4YUowc3l1aFZGUG1wSVF2elFlemRRTlRhNGZRTjFWd0NvUjV2Vk5fNDkzelRwWmg0RHczMm9OSXVTY1NIZHowWG1ObUxnc1",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWw5X2QzY1ZBNklDX0FMcVl6OGJTcVlTN1JKNmVvQWY4YUowc3l1aFZGUG1wSVF2elFlemRRTlRhNGZRTjFWd0NvUjV2Vk5fNDkzelRwWmg0RHczMm9OSXVTY1NIZHowWG1ObUxnc1AxT1ZTVHhzUmRjMmszVTFrVUQ5YWdjLUxzbmZSdmF3TTZRMURiRWtyYnRvZUhnbmJLN2E2eDh3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-03-042",
+    "date": "2026-12-03",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "glp1_obesity"
+    ],
+    "impact": "neutral",
+    "title": "Novo Nordisk just got a major FDA win. The Ozempic pill could get even bigger - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbzVFcTJFSnY3QnhOTWtrRVliU24yNUhXZUFTS2JXWHh4R0d3NnhUalJrZkQ5Y0l4eW1ua1IyYjV5R0FXN0dGUkVUSGdUV2NiVzR1eFlQVGkzRG1YdjcyTDJfVG8zeElGdGtfTHkzQ3",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbzVFcTJFSnY3QnhOTWtrRVliU24yNUhXZUFTS2JXWHh4R0d3NnhUalJrZkQ5Y0l4eW1ua1IyYjV5R0FXN0dGUkVUSGdUV2NiVzR1eFlQVGkzRG1YdjcyTDJfVG8zeElGdGtfTHkzQ3c3RjdESjRnV0JSejZLWF9MRlFIZVVEdm56a0swb1plLXVpbDBkVG12THdyY3lmbGdCeGpaNHJCbV9PU2Flb01Qc0c3a3VJVm42VURTOWl2bF9sV0l0RERzakFCMDlGNFM2RVdQZDVvTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-03-043",
+    "date": "2026-12-03",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Novo Nordisk Announces Fresh Job Cuts in Denmark Amid Intensifying GLP-1 Competition. How to Play NVO Stock Here. - Barchart.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTm5IVm81dzZ5SDA5dl9LNGpGWFdmX0ZMYXBVZDZTWXdCb09RTThfbUl1NDJXVVIyeEhIN3FyLUJxRkVXSUlESzlzYXhVNURYM0lYNU9xQ09qY3lPZzRybGhNcFZKMHVxR0MwNVFkMk",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTm5IVm81dzZ5SDA5dl9LNGpGWFdmX0ZMYXBVZDZTWXdCb09RTThfbUl1NDJXVVIyeEhIN3FyLUJxRkVXSUlESzlzYXhVNURYM0lYNU9xQ09qY3lPZzRybGhNcFZKMHVxR0MwNVFkMklzd0ZRZlVGMGhyUkZ5QlZTU0h1eGE1YVQ4c3hIQnFGM2hPUHNrTUxBVE5kaU1sSUhQdFRYMV9Ia2dKd09DMHZfMldJdy1TLTlKU0ZuUVZwZkhGYW5xMU9iSEppR2RrY2RBdU9wQkxCejZWSWdOb2doQzVrWTFzS0I4ektJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-03-044",
+    "date": "2026-12-03",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Prediction: Novo Stock Will Be Worth This Much by 2030 - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPREUyMUk2bE10X0JpZVIzRnJvWkhFRmg2TE1EbU12a0dIN3c5ZHNTbThxMlZDQ3RVbmd1S1ViaHVCZEtzUEE2a1oyZXVaXzJ3VkhtbEZxYmxFRFRuSkI0M0VCNURkejdrZnRyQ3RpUF",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREUyMUk2bE10X0JpZVIzRnJvWkhFRmg2TE1EbU12a0dIN3c5ZHNTbThxMlZDQ3RVbmd1S1ViaHVCZEtzUEE2a1oyZXVaXzJ3VkhtbEZxYmxFRFRuSkI0M0VCNURkejdrZnRyQ3RpUF91Ymo3alFwTmJpTHY1LW9QaUhDVTlvQnlWQ1NPY1l0ME1BLTBBVi16LTg1LXg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-03-045",
+    "date": "2026-12-03",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lobbyist Moves: Novo Nordisk, Inc., AR Cromwell LLC Hire Capitol Strategies Group, LLC - CT News Junkie",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxObm15R0o3bGlLZHpTVC1rN3RxTnFBWGRzSDhIUEc5czA3RDA4WE5EOWZoT0NFX0EtT1R2bGdLT2E4WDl0WUJSelp3MUFWZ2lmUHZpakUtbVZ2bXV6Z1YtZ0p5MG0tM1lXVldSZUZ0Zm",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObm15R0o3bGlLZHpTVC1rN3RxTnFBWGRzSDhIUEc5czA3RDA4WE5EOWZoT0NFX0EtT1R2bGdLT2E4WDl0WUJSelp3MUFWZ2lmUHZpakUtbVZ2bXV6Z1YtZ0p5MG0tM1lXVldSZUZ0ZmdXSEhOY09pZm9QUlBlZENrcEtXcjFXSU51MXFiQUNxMWx3T3JQeUdTQkVQTEhTZU40ckYwYUhleWU0QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-03-046",
+    "date": "2026-12-03",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Novo Nordisk (NVO) After The Downgrade Is The Obesity Story Still Mispriced - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQczdLX0pwa1JCNjBoLW1DTkkzYVkwM1JmWnd4T0NRX1N6anllUHo3VDZiUFFkV1FSRGMzajlZTW8tc1NvaTlnY0NKcTFOb2oyM2xVenlHeV90ejZWcjd3QVlKNzFCV1B0cWtRcXppd3",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczdLX0pwa1JCNjBoLW1DTkkzYVkwM1JmWnd4T0NRX1N6anllUHo3VDZiUFFkV1FSRGMzajlZTW8tc1NvaTlnY0NKcTFOb2oyM2xVenlHeV90ejZWcjd3QVlKNzFCV1B0cWtRcXppd3dUOXdHQ25kanRhQTJHRDczdEFPaFNhLTNuNWI2d2xrNmRWTlo4eWRxUnJzNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-03-047",
+    "date": "2026-12-03",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Novo opens $250M AI-focused R&D facility in Waltham alongside incubator program - Fierce Biotech",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnNCQU03V1JrX3lodFVtQ0Z1MFZQNFRPa0xWNTU5d1JfU3lCUl84bTNoUUt0TTZRRi1GMXBHaHBNYkdnMWpBMzlwVDRUTzMxM25uY1RoaW1ZalhJOGFBbGoyeWcxNnVjTWRMdk95cG",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnNCQU03V1JrX3lodFVtQ0Z1MFZQNFRPa0xWNTU5d1JfU3lCUl84bTNoUUt0TTZRRi1GMXBHaHBNYkdnMWpBMzlwVDRUTzMxM25uY1RoaW1ZalhJOGFBbGoyeWcxNnVjTWRMdk95cGJSd3NmcU5mallHQ0JuR0lzQ0FMdURFbjYzUE80S25Rc0RkVEtwY1MyMDZhaEZZTWl2ZEFjWG9acw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sanofi-2026-12-03-048",
+    "date": "2026-12-03",
+    "companies": [
+      "sanofi"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Correcting the Message: Sanofi Commitments Confirm the Commission’s Approach to Pharmaceutical Disparagement - Mayer Brown",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRVVMY1BodUhrcDZVdXVaRlhuNmdDWHpMSEhjR0xXTzdPSWNZWUVBY0YwSGtGbkgyVExXc21tWlRmZUNIemVUXzlTSHB2M3NwRVdkcmVBdEQ3WG9wdm8tNUFrelNFR3FCcFVwMmNBTU",
+    "sources": [
+      {
+        "name": "sanofi",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRVVMY1BodUhrcDZVdXVaRlhuNmdDWHpMSEhjR0xXTzdPSWNZWUVBY0YwSGtGbkgyVExXc21tWlRmZUNIemVUXzlTSHB2M3NwRVdkcmVBdEQ3WG9wdm8tNUFrelNFR3FCcFVwMmNBTU4tTnBaN0tUY3BHcHlOakw3Ym13amFPM2RxNkdfaW9pRkZtWlJzclhPcFVMemV0NHpNQkVqa1o1X19JR2ttWHdkcU5iUUgtc3VqSlg3dmE0MDZzWWNBeS1LSTBzMjAwa3hZb1RfTTZnSnpBbGZHODk4VkJmcmlJN3Y1WXVraU00QVhxUDM3clpzQjNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mckesson-2026-12-03-049",
+    "date": "2026-12-03",
+    "companies": [
+      "mckesson"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "McKesson Secures Term Loan with Bank Syndicate - Briefs Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdThFb0dsYWpwYmw3NExGUHNQNmxmMThnOHdQVEt5X0wtZFItYW9mbjJFUU9KV0JzMFl6Z0UxTzV3cWpKQmx4cEUxdEZZZGkyS3BpOGRLYXIzTG5vZ0w5eDVCQkVzMmh2T0ZEV2E5MF",
+    "sources": [
+      {
+        "name": "mckesson",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdThFb0dsYWpwYmw3NExGUHNQNmxmMThnOHdQVEt5X0wtZFItYW9mbjJFUU9KV0JzMFl6Z0UxTzV3cWpKQmx4cEUxdEZZZGkyS3BpOGRLYXIzTG5vZ0w5eDVCQkVzMmh2T0ZEV2E5MFRlaVo3X3R0T0lWUFNLcEVoR21ZRmtfSWZhT29nUE5DNzA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mckesson-2026-12-03-050",
+    "date": "2026-12-03",
+    "companies": [
+      "mckesson"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "negative",
+    "title": "McKesson secures $3 billion delayed draw term loan facility, SEC filing shows - CEO Economy",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFc5T1pUZUgwNy0tOU0wX0hzOUtZTVNWMkhGLVVfdTdFVTRlZncxT3M5b3lWSVpHMnlCbVFSd0pYVzRIRl90TEpPX2k0Uk5TYzhCR3lIS0M0aFNoWVNsQ1BhdFNDRUxnc2dVdUtaUE",
+    "sources": [
+      {
+        "name": "mckesson",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFc5T1pUZUgwNy0tOU0wX0hzOUtZTVNWMkhGLVVfdTdFVTRlZncxT3M5b3lWSVpHMnlCbVFSd0pYVzRIRl90TEpPX2k0Uk5TYzhCR3lIS0M0aFNoWVNsQ1BhdFNDRUxnc2dVdUtaUEJULVhsdWtORmlIVnZ4UEJ1Mm9GRGxESW5ROFJPTWtBWktEaGZxOTV6MFlzUEJmRjY1TDJn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-051",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Arrowhead details updated data for RNAi obesity drug",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/B8skdLPZ6KYO7FCj1ShC9OeNH5LToePN7KRMVoJHoGs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUxMTk4ODQ3LmpwZw==",
+    "sources": [
+      {
+        "name": "biopharma_dive",
+        "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-052",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/Uto2VRn61o7u_sFbw6zPAlwZMdRxZOBYNj0bVh4-oRI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CaW9nZW5fUGhvdG9fMy5KUEc=.webp\"/></di",
+    "sources": [
+      {
+        "name": "biopharma_dive",
+        "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-053",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "5 pharma policy fights to watch in the next Congress",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hO",
+    "sources": [
+      {
+        "name": "biopharma_dive",
+        "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-054",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FDA Approves Tirabrutinib as First Drug for Rare and Aggressive Brain Cancer, Primary CNS Lymphoma - Oncodaily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9ucXJkTmNJSVQzdHdfS0I0eTYwdzdIRnNVVGJreHRhVVFTdHBPVGxzbnJNcUtMMy01WU9BMWpBT2F2MXF6YWhZdFNYVlV2WXNYZ01qcFUzWUNLZUk4cXFJM1RJMGxiaXdQeHRJb1FsNn",
+    "sources": [
+      {
+        "name": "google_news_pharma",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ucXJkTmNJSVQzdHdfS0I0eTYwdzdIRnNVVGJreHRhVVFTdHBPVGxzbnJNcUtMMy01WU9BMWpBT2F2MXF6YWhZdFNYVlV2WXNYZ01qcFUzWUNLZUk4cXFJM1RJMGxiaXdQeHRJb1FsNngzcXNpRlJV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-055",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FDA Approves Orphan Drug for Rare Brain Cancer - PharmTech.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQS012SEZQWW9xbjdPWVE5YmFRc0ZpOVJDNmZTMVlvODdCcEtzX1AtX0FwdlRtUnJCZktFZUdiME9halM0SHJOY3lEcWRJTVNwbDJMbm5DVjZEMjU5RFc1aWFrZWg1SnJYRm1qUmZKal",
+    "sources": [
+      {
+        "name": "google_news_pharma",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS012SEZQWW9xbjdPWVE5YmFRc0ZpOVJDNmZTMVlvODdCcEtzX1AtX0FwdlRtUnJCZktFZUdiME9halM0SHJOY3lEcWRJTVNwbDJMbm5DVjZEMjU5RFc1aWFrZWg1SnJYRm1qUmZKalhwRXFVZXNjcFNzU1N1UUpYTUd1TQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-056",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ono Pharmaceutical's VELEXBRU gets FDA accelerated approval - Mugglehead Investment Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmR6VHlnTk0tUFdYSWQ4RWExVHJSb1dhLVhhcEFYMTRTaWhwbmlETzJYWVBDdV9jYXZKOEx0M1p3LXNpNS1OZmpTVHRZWW9SYzFMTkNTOHVqQjk2bWFDQ3g0MUJmcmRNN01aREVCSl",
+    "sources": [
+      {
+        "name": "google_news_pharma",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmR6VHlnTk0tUFdYSWQ4RWExVHJSb1dhLVhhcEFYMTRTaWhwbmlETzJYWVBDdV9jYXZKOEx0M1p3LXNpNS1OZmpTVHRZWW9SYzFMTkNTOHVqQjk2bWFDQ3g0MUJmcmRNN01aREVCSlU2NFZFUHRJcE5lTDNuQVNXblI4M1oxdHJYNjF6Z2EyQWJiY2dHamgwRWZ2VQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pfizer-2026-12-03-057",
+    "date": "2026-12-03",
+    "companies": [
+      "pfizer"
+    ],
+    "topics": [
+      "drug_approval",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Why Is Pfizer (PFE) Down 7.1% Since Last Earnings Report? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkJ5bDBTSXRvTjMtWTFyTHZQTHBnSk5pN016LVBIN09NcDRtVTdNLXlKWHU3NnJoM2dValRVSzR4U2Y5bjY0SXA2SFU4dUtRM1VKMXhEUEFtQ19iR3RST2dTSGlITTNTSkxfTUZyN3",
+    "sources": [
+      {
+        "name": "pfizer_news",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkJ5bDBTSXRvTjMtWTFyTHZQTHBnSk5pN016LVBIN09NcDRtVTdNLXlKWHU3NnJoM2dValRVSzR4U2Y5bjY0SXA2SFU4dUtRM1VKMXhEUEFtQ19iR3RST2dTSGlITTNTSkxfTUZyN3FmNlZHQXhBV0JLR3BQaEwwdkhiVHpyclNfRWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pfizer-2026-12-03-058",
+    "date": "2026-12-03",
+    "companies": [
+      "pfizer"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FDA Accepts Pfizer’s LITFULO Application for Vitiligo Treatment - Voice of Healthcare",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQblRTVnBLNWFxUV9mU2RheXNubGZJRzB4ZkFpckZiYXhJQUhTZGhCd0dnSkNSRFAxNzBBYThRZkJxUFo1cGxhNkRGaE1hZm9VX1NqbDVna3IxWWlMWHFVQzJnT21DUG9rb05icU1uRk",
+    "sources": [
+      {
+        "name": "pfizer_news",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQblRTVnBLNWFxUV9mU2RheXNubGZJRzB4ZkFpckZiYXhJQUhTZGhCd0dnSkNSRFAxNzBBYThRZkJxUFo1cGxhNkRGaE1hZm9VX1NqbDVna3IxWWlMWHFVQzJnT21DUG9rb05icU1uRkhCbjFJdHMyR3ZBT3N3Y21EMW9vTzBLdmRENHNvZ2hWNVM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pfizer-2026-12-03-059",
+    "date": "2026-12-03",
+    "companies": [
+      "pfizer"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "positive",
+    "title": "FDA Accepts Pfizer's Filing for Expanded Use of Litfulo in Vitiligo - Zacks Investment Research",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWTNRalNtbmdHb2w2RWFENzRVNE9nWG5iTzBQYmMxTjEzUlZSZlAyc0kyZjdJZjFYcjRVMVFIR1ZMbE9xblVGVURTTUNBQUpRNWx5YXF3akdubHBvWmNJaFNjbXpnYmVEaVNlLWhwZm",
+    "sources": [
+      {
+        "name": "pfizer_news",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWTNRalNtbmdHb2w2RWFENzRVNE9nWG5iTzBQYmMxTjEzUlZSZlAyc0kyZjdJZjFYcjRVMVFIR1ZMbE9xblVGVURTTUNBQUpRNWx5YXF3akdubHBvWmNJaFNjbXpnYmVEaVNlLWhwZmJtcTEwWGdpX0xBdmtYd0xWX3FSc21xRDdyb2w4eVBaa2VSaV80VWdZemRkeGJRMmVGMTdteDJ3WVNnSGM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-060",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Alethio advances novel ET antibody programme",
+    "summary": "<p>ASH spotlight for first-in-class candidate</p>\n<p><img src=\"https://pharmatimes.com/wp-content/uploads/2023/12/connect_people.jpg\" style=\"display: block; margin: 1em auto\"></p>\n",
+    "sources": [
+      {
+        "name": "pharma_times",
+        "url": "https://pharmatimes.com/news/alethio-advances-novel-et-antibody-programme/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-061",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "£39m funding boost for NHS clinical trials",
+    "summary": "<p>Investment targets research capacity across England</p>\n<p><img src=\"https://pharmatimes.com/wp-content/uploads/2023/08/NHS-5.jpg\" style=\"display: block; margin: 1em auto\"></p>\n",
+    "sources": [
+      {
+        "name": "pharma_times",
+        "url": "https://pharmatimes.com/news/39m-funding-boost-for-nhs-clinical-trials/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-062",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Auchincloss steers away from IRA, proposes four new drug bills",
+    "summary": "While many Democrats weigh aggressive new measures to rein in the price of drugs, Rep. Jake Auchincloss (D-MA) and five other colleagues are proposing a different, bipartisan route before his party ta",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-063",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
+    "summary": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday.\n\n The agency greenlit Ono Pharma's Velexbru (tirab",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-064",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
+    "summary": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma.\n\n GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across ",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-065",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What NYC’s healthcare pros are talking about",
+    "summary": "Yesterday, I stopped by the annual Forbes Healthcare Summit in NYC, to find out what’s on people’s minds across health systems and health tech startups. Here are a few things that stood out to me ...",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/what-nycs-healthcare-pros-are-talking-about/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-066",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "biotech_funding",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
+    "summary": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one .",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-067",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Four burning questions after Summit's positive global study",
+    "summary": "Summit Therapeutics is one step closer to finding out whether its much-ballyhooed experimental cancer drug will live up to all the hype.\n\n The biotech achieved a positive Phase 3 readout for ivonescim",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-068",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Resolvd raises $7M to fix hospital supply chains with AI",
+    "summary": "Plenty of hospitals are investing in AI tools that can help them drive more revenue. The next step, according to Ananth Manivannan, is to use the technology to tackle their costs.\n\n ...",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-03-069",
+    "date": "2026-12-03",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "J&J, WuXi AppTec expand US presence as Bayer, WuXi Biologics grow in China",
+    "summary": "J&amp;J's $850M commitment: The drugmaker said it plans to spend nearly $750 million across three facilities in Puerto Rico and more than $100 million on expanding its electrophysiology R&amp;D capabi",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/jj-wuxi-apptec-expand-us-presence-as-bayer-wuxi-biologics-grow-in-china/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-070",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Flagship's Pioneering Medicines enters clinic with Rhythm-like obesity drug",
+    "summary": "Flagship Pioneering's internal drug development team is finally entering the clinic, about seven years after the biotech incubator set up Pioneering Medicines.\n\n And the group is going into what has b",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/flagships-pioneering-medicines-enters-clinic-with-rhythm-like-obesity-drug/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-071",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
+    "summary": "Biogen’s experimental lupus drug litifilimab failed a pair of Phase 3 studies in a systemic version of the disease, the company said Thursday. But the therapy succeeded in a separate Phase 3 trial for",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-072",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "biotech_funding"
+    ],
+    "impact": "neutral",
+    "title": "Blackbird Health raises $32M Series B for pediatric mental health",
+    "summary": "Pediatric mental health startup Blackbird Health has raised new funding, Endpoints News learned exclusively.\n\n Blackbird treats a range of mental health and neurodevelopmental conditions both virtuall",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-073",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+    "summary": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&#38;D spending for newly launched medicines.",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-074",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "STAT+: Hospital use of generative AI explodes, data show",
+    "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-075",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
+    "summary": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm.",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-076",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
+    "summary": "Roughly one-third of U.S. adults reported in a new poll that they or someone in their household didn't seek needed medical treatment in the past three months due to the&#8230;",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-077",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "STAT+: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more",
+    "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an immunology drug seen as one of its most important growth drivers",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-078",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
+    "summary": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke.",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-079",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
+    "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver.",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
         "type": "rss"
       }
     ]
@@ -1572,6 +3385,175 @@
       {
         "name": "statnews",
         "url": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-02-060",
+    "date": "2026-12-02",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Teva Pharmaceutical Industries Sees 2027 Growth Despite AUSTEDO Pricing Pressure - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUo5YkpwbkszVE15Y2lBbkZ5TXhoR3dmalFVX3Vfbl9jUnN4VlEtRmhaLVZadENDTFNubTlCWVhidnhnaFVJeWR2LTVqc1ZNM2lqOTluVy1jMkQyZF9UR1Vzc3RNZWotUU5wbXRZek",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUo5YkpwbkszVE15Y2lBbkZ5TXhoR3dmalFVX3Vfbl9jUnN4VlEtRmhaLVZadENDTFNubTlCWVhidnhnaFVJeWR2LTVqc1ZNM2lqOTluVy1jMkQyZF9UR1Vzc3RNZWotUU5wbXRZekdkOFBrSXQ4NVRFVWRMN0Rad0o0NTFlRktBNFlYSTBOYVNZbDM1Y3RDcjMzTG50aUlZcHpF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-02-061",
+    "date": "2026-12-02",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TEVA PHARMACEUTICAL INDS LTD. R (TEVA.F) valuation measures and financial statistics - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE16YUYwUnpGZVpEbzFpdXpURnFGeTlIajdONGJpNV9lb3o4MDNuQWZKQ19tbUdWN1lzYnVRbmEtdDc4cDVhRUNoSHZqR0JLRThDR0Y2RGVHQnpXaG5vaEg5dXZfRlBLUkhP?oc=5\" tar",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16YUYwUnpGZVpEbzFpdXpURnFGeTlIajdONGJpNV9lb3o4MDNuQWZKQ19tbUdWN1lzYnVRbmEtdDc4cDVhRUNoSHZqR0JLRThDR0Y2RGVHQnpXaG5vaEg5dXZfRlBLUkhP?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-02-062",
+    "date": "2026-12-02",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TEVA PHARMACEUTICAL INDS LTD. R (TEVA.F) options chain - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zemJCbUlzRVVRRW1UVkJjUFJkUmROMnpHa1hKSXBXNHBCbVFFc1c4YngzUTNralJwVGUtNndOZXpoNmdqX2dsczZSVFpqQnZmQ3FLZGppMG9mY284OVRJ?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zemJCbUlzRVVRRW1UVkJjUFJkUmROMnpHa1hKSXBXNHBCbVFFc1c4YngzUTNralJwVGUtNndOZXpoNmdqX2dsczZSVFpqQnZmQ3FLZGppMG9mY284OVRJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lonza-2026-12-02-063",
+    "date": "2026-12-02",
+    "companies": [
+      "lonza"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lonza Group AG (LONN.SW) stock price, news, quote and history - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UYmN0aHZ6VFZXaE9wRzRmeU9wZU4xb1dia0FyWnlDRWljMmVENmNIam4zSnE2a2pxR0NGaXQtQTBjNE5RSmIxTGhSSGJJZFVKOXpNc1p3?oc=5\" target=\"_blank\">Lonza Group",
+    "sources": [
+      {
+        "name": "lonza",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UYmN0aHZ6VFZXaE9wRzRmeU9wZU4xb1dia0FyWnlDRWljMmVENmNIam4zSnE2a2pxR0NGaXQtQTBjNE5RSmIxTGhSSGJJZFVKOXpNc1p3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-02-064",
+    "date": "2026-12-02",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Novo’s Ozempic® pill, the only oral GLP-1 peptide for adults with type 2 diabetes, now FDA-approved in a higher 25 mg dose - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGNqdXZPVXVoMXpMd25kdFdWZFJyUzEzMmdfMVdJa0hHQzVwSWpfd0pGUG1CSFpzWEZYcXdTczhjcVZINzBGeXd1WWFWZnV2OWhSUUN4WFhxckV3dDdkQlBmVzV6eFBUS2tKSFUzNX",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGNqdXZPVXVoMXpMd25kdFdWZFJyUzEzMmdfMVdJa0hHQzVwSWpfd0pGUG1CSFpzWEZYcXdTczhjcVZINzBGeXd1WWFWZnV2OWhSUUN4WFhxckV3dDdkQlBmVzV6eFBUS2tKSFUzNXRVcTdMS2F1NzFNS1E3Tkhpd1Bhc0NRYjlYSUstZFFwazV4Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sanofi-2026-12-02-065",
+    "date": "2026-12-02",
+    "companies": [
+      "sanofi"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Stock Watch: Bayer, Sanofi And Regeneron, Masters Or Apprentices? - insights.citeline.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXRFc0tJUUg5U0FMdll6Z0xGSnRBRzN0dmFNN0s4UkJPZW84c1FMSmJyZ3JvZlNGWjhOZU1YSG9FYmpaVklwMktzNHdTQk9rUDVNMkdHcTNJNWFuSGFBUENTRWxrMjBPY1lMT0ZlbE",
+    "sources": [
+      {
+        "name": "sanofi",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXRFc0tJUUg5U0FMdll6Z0xGSnRBRzN0dmFNN0s4UkJPZW84c1FMSmJyZ3JvZlNGWjhOZU1YSG9FYmpaVklwMktzNHdTQk9rUDVNMkdHcTNJNWFuSGFBUENTRWxrMjBPY1lMT0ZlbEpFZkZYYTNmcFowYXRoS2VxeEtHNW4wNW5JZk4zaEl0a3hiY210MkdWQUtkbGpMYW1BbXMwSzRYM3VNaDJ0WlA2eXVNcmMtdW1DRXIwOXZFZWdVWEJCTkh1ZEw5V2pWcDNTTk9oSFFYbG9FN1E3aXow?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cardinal-2026-12-02-066",
+    "date": "2026-12-02",
+    "companies": [
+      "cardinal"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What Is Driving Cardinal Health Stock? - Trefis",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPdVJOSjdxOFl6UlJXQTNyT05vUjVsWVpBZHdDTEozeHRSZEt4Z1FIZWx0dFBDekVtT1RUcElsdHhLZHFUNTQyVWhQZEpzeEZ1b21Xd2ZwWDlzLW4tYmNuQUdDVnpfZkxXMklDckdwTH",
+    "sources": [
+      {
+        "name": "cardinal",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdVJOSjdxOFl6UlJXQTNyT05vUjVsWVpBZHdDTEozeHRSZEt4Z1FIZWx0dFBDekVtT1RUcElsdHhLZHFUNTQyVWhQZEpzeEZ1b21Xd2ZwWDlzLW4tYmNuQUdDVnpfZkxXMklDckdwTHJNVF93RzJFSnQxX2FJUWc0ajFEV3BpTXRpQlhFTy1LOHhpMkdTNm91aVRqY1lwQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cardinal-2026-12-02-067",
+    "date": "2026-12-02",
+    "companies": [
+      "cardinal"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BofA Securities Maintains Cardinal Health(CAH.US) With Buy Rating, Maintains Target Price $320 - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdnVicHNmdVVPNjlROFk5VzQxM0VtdXhfZXpTVUQ3SDZUbGxFNVV1UFh4RE1lN3ZDdi1SeUZWTkRsdDFDQ3EwalBiNU9sLTE1VjJMejhQbnA0bnRIS0NMZGN0VmJlTnRHTzVhbUV4Y2",
+    "sources": [
+      {
+        "name": "cardinal",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdnVicHNmdVVPNjlROFk5VzQxM0VtdXhfZXpTVUQ3SDZUbGxFNVV1UFh4RE1lN3ZDdi1SeUZWTkRsdDFDQ3EwalBiNU9sLTE1VjJMejhQbnA0bnRIS0NMZGN0VmJlTnRHTzVhbUV4Y2ZITnB4cFNwTERETFdYM1A0azcyc2Z5a1NiMGhiZnVUSVMtMXVvdGlURXRIbDg3aWptVzFHVEtPZkw0b21hdGZnQXRiMFNURmFz?oc=5",
         "type": "rss"
       }
     ]
@@ -3459,6 +5441,133 @@
       {
         "name": "pfizer_news",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVE9ObGlyb1pzcXdCREpPZm9iaUwwNTdvbTY1WUx0RkYzS3pyN3lSdTJIT1RTekxQUkV3MGZHNGU0Z1FpMWsxSzh5a2JEUUVtMlNUaFRpUEJ0VjVzOUlxQTV0TGF6eVd0RUJKR2k3ellLYXVsZVRLRVhXbE5Ga2pscERub1ppRDlnUlV1anhKZFJMRV9rRjd2X0pR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-01-095",
+    "date": "2026-12-01",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Teva Pharmaceutical Industries Maps Immunology Pipeline, Targets Wider WELTRUZA Access - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcG1ueFFJNTZLTXdzNFZLTHBpMzFTLUQzSkZsQ3oxS1RraDJ5algwdXdteUp0ZUFob3ZOOFFCZlZ5aG5DVFZvdHAxR3ZYNzhmVU00UkJKTVNxRzFna2d4WnFGZHVUcEY2VkJzdkQ2MG",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcG1ueFFJNTZLTXdzNFZLTHBpMzFTLUQzSkZsQ3oxS1RraDJ5algwdXdteUp0ZUFob3ZOOFFCZlZ5aG5DVFZvdHAxR3ZYNzhmVU00UkJKTVNxRzFna2d4WnFGZHVUcEY2VkJzdkQ2MGNxZndFeHdWNU5jNl9RNm1TZjlNUGRKam5WcUNuWXBNVzAxR09FZTl1TU44LXZxTVNxT19QdWZzbHZrYmw5N2xCR2FSWGlfRFVZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-01-096",
+    "date": "2026-12-01",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TEVA PHARMACEUTICAL INDS LTD. R (TEVA.F) latest stock news and headlines - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZmNqQ3AyXzEyRjkxa195YUFaLTFpWmVRLWlKZUx3R0loa1FTd01VRmJfUkRzb3FXeFR4SldFZzBfc0NKRDRiVTRzRzNOb0hLbU8yaDVYdXl5Rms?oc=5\" target=\"_blank\">TEVA",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZmNqQ3AyXzEyRjkxa195YUFaLTFpWmVRLWlKZUx3R0loa1FTd01VRmJfUkRzb3FXeFR4SldFZzBfc0NKRDRiVTRzRzNOb0hLbU8yaDVYdXl5Rms?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-01-097",
+    "date": "2026-12-01",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TEVA PHARMACEUTICAL INDS LTD. R (TEVA.F) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NcjJvMFhXSDRxQmZsNktBQWtsYVZJcTVjb2ppbXkycEV4WUFnYUlrVm93N0hBUy1Tc3NMYm9NLTZQb1NaM1pyT0stdzZNSTY2YXhTUQ?oc=5\" target=\"_blank\">TEVA PHARMACE",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NcjJvMFhXSDRxQmZsNktBQWtsYVZJcTVjb2ppbXkycEV4WUFnYUlrVm93N0hBUy1Tc3NMYm9NLTZQb1NaM1pyT0stdzZNSTY2YXhTUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-01-098",
+    "date": "2026-12-01",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TEVA PHARMACEUTICAL INDS LTD. R (TEVA.F) interactive stock chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSTRDVFZQSnRTODBhMWlxLVNBVlZoNGkzYTVuTURUSzNib2xmOXZ2ZDN2SkVISl9rb2wzYzg4ejZMVS04azFnSmRDNnE2dU1LV3V2MXBVZlZYanFu?oc=5\" target=\"_blank\">TEV",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSTRDVFZQSnRTODBhMWlxLVNBVlZoNGkzYTVuTURUSzNib2xmOXZ2ZDN2SkVISl9rb2wzYzg4ejZMVS04azFnSmRDNnE2dU1LV3V2MXBVZlZYanFu?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-01-099",
+    "date": "2026-12-01",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bronstein, Gewirtz & Grossman, LLC Is Investigating Teva Pharmace - The National Law Review",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXpIX0JvazZRc2lLb0hqclo0aGJSVHg0aXFKYmtBeUxtaXJDM2hObXlMQy1LN2lQY0ZWRnpMaTdlUkgtOXdobXhSaWl3clpscGNReDRSVTNRYk8ycjRCVlQzaURQcXVIYkNYWGRMRl",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXpIX0JvazZRc2lLb0hqclo0aGJSVHg0aXFKYmtBeUxtaXJDM2hObXlMQy1LN2lQY0ZWRnpMaTdlUkgtOXdobXhSaWl3clpscGNReDRSVTNRYk8ycjRCVlQzaURQcXVIYkNYWGRMRlE1dkxOWk9BOGdVeEZWNjUwWjZudTdjUmZNWjRCa24wZ0diOUl6MEdOczJvM2dKaEZ0ZGNYTWs5WW9vNW5BZkxSNnNxRzFSZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pfizer-2026-12-01-100",
+    "date": "2026-12-01",
+    "companies": [
+      "pfizer"
+    ],
+    "topics": [
+      "drug_approval",
+      "glp1_obesity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Pfizer Is Running 10 Phase 3 Obesity Trials This Year. Here's What a Monthly GLP-1 Could Do for the Stock - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPckh6eVVBN01NUXY1UTZfVlFGekpPMHFEZ3BjcG4yZGNpLWp1ci1BdzQtdWliRTdFamNPSHNVRFVoRmFqOVBzRW1LdGp0WmZEMVNGTUFLUF93MzRmUGJSS0g5Y0dVUE1kbHZ1TUZOZm",
+    "sources": [
+      {
+        "name": "pfizer_news",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckh6eVVBN01NUXY1UTZfVlFGekpPMHFEZ3BjcG4yZGNpLWp1ci1BdzQtdWliRTdFamNPSHNVRFVoRmFqOVBzRW1LdGp0WmZEMVNGTUFLUF93MzRmUGJSS0g5Y0dVUE1kbHZ1TUZOZm54QWFIWDhtQ3JDWmQ4S2hPdDlpOWpFVXQwa3NoSkU0VQ?oc=5",
         "type": "rss"
       }
     ]

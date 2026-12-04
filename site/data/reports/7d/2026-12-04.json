@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-04",
+  "date_range": {
+    "start": "2026-11-28",
+    "end": "2026-12-04"
+  },
+  "generated_at": "2026-12-04T16:46:45.396289Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "novartis-2026-11-30-022",
+      "date": "2026-11-30",
+      "title": "Novartis vs AstraZeneca: growth, value, and profitability compared - Investing.com",
+      "importance_score": 0.95
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "drug_approval": {
+      "this_week": 100,
+      "last_week": 182,
+      "week_over_week_change": "-45%",
+      "sentiment_this_week": 0.04
+    },
+    "industry_general": {
+      "this_week": 97,
+      "last_week": 196,
+      "week_over_week_change": "-51%",
+      "sentiment_this_week": 0.04
+    },
+    "earnings": {
+      "this_week": 5,
+      "last_week": 10,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.2
+    },
+    "glp1_obesity": {
+      "this_week": 18,
+      "last_week": 12,
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": 0.02
+    },
+    "gmp_inspection": {
+      "this_week": 2,
+      "last_week": 1,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": 0.0
+    },
+    "patent_cliff": {
+      "this_week": 2,
+      "last_week": 5,
+      "week_over_week_change": "-60%",
+      "sentiment_this_week": 0.0
+    },
+    "biotech_funding": {
+      "this_week": 1,
+      "last_week": 2,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "jnj": {
+      "event_count": 17,
+      "sentiment_avg": 0.03,
+      "rank": 2
+    },
+    "astrazeneca": {
+      "event_count": 15,
+      "sentiment_avg": 0.03,
+      "rank": 3
+    },
+    "merck": {
+      "event_count": 10,
+      "sentiment_avg": 0.15,
+      "rank": 4
+    },
+    "novo_nordisk": {
+      "event_count": 28,
+      "sentiment_avg": 0.05,
+      "rank": 1
+    },
+    "mckesson": {
+      "event_count": 4,
+      "sentiment_avg": 0.25,
+      "rank": 6
+    },
+    "pfizer": {
+      "event_count": 4,
+      "sentiment_avg": -0.25,
+      "rank": 7
+    },
+    "teva": {
+      "event_count": 7,
+      "sentiment_avg": -0.0,
+      "rank": 5
+    },
+    "eli_lilly": {
+      "event_count": 4,
+      "sentiment_avg": 0.25,
+      "rank": 8
+    },
+    "cardinal": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "novartis": {
+      "event_count": 2,
+      "sentiment_avg": -0.25,
+      "rank": 12
+    },
+    "sanofi": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "cencora": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "dr_reddy": {
+      "event_count": 1,
+      "sentiment_avg": 1.0,
+      "rank": 14
+    },
+    "tci": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 15
+    },
+    "roche": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 376,
+        "last": 354,
+        "change_pct": 6.2
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-28",
+      "event_count": 20,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 10,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 69,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 100,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 67,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 79,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 31,
+      "sentiment_avg": 0.11
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-28 ~ 2026-12-04）共 376 則事件，重點為「Novartis vs AstraZeneca: growth, value, and pro...」。輝瑞、Novartis情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "輝瑞",
+        "reason": "本週情緒偏負面（-0.2），共 4 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Novartis",
+        "reason": "本週情緒偏負面（-0.2），共 2 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "J&J",
+        "reason": "本週出現 17 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
