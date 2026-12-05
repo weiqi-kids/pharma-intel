@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:57:07.572016Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "pfizer-2026-12-05-016",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "PFIZER CDR (CAD HEDGED) (PFE.NE) Q1 FY2025 earnings call transcript - Yahoo Finance",
+      "companies": [
+        "pfizer"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHluYlRsUmtpTjdpbWZMQ0lFMWowTTV2ZWhxZjA4cHViMU9yY3NiMHYyQ2NPMDlZWmwtbENRdzJqc2Rsa1dRb1ktak1MNzFxcGhhX1VYNS01T25oZGlXRGxON0lQa1ZBVzl5UkczT2NxYTYzSXFrMXVHSzNqdkNvT3dXVG16cGlMUGJFV2dQeFZtQQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "abbvie-2026-12-05-011",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "AbbVie vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027? - Yahoo Finance",
+      "companies": [
+        "abbvie",
+        "jnj"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2ZhWnVLREFWWXoweURaNFg2MjBwSHlQc3VGckc5dE9HU1ItYVhRbnBEQWJWS3hiNkVZZExELUVmWmxkYmExZExib2xRV0VKS21yQ002Q1FWd20zSlZmRVpjbW5ZbU1fVVR5ZWc4TGIwMU9uemEzTGZrOVlfdzBwUHNEM2lQYVJWdWNfYklwcVZEbVR1ZmgxYnFONlhjQQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-05-013",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "First weight-loss pill hits Irish pharmacies in January - The Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalQxVF9SejNJQ1N6M3VKenRIT1lVNS1WVE44bWFOU0hSVWhVdXdOdzF5YVdHVENjTWFUT0NLd0s2SkZDczdHTUxRcVNkLXoxbTl5V1ROZVZHSkR0TWNNVFF5bDV6dzZqN183dXJVVkpsYnpCd3dCNnVBeHVGZGl0eHVReEt2TDU0d0JVZXBtVEhDMjRJZFJoakJ6TjhSVW9uMmRvS3dGR3J5bE9kNlBNODVUemhjRmJJeVE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "teva-2026-12-05-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "TEVA PHARMACEUTICAL INDS LTD. R (TEVA.F) cash flow - Yahoo Finance UK",
+      "companies": [
+        "teva"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fSmQwVlJaekZWM3V4Q2V0aUtQeU1mcFpRX3dSZEk0aVJIN3hlTFYzRXI0QnpGQ0lCVmZGaHUtd2czR2o3RTluLVV0cUZadmViWGpUdnd6RmxjaE5YZTVQTm1B?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "teva-2026-12-05-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "TEVA PHARMACEUTICAL INDS LTD. R (TEVA.F) income statement - Yahoo Finance UK",
+      "companies": [
+        "teva"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DRHJLeldoZWxGdnhFUDNoZ2ZrSFU0dS1PMVFoeXQySXJ2V3U4UE5EN0ZHNlJoTEhLTGVhOHRxUWxTaWtQZFltQ0xXVGkxMktpZ3FnM1IwSjFtX2tGN2hxaEtEYw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.07,
+      "sentiment_7d_avg": null
+    },
+    "patent_cliff": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "glp1_obesity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "biotech_funding": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 16,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "teva",
+        "count": 2
+      },
+      {
+        "id": "roche",
+        "count": 2
+      },
+      {
+        "id": "abbvie",
+        "count": 1
+      },
+      {
+        "id": "jnj",
+        "count": 1
+      },
+      {
+        "id": "novo_nordisk",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 14
+      },
+      {
+        "id": "drug_approval",
+        "count": 13
+      },
+      {
+        "id": "patent_cliff",
+        "count": 7
+      },
+      {
+        "id": "glp1_obesity",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 434,
+    "dup_title": 271,
+    "too_old": 71,
+    "gate1_blocked": 10,
+    "gate2_blocked": 32,
+    "passed": 50,
+    "pass_rate": "30.7%",
+    "gate2_block_rate": "19.6%",
+    "gate2_samples": [
+      "Lonza Group Closes CHF2 Billion Capsules & Health Ingredients Unit Sale - marketscreener.com",
+      "Lonza Completes Divestment of Capsules & Health Ingredients Business to Lone Star Funds - marketscre",
+      "Lonza Group Ltd (LO3.SG) Seasonal returns chart - Yahoo Finance UK",
+      "Lonza Group Ltd (LZAGY) Seasonal returns chart - Yahoo Finance UK",
+      "Lonza Group AG (LONN.VI) Seasonal returns chart - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為Teva、Roche、AbbVie相關動態：「PFIZER CDR (CAD HEDGED) (PFE.NE) Q1 FY2025 earnings call ...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "PFIZER CDR (CAD HEDGED) (PFE.NE) Q1 FY2025 earnings call transcript - Yahoo F...（藥物核准、法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "AbbVie vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027...（藥物核准、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
