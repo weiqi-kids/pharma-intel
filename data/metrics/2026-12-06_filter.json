@@ -1,0 +1,16 @@
+{
+  "total_raw": 391,
+  "dup_title": 275,
+  "no_date": 0,
+  "too_old": 61,
+  "gate1_fail": 10,
+  "gate2_fail": 25,
+  "passed": 20,
+  "gate2_samples": [
+    "News by CNBC TV18 on TradingView, 2026-12-06 — cnbctv:945f122a2094b:0 - TradingView",
+    "Lonza Completes Divestment of Capsules & Health Ingredients Business to Lone Star Funds - TradingVie",
+    "Lonza Group Closes CHF2 Billion Capsules & Health Ingredients Unit Sale - marketscreener.com",
+    "Lonza Group Ltd (LO3.SG) Seasonal returns chart - Yahoo Finance UK",
+    "Lonza Group AG (LONN.VI) Seasonal returns chart - Yahoo Finance Australia"
+  ]
+}
