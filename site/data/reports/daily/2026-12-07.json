@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:36:47.667897Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "astrazeneca-2026-12-07-031",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "AstraZeneca (NYSE:AZN): A Dividend Quality Case Built on Profitability and Financial Health - ChartMill",
+      "companies": [
+        "astrazeneca"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNHhrczFkakRSdEszOFl3Z1prVXdRa0EwOTdpeng3TldkLTA2d1VTbFdKUGJVX1Jkc056OGVQd1NBUlJsc29mZ2tJUUktc0F1QnZhQnR0SGhmSWtRSUlNVkZvcHFoeHlCLWNoOTQtTURQS3k5QkR1TWotbkxJeTBFNUEwVlg1bWlqYWQySUcwZllhelpwQ0djVm9QNUhmM0FUM01UVFpRVGVyLXd3UmZaTGtpenJib0lnc3FSUHlPVGdXWlNncjFmSER1NzM1c2dVUTVKeQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-07-065",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "glp1_obesity",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss"
+    },
+    {
+      "rank": 3,
+      "event_id": "roche-2026-12-07-057",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
+      "companies": [
+        "roche",
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://endpoints.news/ash26-roches-lukewarm-lunsumio-benefit-in-lymphoma-novos-sickle-cell-drug-stumbles-on-fatigue/"
+    },
+    {
+      "rank": 4,
+      "event_id": "abbvie-2026-12-07-058",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
+      "companies": [
+        "abbvie",
+        "roche"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/"
+    },
+    {
+      "rank": 5,
+      "event_id": "novo_nordisk-2026-12-07-033",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Novo Nordisk to launch its Wegovy weight-loss pill in Denmark - Reuters",
+      "companies": [
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "glp1_obesity"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVpJWVdJajcyeXg4Y09fV2YtQUxmZEU3Q1NWVlNaRzhWUnAtbUhpWngzNHpzN3drNG1ER1YwTEpOQ1pkcGlOWEQ1RnpEam9WT0g0eXl3YkpwV0wxbGxHeUlfazJQRmJ5UnN5SHpHUTFMTEw1bWxjMEFkdkVlSkV4YXFSemFtcmNKZC1fdlE1U0Q5NW0tTFVfY1A3Q2pQanBvUHl5RVk0RFA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 52,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "patent_cliff": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 48,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "glp1_obesity": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 66,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 58,
+      "negative": 4
+    },
+    "top_companies": [
+      {
+        "id": "novo_nordisk",
+        "count": 10
+      },
+      {
+        "id": "lonza",
+        "count": 6
+      },
+      {
+        "id": "roche",
+        "count": 5
+      },
+      {
+        "id": "pfizer",
+        "count": 4
+      },
+      {
+        "id": "eli_lilly",
+        "count": 4
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "drug_approval",
+        "count": 52
+      },
+      {
+        "id": "industry_general",
+        "count": 48
+      },
+      {
+        "id": "glp1_obesity",
+        "count": 12
+      },
+      {
+        "id": "patent_cliff",
+        "count": 9
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 431,
+    "dup_title": 240,
+    "too_old": 76,
+    "gate1_blocked": 8,
+    "gate2_blocked": 25,
+    "passed": 82,
+    "pass_rate": "42.9%",
+    "gate2_block_rate": "13.1%",
+    "gate2_samples": [
+      "Swiss Blue-chip Index Declines as Unemployment Rate Ticks Up; Lonza Group Up - marketscreener.com",
+      "Lonza Completes Divestment of Capsules & Health Ingredients Business to Lone Star Funds - TradingVie",
+      "Lonza Group Closes CHF2 Billion Capsules & Health Ingredients Unit Sale - marketscreener.com",
+      "Lonza Group Ltd (LO3.SG) Seasonal returns chart - Yahoo Finance UK",
+      "Lonza Group AG (LONN.VI) Seasonal returns chart - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 66 則事件，焦點為Novo、Lonza、Roche相關動態：「AstraZeneca (NYSE:AZN): A Dividend Quality Case Built on ...」。主要關注主題為藥物核准、產業通用、GLP-1 減重，市場情緒中性。",
+    "signals": [
+      {
+        "text": "AstraZeneca (NYSE:AZN): A Dividend Quality Case Built on Profitability and Fi...（藥物核准、法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at...（藥物核准、GLP-1 減重、法說會、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

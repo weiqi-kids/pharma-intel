@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-07",
+  "total_events": 66,
+  "by_company": {
+    "teva": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "dr_reddy": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "lonza": {
+      "count": 6,
+      "sentiment_avg": 0.0
+    },
+    "pfizer": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "jnj": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "roche": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "astrazeneca": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "novo_nordisk": {
+      "count": 10,
+      "sentiment_avg": 0.35
+    },
+    "sanofi": {
+      "count": 3,
+      "sentiment_avg": -0.17
+    },
+    "cardinal": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "eli_lilly": {
+      "count": 4,
+      "sentiment_avg": -0.5
+    },
+    "abbvie": {
+      "count": 2,
+      "sentiment_avg": -0.25
+    }
+  },
+  "by_topic": {
+    "drug_approval": {
+      "count": 52,
+      "sentiment_avg": 0.07
+    },
+    "patent_cliff": {
+      "count": 9,
+      "sentiment_avg": -0.06
+    },
+    "industry_general": {
+      "count": 48,
+      "sentiment_avg": -0.03
+    },
+    "earnings": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "glp1_obesity": {
+      "count": 12,
+      "sentiment_avg": 0.08
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
