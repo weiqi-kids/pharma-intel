@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:16:07.270944Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "bora-2026-12-09-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Bora Pharmaceuticals' November Revenue Jumps 38% Year-on-Year; Maryland Plant Resumes Production as Full-Year Revenue Hits Record High Ahead of Schedule - BigGo Finance",
+      "companies": [
+        "bora"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "patent_cliff",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GMWdyQ0tIRjJoSFlRV1JzUUJHLUU4bUM5Y25pNVJfMFVuV1hqRlEwdVRsRVpLa3d2UDVzQ3VwODJ6akFFMFdua1ZKNEotQmhDbHU2U2ZVZ2xHZWtLOExqNW5MRFZXR3VUVlZud3FfdG8xTHVEMkE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-09-026",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Upper Valley nonprofits get $38k to fight hunger - Valley News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jM1k3UGVaX2JvV1FoZEMtajRhSmtzeVdheDBFdG5OYWx6VW5jNFRhNzJaOGNTbWVnUFRmeVF4OWxONkRUX1pGczluY2dYQUxMWGF5dFNoWlEtSW5QSlc3RDU3MWRUQUE5a0VkX3BKRUZ1aHc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "sanofi-2026-12-09-032",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Sanofi announces focused strategy to deliver profitable, long-term growth - The Pharma Letter",
+      "companies": [
+        "sanofi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczAybGtmbE5uSU9WSUlNVzItSE9RVFdRVlBPWl8wcWE3Und4WmU0RVlVc3hnZmE3MlVPNmROVXhqQVp2cXNpVFRrMFZva0VrQVNRc2VFS1lTak9mMVFuWE9aNXJuWmhuWC1BNm9UQUFJWXNVVVlWTG1peWdiNHIzZ2tOaDU4MEthZEtra2wtRWIwNDlGaEo1cHRKOWhjN0ZRYm1hYlg5MVZTc05qazhKRVUyNzdnREE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "astrazeneca-2026-12-09-022",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Wellcome Leap Launches $40 Million Quantum for Bio 2.0 Program With IBM, Quantinuum, QuEra, AstraZeneca, and Novartis - Quantum Computing Report",
+      "companies": [
+        "astrazeneca",
+        "novartis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMXhTSlo5VHZtZ281U1BVWE1TQnhxbFNEM0dtNGVDa3lMMWZMYXoyS2sxY1ZIM2NvWVdEeGhHQVIxQm9DSTlpTXdjTDNQVzFmNThzcjNSdUstVEV3ZkZoY3otQWkzaE1UQmpsQW9lV1dobTBzSzIyUFc3cTdLME53eTVxRVZULW5kREktV1E2cFNZNDZNUW1pX2RGWnlKbmZzQ0VjMmVYZTgyOHFaWU5ZbGtvdy04VjktcUQtcHRLWFBsb2gwNjdEU2FCdmlJc3pSUExPXy1xREVVR0ExR0otVnBR0gHnAUFVX3lxTE04cTh4bjVJTXpNZVFxcUhnMkVBNnp1bnFYMnZJWlpyTkVQSDZhbkpHOEZoaHhQX2NQSS1POFp5dHoxbTJ6am5lY3M3UU5zVU9Md2hIaFgtQmxiZ0FydWptRHFTUUdpcXVJRGQxMU42aDJmOEJyc0FnVmZuMThlTGdBZjQ1TVY3d2RpX2tMZk45ME80T1FNWXh5a3ptZWZHLS11RFZVZmNrQmFUQU5hSWZHSEx4N0prTFV2TjlQbkFmR21BOTFlSDJzLXlWdVkzbWRGa3RORkNmWDVBTHBsYjlyZEEyenpvQQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-09-060",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "STAT+: Data issues thwart plans for closely watched MASH drug",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 36,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.1,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 57,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "biotech_funding": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "patent_cliff": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "glp1_obesity": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 64,
+    "sentiment_distribution": {
+      "positive": 9,
+      "neutral": 52,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "sanofi",
+        "count": 14
+      },
+      {
+        "id": "roche",
+        "count": 12
+      },
+      {
+        "id": "pfizer",
+        "count": 4
+      },
+      {
+        "id": "astrazeneca",
+        "count": 3
+      },
+      {
+        "id": "teva",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 57
+      },
+      {
+        "id": "drug_approval",
+        "count": 36
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "glp1_obesity",
+        "count": 2
+      },
+      {
+        "id": "biotech_funding",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 429,
+    "dup_title": 231,
+    "too_old": 72,
+    "gate1_blocked": 9,
+    "gate2_blocked": 27,
+    "passed": 90,
+    "pass_rate": "45.5%",
+    "gate2_block_rate": "13.6%",
+    "gate2_samples": [
+      "Peptide Development Labs Partners With Dr. Reddy's Aurigene To Advance BPC-157 - Nasdaq",
+      "Total debt per share of Lonza Group AG TEMP – SIX:LONNE - TradingView",
+      "Lonza Group Ltd (LON.NE) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "Lonza Completes Divestment of Capsules & Health Ingredients Business to Lone Star Funds - TradingVie",
+      "Lonza Group Closes CHF2 Billion Capsules & Health Ingredients Unit Sale - marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 64 則事件，焦點為Sanofi、Roche、輝瑞相關動態：「Bora Pharmaceuticals' November Revenue Jumps 38% Year-on-...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Bora Pharmaceuticals' November Revenue Jumps 38% Year-on-Year; Maryland Plant...（藥物核准、專利懸崖、法說會、產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Upper Valley nonprofits get $38k to fight hunger - Valley News（藥物核准、法說會）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
