@@ -1,11 +1,11 @@
 {
-  "total_raw": 429,
-  "dup_title": 240,
+  "total_raw": 861,
+  "dup_title": 531,
   "no_date": 0,
-  "too_old": 72,
-  "gate1_fail": 12,
-  "gate2_fail": 22,
-  "passed": 83,
+  "too_old": 141,
+  "gate1_fail": 26,
+  "gate2_fail": 49,
+  "passed": 114,
   "gate2_samples": [
     "Teva: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
     "Peptide Development Labs Partners With Dr. Reddy's Aurigene To Advance BPC-157 - Nasdaq",
