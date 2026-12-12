@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-12",
+  "date_range": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "generated_at": "2026-12-12T01:20:47.434940Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "bora-2026-12-09-004",
+      "date": "2026-12-09",
+      "title": "Bora Pharmaceuticals' November Revenue Jumps 38% Year-on-Year; Maryland Plant Resumes Production as Full-Year Revenue Hits Record High Ahead of Schedule - BigGo Finance",
+      "importance_score": 0.9
+    },
+    {
+      "type": "sentiment_reversal",
+      "subject": "eli_lilly",
+      "subject_type": "company",
+      "this_week_sentiment": -0.36,
+      "last_week_sentiment": 0.25,
+      "delta": -0.61,
+      "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "novartis",
+      "company_b": "pfizer",
+      "co_mention_count": 4,
+      "rank": 3
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "drug_approval": {
+      "this_week": 150,
+      "last_week": 103,
+      "week_over_week_change": "+46%",
+      "sentiment_this_week": 0.09
+    },
+    "patent_cliff": {
+      "this_week": 15,
+      "last_week": 9,
+      "week_over_week_change": "+67%",
+      "sentiment_this_week": 0.01
+    },
+    "industry_general": {
+      "this_week": 169,
+      "last_week": 104,
+      "week_over_week_change": "+62%",
+      "sentiment_this_week": 0.03
+    },
+    "earnings": {
+      "this_week": 15,
+      "last_week": 5,
+      "week_over_week_change": "+200%",
+      "sentiment_this_week": 0.27
+    },
+    "glp1_obesity": {
+      "this_week": 24,
+      "last_week": 16,
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": 0.17
+    },
+    "biotech_funding": {
+      "this_week": 2,
+      "last_week": 2,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "dr_reddy": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "sun_pharma": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "roche": {
+      "event_count": 20,
+      "sentiment_avg": 0.07,
+      "rank": 2
+    },
+    "pfizer": {
+      "event_count": 14,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "teva": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "lonza": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "jnj": {
+      "event_count": 20,
+      "sentiment_avg": 0.15,
+      "rank": 3
+    },
+    "astrazeneca": {
+      "event_count": 12,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "novo_nordisk": {
+      "event_count": 21,
+      "sentiment_avg": 0.36,
+      "rank": 1
+    },
+    "sanofi": {
+      "event_count": 19,
+      "sentiment_avg": 0.02,
+      "rank": 4
+    },
+    "cardinal": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "eli_lilly": {
+      "event_count": 9,
+      "sentiment_avg": -0.36,
+      "rank": 7
+    },
+    "abbvie": {
+      "event_count": 2,
+      "sentiment_avg": -0.25,
+      "rank": 14
+    },
+    "novartis": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "merck": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 15
+    },
+    "bora": {
+      "event_count": 1,
+      "sentiment_avg": 1.0,
+      "rank": 16
+    },
+    "mckesson": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 17
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 410,
+        "last": 436,
+        "change_pct": -6.0
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-06",
+      "event_count": 15,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-07",
+      "event_count": 84,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-08",
+      "event_count": 95,
+      "sentiment_avg": 0.11
+    },
+    {
+      "date": "2026-12-09",
+      "event_count": 76,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-10",
+      "event_count": 66,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 74,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 0,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 410 則事件，重點為「Bora Pharmaceuticals' November Revenue Jumps 38...」。Lilly、AbbVie情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "Lilly",
+        "reason": "本週情緒偏負面（-0.4），共 9 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "AbbVie",
+        "reason": "本週情緒偏負面（-0.2），共 2 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Dr. Reddy's",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
