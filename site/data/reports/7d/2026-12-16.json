@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-16",
+  "date_range": {
+    "start": "2026-12-10",
+    "end": "2026-12-16"
+  },
+  "generated_at": "2026-12-16T03:36:41.316258Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "pfizer-2026-12-15-079",
+      "date": "2026-12-15",
+      "title": "Health Care Down as Pfizer Earnings View Offsets AstraZeneca Deal - Health Care Roundup - marketscreener.com",
+      "importance_score": 0.95
+    },
+    {
+      "type": "sentiment_reversal",
+      "subject": "novo_nordisk",
+      "subject_type": "company",
+      "this_week_sentiment": -0.14,
+      "last_week_sentiment": 0.27,
+      "delta": -0.41,
+      "rank": 2
+    },
+    {
+      "type": "sentiment_reversal",
+      "subject": "earnings",
+      "subject_type": "topic",
+      "this_week_sentiment": -0.2,
+      "last_week_sentiment": 0.25,
+      "delta": -0.45,
+      "rank": 3
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "novartis",
+      "company_b": "pfizer",
+      "co_mention_count": 4,
+      "rank": 4
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "astrazeneca",
+      "company_b": "pfizer",
+      "co_mention_count": 4,
+      "rank": 5
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "drug_approval": {
+      "this_week": 53,
+      "last_week": 196,
+      "week_over_week_change": "-73%",
+      "sentiment_this_week": -0.04
+    },
+    "industry_general": {
+      "this_week": 44,
+      "last_week": 215,
+      "week_over_week_change": "-80%",
+      "sentiment_this_week": -0.02
+    },
+    "glp1_obesity": {
+      "this_week": 10,
+      "last_week": 36,
+      "week_over_week_change": "-72%",
+      "sentiment_this_week": -0.1
+    },
+    "earnings": {
+      "this_week": 5,
+      "last_week": 16,
+      "week_over_week_change": "-69%",
+      "sentiment_this_week": -0.2
+    },
+    "patent_cliff": {
+      "this_week": 2,
+      "last_week": 23,
+      "week_over_week_change": "-91%",
+      "sentiment_this_week": -0.25
+    }
+  },
+  "company_7d_summary": {
+    "novo_nordisk": {
+      "event_count": 7,
+      "sentiment_avg": -0.14,
+      "rank": 3
+    },
+    "mckesson": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "cardinal": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "teva": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "sun_pharma": {
+      "event_count": 7,
+      "sentiment_avg": -0.07,
+      "rank": 4
+    },
+    "jnj": {
+      "event_count": 9,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "eli_lilly": {
+      "event_count": 4,
+      "sentiment_avg": -0.62,
+      "rank": 5
+    },
+    "sanofi": {
+      "event_count": 2,
+      "sentiment_avg": -0.25,
+      "rank": 8
+    },
+    "astrazeneca": {
+      "event_count": 17,
+      "sentiment_avg": 0.03,
+      "rank": 1
+    },
+    "pfizer": {
+      "event_count": 3,
+      "sentiment_avg": -1.0,
+      "rank": 7
+    },
+    "roche": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 429,
+        "last": 445,
+        "change_pct": -3.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-10",
+      "event_count": 74,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 86,
+      "sentiment_avg": -0.05
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 26,
+      "sentiment_avg": -0.04
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 32,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 93,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 113,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 5,
+      "sentiment_avg": -0.2
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 429 則事件，重點為「Health Care Down as Pfizer Earnings View Offset...」。Lilly、輝瑞情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "Lilly",
+        "reason": "本週情緒偏負面（-0.6），共 4 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Sanofi",
+        "reason": "本週情緒偏負面（-0.2），共 2 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "輝瑞",
+        "reason": "本週情緒偏負面（-1.0），共 3 則相關事件，需關注後續發展。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

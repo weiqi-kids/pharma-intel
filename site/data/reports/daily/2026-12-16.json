@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:36:41.169739Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "pfizer-2026-12-16-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Pfizer Expects $5 Billion Revenue Hit From Loss of Drug Exclusivity in 2027 - The Globe and Mail",
+      "companies": [
+        "pfizer"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdnR6QUFTM3RaTV9KSjdQeWdsckt3MU9kZy1TSnFHRnctZHBqR3lkZ1BPUWI1V2I2U3JwcE9XZnZJRFlBMmVROTRnVG9ZeU9XTFRTYWJvUkdFdzRBQWlPRXFqZ3FqeXZIX245QWtqSGdxTzNUc2JDZjFBdjRkNmg0OHl3aHY4dnlfMW5vTjFVeXRtWXBMTEctelRPTnBHR0FuV2JjNThyR1RYNnZaci1sMUV3b0xzNl8xSFF1UG5oVWlyWGNwUUh2c3JfTktPWDQwY25xV2VhWXl6MGJVSUZ0QVlpOXh1MWFZRzlGamY2dw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "sun_pharma-2026-12-16-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Sun Pharma Completes Organon Deal, Enters Global Top 25 - BW Healthcare World",
+      "companies": [
+        "sun_pharma"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkpSS3JTYmFCWXN0Ri10NnV0QzVkb24wcjZpd3ZnVFRnM2VvR19FTm9oWDJDLUVtXzJ3YklfWkhDZjdGcGdFX2ZXdHNueUhSLWpoeTJmeHZMLUlDNjFWY2daTTh2SllzZ1g0MzB0bHFOSVFxN2c0MUU5clZRMC03S0xzb2JYblBRNUZlbHVuLXR3bDlPVE9aYmMwSWxDV3AxMFBNbWlR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "astrazeneca-2026-12-16-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals - Genetic Engineering and Biotechnology News",
+      "companies": [
+        "astrazeneca"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSXl0bUVKamoycmplMXJ5NHppZEF6aHpUMllzSlRiRE5Bb3FfcG81dng5c2tWVERwN2pfUjJJbHB1ZHREb01UVUVsbHUwUEhvM1pnWHFYQ09McGhtbEMtckdWdGlEV3dzZlRXcFIxaS1HeEdxRFlkQWw1V1ZWTkpYZU8yLVpFWGE2NXNMOGNRUVNJMHppVWFKcmdBczJwTHRUOHYta1hhbWdDeVhjUWxFSTJKZEh2dF9UWEFIdDlmSW1Cd1RZZ2gwX0swVHEzZFdPQ1U3ZndYR093SlRpM2c?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-16-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How a top FDA official talks about CDER's new trials modernization office",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-16-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "FDA rejects Praxis’ rare epilepsy drug, company says agency 'inaccurate' in reasoning",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://endpoints.news/fda-rejects-praxis-rare-epilepsy-drug-company-says-agency-inaccurate-in-reasoning/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.2,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "sun_pharma",
+        "count": 1
+      },
+      {
+        "id": "astrazeneca",
+        "count": 1
+      },
+      {
+        "id": "pfizer",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 5
+      },
+      {
+        "id": "drug_approval",
+        "count": 4
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 433,
+    "dup_title": 207,
+    "too_old": 77,
+    "gate1_blocked": 9,
+    "gate2_blocked": 22,
+    "passed": 118,
+    "pass_rate": "52.2%",
+    "gate2_block_rate": "9.7%",
+    "gate2_samples": [
+      "Teva: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+      "Lonza Group AG (LONN) Acquires GeminiMab Platform IP - TradingView",
+      "Lonza Group Ltd (LO3.HM) Seasonal returns chart - Yahoo Finance UK",
+      "Grand jury refused to indict ex-FBI chief Comey for classified leak case, prosecutor says - reflecto",
+      "Eliquis weighs on Pfizer as it charts a path back to growth - Endpoints News"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為Sun Pharma、AZ、輝瑞相關動態：「Pfizer Expects $5 Billion Revenue Hit From Loss of Drug E...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Pfizer Expects $5 Billion Revenue Hit From Loss of Drug Exclusivity in 2027 -...（藥物核准、法說會、產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Sun Pharma Completes Organon Deal, Enters Global Top 25 - BW Healthcare World（藥物核准、產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
