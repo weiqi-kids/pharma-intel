@@ -1,11 +1,11 @@
 {
-  "total_raw": 433,
-  "dup_title": 207,
+  "total_raw": 847,
+  "dup_title": 438,
   "no_date": 0,
-  "too_old": 77,
-  "gate1_fail": 9,
-  "gate2_fail": 22,
-  "passed": 118,
+  "too_old": 140,
+  "gate1_fail": 17,
+  "gate2_fail": 48,
+  "passed": 204,
   "gate2_samples": [
     "Teva: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
     "Lonza Group AG (LONN) Acquires GeminiMab Platform IP - TradingView",

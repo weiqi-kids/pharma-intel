@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:36:41.169739Z",
+  "generated_at": "2026-12-16T18:47:41.052441Z",
   "top_events": [
     {
       "rank": 1,
@@ -31,12 +31,15 @@
     },
     {
       "rank": 2,
-      "event_id": "sun_pharma-2026-12-16-001",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Sun Pharma Completes Organon Deal, Enters Global Top 25 - BW Healthcare World",
+      "event_id": "pfizer-2026-12-16-014",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Pfizer shares close 5% lower as 2027 guidance points to revenue decline - The Pharma Letter",
       "companies": [
-        "sun_pharma"
+        "pfizer"
       ],
       "related": {
         "customers": [],
@@ -44,22 +47,25 @@
       },
       "topics": [
         "drug_approval",
+        "earnings",
         "industry_general"
       ],
       "sentiment": {
-        "label": "neutral",
-        "score": 0.0
+        "label": "negative",
+        "score": -1.0
       },
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkpSS3JTYmFCWXN0Ri10NnV0QzVkb24wcjZpd3ZnVFRnM2VvR19FTm9oWDJDLUVtXzJ3YklfWkhDZjdGcGdFX2ZXdHNueUhSLWpoeTJmeHZMLUlDNjFWY2daTTh2SllzZ1g0MzB0bHFOSVFxN2c0MUU5clZRMC03S0xzb2JYblBRNUZlbHVuLXR3bDlPVE9aYmMwSWxDV3AxMFBNbWlR?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1B5a2pNZGFjM3N4QktpLWtLMFBBV013YXUxUzFRWVF2T2l1QmhPTDh1cXpObng3SWJBSEJ0SjhaY25vQjlLbHdJY1lPYzItb1Izc3dGWTdIQWltM29zRXNtMTJ2UlR2aUI5MEZzN2tBdnkycUV5blFzRlFwa0JfVzNvRDl0RUgtcXdXcGd1bHhkbk5BRzNPempQYmZqS3FSR0ZPbkRscjlEWm45RFdMUFZIcFJnQQ?oc=5"
     },
     {
       "rank": 3,
-      "event_id": "astrazeneca-2026-12-16-002",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals - Genetic Engineering and Biotechnology News",
+      "event_id": "pfizer-2026-12-16-015",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Pfizer's $5 Billion Patent Cliff Bites As 2027 Guidance Disappoints (NYSE:PFE) - Seeking Alpha",
       "companies": [
-        "astrazeneca"
+        "pfizer"
       ],
       "related": {
         "customers": [],
@@ -67,21 +73,52 @@
       },
       "topics": [
         "drug_approval",
-        "industry_general"
+        "patent_cliff",
+        "earnings"
       ],
       "sentiment": {
         "label": "neutral",
         "score": 0.0
       },
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSXl0bUVKamoycmplMXJ5NHppZEF6aHpUMllzSlRiRE5Bb3FfcG81dng5c2tWVERwN2pfUjJJbHB1ZHREb01UVUVsbHUwUEhvM1pnWHFYQ09McGhtbEMtckdWdGlEV3dzZlRXcFIxaS1HeEdxRFlkQWw1V1ZWTkpYZU8yLVpFWGE2NXNMOGNRUVNJMHppVWFKcmdBczJwTHRUOHYta1hhbWdDeVhjUWxFSTJKZEh2dF9UWEFIdDlmSW1Cd1RZZ2gwX0swVHEzZFdPQ1U3ZndYR093SlRpM2c?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdERSdEpoTnUtQTgwYmlSc1FGcTUwbEw0a3E1cDJqcVF2akRyOTdGSDBEQ0ZCQmJNemRrSE9icHZCQkw1cUlmb2tTOTRJaHk5ZE52VWxpNWlva1hLYTh1a25WYlN1ckM5RzJxY1U5YjBORk12WWJKeGpqRUV1WVdFZ2ppa3lraTJxS3dWRkZ6OHFDTVg5N2NEZGpUd2tKSnFuWHZGdzJzSTQ?oc=5"
     },
     {
       "rank": 4,
-      "event_id": "unknown-2026-12-16-004",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "How a top FDA official talks about CDER's new trials modernization office",
-      "companies": [],
+      "event_id": "pfizer-2026-12-16-018",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Pfizer’s 2027 guidance falls short of analysts’ forecasts - MedWatch",
+      "companies": [
+        "pfizer"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83WjNyeUs2Vmc0QWdlZFNfWlZZLWRET0tpeEh6RThVdEUxOXMwZmhrdmtsYW5BMzA4ODdidHZCN2lKOEpNUGNTT182bUFpSU5BMXRQbTBPZ0dhbUJxcjBYWkYwR0loLWRmZ1AyYUk3bw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "merck-2026-12-16-033",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Merck says Lipfendra outperformed in late-stage trial with cholesterol therapy - Seeking Alpha",
+      "companies": [
+        "merck"
+      ],
       "related": {
         "customers": [],
         "suppliers": []
@@ -91,45 +128,55 @@
         "industry_general"
       ],
       "sentiment": {
-        "label": "neutral",
-        "score": 0.0
+        "label": "positive",
+        "score": 1.0
       },
-      "source_url": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/"
-    },
-    {
-      "rank": 5,
-      "event_id": "unknown-2026-12-16-005",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "FDA rejects Praxis’ rare epilepsy drug, company says agency 'inaccurate' in reasoning",
-      "companies": [],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [
-        "industry_general"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://endpoints.news/fda-rejects-praxis-rare-epilepsy-drug-company-says-agency-inaccurate-in-reasoning/"
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVHJ0TlNONFpoV1c1aHZHYkxKRXZqUnRsdl9ZcnhRRldZc2lrZ0tQN1R1LVJwRTYxbkxKTE5Yby1hM0t6WmJtSk41akYtMWlCLVNDYzVjWnF0REktbjU4YXFTMHJ3bmtVZDJjNlBLWFJ3bTE5NmpfVlpKNUtnek9sY0xmak9zdkU?oc=5"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "drug_approval": {
+      "today": 52,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.01,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 64,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.01,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
       "today": 4,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
       "trend": "new",
       "consecutive_weeks_rising": 0,
-      "sentiment_today": -0.25,
+      "sentiment_today": -0.5,
       "sentiment_7d_avg": null
     },
-    "industry_general": {
+    "patent_cliff": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "glp1_obesity": {
       "today": 5,
       "7d_avg": 0,
       "30d_avg": 0,
@@ -139,63 +186,79 @@
       "sentiment_today": -0.2,
       "sentiment_7d_avg": null
     },
-    "earnings": {
-      "today": 1,
+    "biotech_funding": {
+      "today": 2,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
       "trend": "new",
       "consecutive_weeks_rising": 0,
-      "sentiment_today": -1.0,
+      "sentiment_today": 0.0,
       "sentiment_7d_avg": null
     }
   },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 5,
+    "total_events": 74,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 4,
-      "negative": 1
+      "positive": 6,
+      "neutral": 63,
+      "negative": 5
     },
     "top_companies": [
       {
-        "id": "sun_pharma",
-        "count": 1
+        "id": "pfizer",
+        "count": 14
+      },
+      {
+        "id": "merck",
+        "count": 8
       },
       {
         "id": "astrazeneca",
-        "count": 1
+        "count": 5
       },
       {
-        "id": "pfizer",
-        "count": 1
+        "id": "teva",
+        "count": 5
+      },
+      {
+        "id": "novo_nordisk",
+        "count": 5
       }
     ],
     "top_topics": [
       {
         "id": "industry_general",
-        "count": 5
+        "count": 64
       },
       {
         "id": "drug_approval",
-        "count": 4
+        "count": 52
+      },
+      {
+        "id": "glp1_obesity",
+        "count": 5
       },
       {
         "id": "earnings",
-        "count": 1
+        "count": 4
+      },
+      {
+        "id": "patent_cliff",
+        "count": 3
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 433,
-    "dup_title": 207,
-    "too_old": 77,
-    "gate1_blocked": 9,
-    "gate2_blocked": 22,
-    "passed": 118,
-    "pass_rate": "52.2%",
-    "gate2_block_rate": "9.7%",
+    "total_raw": 847,
+    "dup_title": 438,
+    "too_old": 140,
+    "gate1_blocked": 17,
+    "gate2_blocked": 48,
+    "passed": 204,
+    "pass_rate": "49.9%",
+    "gate2_block_rate": "11.7%",
     "gate2_samples": [
       "Teva: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
       "Lonza Group AG (LONN) Acquires GeminiMab Platform IP - TradingView",
@@ -206,15 +269,15 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 5 則事件，焦點為Sun Pharma、AZ、輝瑞相關動態：「Pfizer Expects $5 Billion Revenue Hit From Loss of Drug E...」。整體情緒偏負面，需留意潛在風險。",
+    "summary": "今日共 74 則事件，焦點為輝瑞、Merck、AZ相關動態：「Pfizer Expects $5 Billion Revenue Hit From Loss of Drug E...」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
         "text": "Pfizer Expects $5 Billion Revenue Hit From Loss of Drug Exclusivity in 2027 -...（藥物核准、法說會、產業通用）",
         "level": "red"
       },
       {
-        "text": "Sun Pharma Completes Organon Deal, Enters Global Top 25 - BW Healthcare World（藥物核准、產業通用）",
-        "level": "green"
+        "text": "Pfizer shares close 5% lower as 2027 guidance points to revenue decline - The...（藥物核准、法說會、產業通用）",
+        "level": "red"
       }
     ]
   },
