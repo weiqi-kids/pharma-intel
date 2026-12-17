@@ -1,0 +1,16 @@
+{
+  "total_raw": 435,
+  "dup_title": 249,
+  "no_date": 0,
+  "too_old": 77,
+  "gate1_fail": 10,
+  "gate2_fail": 26,
+  "passed": 73,
+  "gate2_samples": [
+    "Lonza Group AG (LONN) Acquires GeminiMab Platform IP - TradingView",
+    "Lonza Group Ltd (LO3.HM) Seasonal returns chart - Yahoo Finance UK",
+    "Highlander's Bettera sold to Catalent for $1bn, Linden makes almost 4.5x its money on recent Flexan ",
+    "Eliquis weighs on Pfizer as it charts a path back to growth - Endpoints News",
+    "Pfizer’s Next Big AI Experiment Is Pfizer Itself - AIM Media House"
+  ]
+}
