@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "total_events": 40,
+  "by_company": {
+    "sun_pharma": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "jnj": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "astrazeneca": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "merck": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "novo_nordisk": {
+      "count": 13,
+      "sentiment_avg": 0.08
+    },
+    "sanofi": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "cardinal": {
+      "count": 1,
+      "sentiment_avg": 1.0
+    },
+    "pfizer": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "drug_approval": {
+      "count": 33,
+      "sentiment_avg": -0.02
+    },
+    "industry_general": {
+      "count": 37,
+      "sentiment_avg": 0.03
+    },
+    "earnings": {
+      "count": 3,
+      "sentiment_avg": 0.33
+    },
+    "glp1_obesity": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
