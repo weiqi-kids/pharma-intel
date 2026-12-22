@@ -1,0 +1,16 @@
+{
+  "total_raw": 433,
+  "dup_title": 257,
+  "no_date": 0,
+  "too_old": 74,
+  "gate1_fail": 10,
+  "gate2_fail": 20,
+  "passed": 72,
+  "gate2_samples": [
+    "Dr. Reddy's Laboratories Limited Intimates Board Meeting and Trading Window Closure - Nasdaq",
+    "Anthropic, titoli tecnologici legati all'IA, Dr Reddy's Laboratories - TradingView",
+    "Dr Reddy's Laboratories (RDY)'s True Worth: A Complete Analysis of Its Market Value - GuruFocus",
+    "Dr Reddy's Laboratories (RDY) Down 3.3% but Still Overvalued - GuruFocus",
+    "Lonza Group AG (LONN) Acquires GeminiMab Platform IP - TradingView"
+  ]
+}
