@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:48:40.711514Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "dr_reddy-2026-12-26-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Dr. Reddy's CEO Erez Israeli To Step Down After 9 Years; Who Will Succeed Him? - NDTV Profit",
+      "companies": [
+        "dr_reddy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3FfTVBpZ3YyTTRDQ18xODhRMjd6N2JvcTlpOVMwbjZSNlBqb0daT084T1JnakxWODA0eUE1RVpXa1QtSDRUVS1tM25aN3JQWmNaOXl4Y0NxbnpvMTNYT21kRjR5YjF6UmJfb0VpN0FSbHEwX3RTTlA2VDRVS1lFelV4cTh3SUhQN19uNkdZa2FGQ25CaWotOGZFSE1hNGhiVzhheFR0U2FTd291TnBudEVzYW9kVWZNTE440gHDAUFVX3lxTE9DeWJOVmVsNkxVZjdRbEVickJhTXNNMnJxQjBTVUFzMmRLNWNnLTI1VXBWZExtOWo3cjdYdi1IWGkzNGpscTJsanhvbm9ZTkEwcl9uU2NJSWdONlU5MXVrd3lPSXUteE1UeUhxTlUwTExnTjNTeXRkME5PY2JMQk9YYVZHSXc2WmdyT2FjaWp0SXZMSmNMSXZnZ19zTVBDNXNjRUYzYW1Fa0tuRUJRc0M1WnR4NWZiRi1RSHlhZTgtaC1QVQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-26-006",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people - reflector.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZm50VkFuNEpLOHlSVmJ4TXM3MTUtcnZVV05pb1NSZjhMSDMyc2pTNjlFemJVNDd5TGt3Y1dZN0dabHpHbWlxaGpjNmVsY3J6bjlLRXlBRnZtQXZPUGM2ZGw5YkZ4NlQ1cENNeDZmbXZ5ZXExeGRxQjlLTWwzRXZoc2t4ZFUwaHRJLV9TUkRtaU83TkExZVhzRjlWcXBac1dad0RucW91QWxJQ0lVUGZmM3FuNk5EaTR2YU1CbUM3SkhBdFlmeFhqNThUb2gyOFFncVgwY1hUUlFraHp4VWxONGI4MA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-26-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Erez Israeli To Step Down As CEO, Dr Reddy’s Laboratories - BW Marketing World",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWjNNUHpwaUVGeG4yZGpKQk1qNnN4VFBhNWJtR1Q2RHFNMV9OekMydkxLUFlOLXRKSXVoUnJISVM2SFRDR0Y0MjkzUzZ4TlhrRDI0T3NQdE55YVJ1R2dGU2hXQmZpeElYa19TNG9EbVY3UjZRN2pOcDBXSW1lc3J1cVFFNWxWNHpYblkzY1VTaW9GVGg1OEdzaVNTWHplb0lLcEw1WWhYaw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-26-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Who is Erez Israeli? Meet Dr. Reddy’s CEO who is stepping down after nearly nine years; here's why he resigned - Livemint",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM2tRUUZWakcySmlUZEtQNWtwX3FkM0hCZWY4aW1EWHBtVjlHYVhQZE4tbV9SSU5vQWNpSEsydE1WbDVkN0thZ0l5blA5cnJPMS1Tb0FMWUUyLW5oZTZnMERBekZrWFBPa19OZ0JCYzhDQjZLSnM2bmh3SEh5VGtqRlZWRTlHc0M4amk4OG5uTENLRGNqT2RYN09XY0dnSVlmcjNTUzhDZ3dwc0dlY0JyUjZXaTRzZkFPdnphRGdCVFdvbXVZbzVjam5xLW1EMjk3VXl3VFc0NkpKLUxFcEJHeS0xSUFYV3hPSDRhdTRoZHBRVzNqUmIzOGxJVFrSAYICQVVfeXFMTUF0a0p5YlVTTGFLdldTN1M2aUtDNGg3YW01NzdadEN3SjZqb1VvMU5oM25sX2dMY1FaSDF5RWFjX090MlI2bnZMYmNPXzdxaFRfUVRNWmdPeGxGMmhZOEFJU090YmJsd0hXR2xRWUZQVGVjQWZvTkF4eEMzU28tQjJTVndSQnBKX0g4Z1ktdUthUnVTeDYxUGdsbEpMOHFJSllvZ0NRSkFKV3JzTklmN1piRWs2NnVXQU9ndGJjVHMwZ3g2aERiclcxM1hZRTlSSFJyelh6RTdxVXJ5MTVBbmdUTHVhaGRYaUVFc1JsVDQ3Sy1VempvN2dtdnZmUmVEMmRn?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-26-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Erez Israeli resigns as CEO of Dr Reddy’s Laboratories - Exchange4Media",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0hFRDBXTGVUZlJydnVOSEpZZnFIdWN5WHh0ZzRkTDJuUUFpNTB4Ykx2ZHRCQkJiUUpQcG4xbF9ObjJZOHNsLWUyVkxGczZPNXQzckNKcXp5NXJwSUJpdXo4UVZnQTlrUll2UFFWakl3dUxLZVoyRHcyMllpMTVBaGFXcXRIQ1ZkSmwtVnVLbjBNdUEtODlZQ3hMVWVxOEwxT0FqWld2LThmYnpGaDYtMV9wY0w2VXpE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.2,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "dr_reddy",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "drug_approval",
+        "count": 5
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 434,
+    "dup_title": 293,
+    "too_old": 83,
+    "gate1_blocked": 14,
+    "gate2_blocked": 24,
+    "passed": 20,
+    "pass_rate": "14.2%",
+    "gate2_block_rate": "17.0%",
+    "gate2_samples": [
+      "Dr. Reddy's Laboratories Limited Intimates Board Meeting and Trading Window Closure - Nasdaq",
+      "Anthropic, titoli tecnologici legati all'IA, Dr Reddy's Laboratories - TradingView",
+      "Dr Reddy’s chief Erez Israeli calls time - Indian Television Dot Com",
+      "Baillie Gifford International Concentrated Growth ETF's Lonza Group Ltd(XSWX:LONN) Holding History -",
+      "Lonza Group AG TEMP Market Cap – SIX:LONNE - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為Dr. Reddy's相關動態：「Dr. Reddy's CEO Erez Israeli To Step Down After 9 Years; ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Dr. Reddy's CEO Erez Israeli To Step Down After 9 Years; Who Will Succeed Him...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people - reflector.com（藥物核准）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
