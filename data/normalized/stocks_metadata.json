@@ -1,50 +1,50 @@
 {
   "teva": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "dr_reddy": {
     "earliest": "2001-04-11",
-    "latest": "2026-12-24",
-    "count": 6464,
+    "latest": "2026-12-28",
+    "count": 6465,
     "history_complete": true
   },
   "sun_pharma": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6731,
+    "latest": "2026-12-28",
+    "count": 6732,
     "history_complete": true
   },
   "bora": {
     "earliest": "2014-10-03",
-    "latest": "2026-12-24",
-    "count": 2789,
+    "latest": "2026-12-28",
+    "count": 2790,
     "history_complete": true
   },
   "tci": {
     "earliest": "2012-06-20",
-    "latest": "2026-12-24",
-    "count": 3545,
+    "latest": "2026-12-28",
+    "count": 3546,
     "history_complete": true
   },
   "lonza": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6848,
+    "latest": "2026-12-28",
+    "count": 6849,
     "history_complete": true
   },
   "pfizer": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "jnj": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "roche": {
@@ -55,80 +55,80 @@
   },
   "novartis": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "astrazeneca": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "merck": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "eli_lilly": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "abbvie": {
     "earliest": "2013-01-02",
-    "latest": "2026-12-24",
-    "count": 3516,
+    "latest": "2026-12-28",
+    "count": 3517,
     "history_complete": true
   },
   "novo_nordisk": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "sanofi": {
     "earliest": "2002-07-01",
-    "latest": "2026-12-24",
-    "count": 6161,
+    "latest": "2026-12-28",
+    "count": 6162,
     "history_complete": true
   },
   "mckesson": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "cencora": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6786,
+    "latest": "2026-12-28",
+    "count": 6787,
     "history_complete": true
   },
   "cardinal": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "etf_xlv": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6785,
+    "latest": "2026-12-28",
+    "count": 6786,
     "history_complete": true
   },
   "etf_ibb": {
     "earliest": "2001-02-12",
-    "latest": "2026-12-24",
-    "count": 6505,
+    "latest": "2026-12-28",
+    "count": 6506,
     "history_complete": true
   },
   "etf_xbi": {
     "earliest": "2006-02-06",
-    "latest": "2026-12-24",
-    "count": 5254,
+    "latest": "2026-12-28",
+    "count": 5255,
     "history_complete": true
   }
 }

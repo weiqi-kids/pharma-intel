@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:49:16.628934Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-28-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Dr Reddy's shares rise nearly 3% intraday; stock outlook remains bullish despite CEO's resignation - TradingView",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQalRRTkxOTzVtZ0VMWHo0LWxRdjZLdS10X0pHUHB1eno5WDBDRjlRNUh5TjRXZ3NEay1NM1pJUGFPRzlmUUJLWThhVy1XMXp2T1ZxNy1FLTJvcHFoejlFNDRWX3V2Q1UwZXJBWU1pT00xdWswZ0pGcjdkdjR4Tml4Z1p6RTE2ZTdzOFp3LXgzT0pqbTZRbXhmVS1LVUhnTDkzWDdLeW1fM1F6N0RCTVJZQXpLSmlwa0VtaURNU2NTcTRkSGhfTE5NLVJJYWFOYzhBc1BMYUk0bUMwVFFlZmo1VVhfS0M3aFlNb0NRbzRqdV8?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "novo_nordisk-2026-12-28-025",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Barclays expects cautious 2027 outlook from Novo Nordisk - MedWatch",
+      "companies": [
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZMFF5X1M1MTVzcGFwbi01aDlVcmN0WkpNOEE3UWhiaXdzWnRxaXMwZVRaZHM5aXphUjc1OHMtc004V2V3WUQzR1BHWkRJbTI0b1lZQV9tbDRtY3RKdFVBOXRHRjgzWEFwUGkxNGlVMA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "sun_pharma-2026-12-28-012",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Sun Pharmaceutical Industries climbs Monday, outperforms market - MarketWatch",
+      "companies": [
+        "sun_pharma"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX3p2S0p6V2ZYbkhmQTV6RE8wa29kSkxBU2dYVEtJMkt0UEpuY2lnXzVUNk9HcU5rZzBhUXNOUWxQSVFvc3pIQVU0aUhHaFhBRV84Unk2cEcxSEdkRXdGWXdMTnFITjFBdjBUbXNoaTVMSDRXNE9ib1ZwVnRWTzI2azJfSU5uTVlGNVlpRHN6b3N1NUZXWWlxRlFfNE5GOEVtRDFodk9aSUhlMENoUXhNUXQ5VlpYcm9uSHc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "novo_nordisk-2026-12-28-022",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Weight Watchers to offer Novo Nordisk Glemway weight loss medication (WW) - Seeking Alpha",
+      "companies": [
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "glp1_obesity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOblZIU3poWW5tWlhJb1NVMXFtOEpDOTBYR1A1d3p4ci1ldXE0WFVfVGxna0NMd2FvWEVTamFLS3ozaDNJXzlPeEhUY2Vzd3dKTEhfQ3duMG81WmZHeU5GYlVuQXB5aWtkNVFIbVJxZFVzcW13enlIS29VUmczWXp1ZE9vQVJ4Ti1UX24tcEVSNEtOVDgzVzhKa1lyZTJzbzJHcjR6ZV9nY21NRmU5?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "teva-2026-12-28-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "TEVA Rejected at $43.89 Resistance, $40.30 Support Next - Stock Traders Daily",
+      "companies": [
+        "teva"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVlyX2d4cDJpX3EtSG1UZW11cWNySVBmdk9EMkl5SmVnNms2NFpDSG82aVljZHR5RjNvR1FKbTlDRTE3d3p6Wm5Qa2JrMWJGa0czWTk2ckxHbUtXVW41bzBLSTdMdi13czl1djVtdE96MFdaN0VTS3VZeEQxZTJFbUtVbXJJTmUtc01zX3U3VXQxQmVFdzRINUVxSkMzcWl1blMxU2x5M0VzS0k1N1YzNGZ4RFdGb1BuWGxnQ0hmM19pa2tMbHZsUE5XaWVRQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 32,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 28,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "glp1_obesity": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 37,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 35,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "novo_nordisk",
+        "count": 8
+      },
+      {
+        "id": "jnj",
+        "count": 6
+      },
+      {
+        "id": "dr_reddy",
+        "count": 3
+      },
+      {
+        "id": "sun_pharma",
+        "count": 2
+      },
+      {
+        "id": "pfizer",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "drug_approval",
+        "count": 32
+      },
+      {
+        "id": "industry_general",
+        "count": 28
+      },
+      {
+        "id": "glp1_obesity",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 430,
+    "dup_title": 270,
+    "too_old": 73,
+    "gate1_blocked": 15,
+    "gate2_blocked": 19,
+    "passed": 53,
+    "pass_rate": "33.1%",
+    "gate2_block_rate": "11.9%",
+    "gate2_samples": [
+      "Dr. Reddy's Laboratories Limited Intimates Board Meeting and Trading Window Closure - Nasdaq",
+      "Baillie Gifford International Concentrated Growth ETF's Lonza Group Ltd(XSWX:LONN) Holding History -",
+      "Lonza Group AG TEMP Market Cap – SIX:LONNE - TradingView",
+      "A Boko Haram raid kills 56 Chadian soldiers - reflector.com",
+      "261322 DAVID WALLACE - reflector.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 37 則事件，焦點為Novo、J&J、Dr. Reddy's相關動態：「Dr Reddy's shares rise nearly 3% intraday; stock outlook ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Dr Reddy's shares rise nearly 3% intraday; stock outlook remains bullish desp...（藥物核准、法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Barclays expects cautious 2027 outlook from Novo Nordisk - MedWatch（藥物核准、法說會）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
