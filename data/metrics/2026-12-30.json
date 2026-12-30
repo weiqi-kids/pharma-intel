@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-30",
+  "total_events": 16,
+  "by_company": {
+    "dr_reddy": {
+      "count": 1,
+      "sentiment_avg": 1.0
+    },
+    "pfizer": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "jnj": {
+      "count": 6,
+      "sentiment_avg": 0.0
+    },
+    "astrazeneca": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "novo_nordisk": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "sanofi": {
+      "count": 1,
+      "sentiment_avg": 1.0
+    }
+  },
+  "by_topic": {
+    "drug_approval": {
+      "count": 13,
+      "sentiment_avg": 0.15
+    },
+    "industry_general": {
+      "count": 12,
+      "sentiment_avg": 0.08
+    },
+    "earnings": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

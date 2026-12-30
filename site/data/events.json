@@ -1,5 +1,329 @@
 [
   {
+    "id": "dr_reddy-2026-12-30-001",
+    "date": "2026-12-30",
+    "companies": [
+      "dr_reddy"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Dr. Reddy's Laboratories Shares Fall Over 2% Amid Broader Market Decline - 재경일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZVlLUDVHSnQtNTNoLS0tSy1EUjZlZnN0ald4cVAxbEVNSlJBWFdCS1NPSDJJekFqakdMSnBDSElfTVEwdWI0dFEteWM4bGJuUUp5elBzM1RnMXJRVldnZWRB?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "dr_reddy",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZVlLUDVHSnQtNTNoLS0tSy1EUjZlZnN0ald4cVAxbEVNSlJBWFdCS1NPSDJJekFqakdMSnBDSElfTVEwdWI0dFEteWM4bGJuUUp5elBzM1RnMXJRVldnZWRB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pfizer-2026-12-30-002",
+    "date": "2026-12-30",
+    "companies": [
+      "pfizer"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Pfizer layoffs: Workers forced to pay for capitalist anti-science - World Socialist Web Site",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DRzdEQXRudXdnVUpXZEktd0Q3R3ZFb2RYdk5BX2JoTlJxZy1oTGE5SjJvdjRwWjEtcTJpVkRCZzJFZFZOZURzTHNoN0RHaFNIUHJ4ckk0SWVza1gyQS1OanJpc2p4WkpQ?oc=5\" tar",
+    "sources": [
+      {
+        "name": "pfizer",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DRzdEQXRudXdnVUpXZEktd0Q3R3ZFb2RYdk5BX2JoTlJxZy1oTGE5SjJvdjRwWjEtcTJpVkRCZzJFZFZOZURzTHNoN0RHaFNIUHJ4ckk0SWVza1gyQS1OanJpc2p4WkpQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-30-003",
+    "date": "2026-12-30",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What's Going on With Johnson & Johnson Stock Wednesday? - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWNGTmNxOVl1WGY4SVlRS0F5UDFmTzUzTm02clk5ZTY0YUFfYzB5UkpjbUhmMi1EVWZFZ1BVTjFNeGEtbjdjVmZJVUs2dEkxZkx1ZUMzai0zc01tbGlxMmxzNGxjMVgtMkg4VHZ4VE",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWNGTmNxOVl1WGY4SVlRS0F5UDFmTzUzTm02clk5ZTY0YUFfYzB5UkpjbUhmMi1EVWZFZ1BVTjFNeGEtbjdjVmZJVUs2dEkxZkx1ZUMzai0zc01tbGlxMmxzNGxjMVgtMkg4VHZ4VEJQeHd6Y2l3YWRjYmJRVEdyd0xNOEl1UWF6U0pMRnIwOUpIWkZJbXpENGRHaTJ5OGpoOS1jVzJ1TWdXYnp5?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-30-004",
+    "date": "2026-12-30",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Moneywatch: Johnson & Johnson to begin paying billions in baby powder cancer settlement - WKMG",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUS1iUFBXZkNFdzdSV21LWDlmcUpkUEs1SWwtMFRrbEZKaXlyeVoxWE9zVzZDNXpJMXItTTlsdk5HZ0pUdHhMNDBjUGVFQXgwcjA4MmltMGluZHhnV1BaTEdIUlNwUURLVWVPTWRCLW",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUS1iUFBXZkNFdzdSV21LWDlmcUpkUEs1SWwtMFRrbEZKaXlyeVoxWE9zVzZDNXpJMXItTTlsdk5HZ0pUdHhMNDBjUGVFQXgwcjA4MmltMGluZHhnV1BaTEdIUlNwUURLVWVPTWRCLW0wUWQ2aW5HNzB3eDNRNlBUcFB5clo3VTJYZFBNdWtUVUxRa1A2WmZMMlpLVElSSWJEenQxU19JcGFIRm1CRjZZZTM3VVlTNWR0REFTbGplc3ZkT2VXUUJpeVpYYy1Ta3kzYmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-30-005",
+    "date": "2026-12-30",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Johnson & Johnson Sees a Way Out of the Costly Talc Litigation - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVFBuMm43ekxCS3ZiREFRNmFmeHNnR0NZdkNrN3k1SjVDTjZrMVhvUFpQVmoydURxeFV3aTZPUU05ZGxzOC1KUzdlYzFDUVlNcWNaWWwzZ2FzTVgzVkRmeXk5aFFBOTI5T1lLSjJmNT",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVFBuMm43ekxCS3ZiREFRNmFmeHNnR0NZdkNrN3k1SjVDTjZrMVhvUFpQVmoydURxeFV3aTZPUU05ZGxzOC1KUzdlYzFDUVlNcWNaWWwzZ2FzTVgzVkRmeXk5aFFBOTI5T1lLSjJmNTZ3bERmeV9xcVJQeFhiWUpvV2NQVGtZeXlkVlRUdC1vSVJEM0lSLXdfVHFOVTltZnljRFR5RFFvVlUzbG5IbFg4N1VEaG1VLW1ORS0zTW1QWGVRYzVlVjNVa0wwZkVybGdVVDE5Q1VB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-30-006",
+    "date": "2026-12-30",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences, Strengthening Ophthalmology Pipeline - VisionMonday.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQnBwNHlDYWFqeE9kTVMtMS1MSU9qVm14VWJ6ai1vd29uaHZJYkNtZW9DMmF1dXpwcTJ3bjNIYm9Bbm1hUlNaWExjeU91UEFsWU1fN2VQZXhfbERnNFp3TDctWmFJYmlLd1dxOGVEWk",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQnBwNHlDYWFqeE9kTVMtMS1MSU9qVm14VWJ6ai1vd29uaHZJYkNtZW9DMmF1dXpwcTJ3bjNIYm9Bbm1hUlNaWExjeU91UEFsWU1fN2VQZXhfbERnNFp3TDctWmFJYmlLd1dxOGVEWkRtcm0xYjM5d0NlQzNvMDNVQ0E5VjAwRFNPQm1lMkpzdHdBMHpPaGJSc1BHRDh1WHJrX01yMEdZM2cycjI0TGNsS1RTeHppTTdhOC1BWFQxdmN6cDlDNzdGWmxUbVlqVGFXLWdSOFM2bmNNMS11a3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-30-007",
+    "date": "2026-12-30",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Johnson & Johnson moves ahead with $5.5 billion talc settlement: What it means for cancer claimants | Explained - Livemint",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeFBINHE1N3lGWnlzWlRQMWhxSDEzTjBZM3Q1bUdJY1o1UV96bVV1Zm1SOU02ZExUMTh3OHdZY09QbC02elZSNjRPLW84RnZ6Ql9wWGpzRDZPT0RPZFhXRXlsUmlZRHBPLTl2MktJNm",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeFBINHE1N3lGWnlzWlRQMWhxSDEzTjBZM3Q1bUdJY1o1UV96bVV1Zm1SOU02ZExUMTh3OHdZY09QbC02elZSNjRPLW84RnZ6Ql9wWGpzRDZPT0RPZFhXRXlsUmlZRHBPLTl2MktJNm5fWTRlRW5MMWZGeGJFazhPWWZjWGROZVFVSm5zOUZTbFF4cFZzdjFFZlJ5S194YmhoazBMaktWbUE3VFB3U2xVb0FBcnZGUjFmSHYtRFJxTUZTSmljTjNsWTZjRW5GdVp2cGpjU1JkOUptM19oUVBuRlZ0UmlwQmg1ZWhRaVpQWXZsYTNTeFB5S9IB_gFBVV95cUxQWW1VNDM0TzhZaGJLTDFJd2IzMDlyX1BOWE50QmlGcmlyQ1BIUHozU0Qxa192LUlfcTJkUmVOdldEUzJmRG8yZnpuVmNTVkFKTjFKREh4eFR0NzIwdk9QZ184VFJocEtyRGxVY1FLOGxrc2Z4eUhwT01mSDdRVUlpMmdyVjJPS0ozaDAzME5pOEMzanlEdVhsdnQ4YUNRNFBYeVcxc1hXeXZFU2hDNmx1WU5SNUlyRlZfa2FrUGFCOEQ4Q3A0WGUwLS1TSHVlSlplTUJ3YVpNNmdVTFBNTU5QZ1h0Vmgyd2hTTFZhcUc5RWM4bFAtVTFMR3UzVkdPZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-30-008",
+    "date": "2026-12-30",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Johnson & Johnson to Pay $5.5 Billion in Baby Powder Cancer Settlement - 조선일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVhxa3dkZ3lxM0ZEUFE4M0t3MVVLX2JRbVF1d3BETS1mQzFfRFY3VzhFbzZXMlZEM3FxdnV2N0tjd2ZYMjcyTzB5Ym5XWF9DTVI0X0R6QW82YVExMXFmaGVrcmd2Tk9Hd0dEUW5JUG",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVhxa3dkZ3lxM0ZEUFE4M0t3MVVLX2JRbVF1d3BETS1mQzFfRFY3VzhFbzZXMlZEM3FxdnV2N0tjd2ZYMjcyTzB5Ym5XWF9DTVI0X0R6QW82YVExMXFmaGVrcmd2Tk9Hd0dEUW5JUGVpOTJJRUpiN1cyQ0VFOFl3S0lQM1A0Ykdx?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-30-009",
+    "date": "2026-12-30",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "AstraZeneca (NYSE:AZN) Stands Out for Dividend Investors With Quality Income and Strong Profitability - ChartMill",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOczlub0QzbFd4dEpPNU1MUzI1dy15ZUdSQkI4MjhUWkgwcFZOV0JTalVBbWpBSkNpOEM0c2VxV0swcjE3anMxNEZZby16NExPZU45ak80YXZfcVNsUXBKUTV2RGFEcmttWnpKdlEzcF",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOczlub0QzbFd4dEpPNU1MUzI1dy15ZUdSQkI4MjhUWkgwcFZOV0JTalVBbWpBSkNpOEM0c2VxV0swcjE3anMxNEZZby16NExPZU45ak80YXZfcVNsUXBKUTV2RGFEcmttWnpKdlEzcFo5dTBiSi1LY0w3M2N1Q0pELVl0Q0diQlNwMHhvSXFlTjdNaEJ1Zlh5cDNsd1hHY245bFBzZUVURWVtbW9MQjJvZDYtdkhkWGljaVo1NDR2SHFJODdOVlJYSjNEMUJ4QnlBd3NicHluVGo3YWpob25DSC1Raw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-30-010",
+    "date": "2026-12-30",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AstraZeneca strikes SpliSense $440m deal for inhaled RNA drug - Longevity.Technology",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVNUWFE5SE1aM2VaZHBvV2lkTk1kOXpXMURZQlEydENOcFBreDZfRGdlTjJTRlVqVjljb3FWRmNXVkhJY0JPOV9oQ2l5UDY2bk10c2ZuMnI2eHkyb3VYcHhVY3lyMVdyeTl6bVJMbW",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVNUWFE5SE1aM2VaZHBvV2lkTk1kOXpXMURZQlEydENOcFBreDZfRGdlTjJTRlVqVjljb3FWRmNXVkhJY0JPOV9oQ2l5UDY2bk10c2ZuMnI2eHkyb3VYcHhVY3lyMVdyeTl6bVJMbW5ubXExamphOXlMQm1lS29YUW1tVTZ0cC12VnRRcVFidGRQVnJqajFoT1FHZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-30-011",
+    "date": "2026-12-30",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Novo Nordisk Lost Its Crown, Launched a Pill, and Everyone Left—I Can’t Stop Buying - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZVQmQtMFZzOXJuVi13eENSV0Y0RWQySXZndkF0SndqLVk0MmYyQnM1YThtVU5SM1hEUTVTXzBEdUJ3SUphSm5LRlNfZ2hyNDlFQ0JocWFsOFB5VDdWU2NSNlcxZHhiUmVGVlJGQn",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZVQmQtMFZzOXJuVi13eENSV0Y0RWQySXZndkF0SndqLVk0MmYyQnM1YThtVU5SM1hEUTVTXzBEdUJ3SUphSm5LRlNfZ2hyNDlFQ0JocWFsOFB5VDdWU2NSNlcxZHhiUmVGVlJGQnpmNWd2dk1pVHUxX2d4SE81TUFwRnN6TF9xbmotbDlrQW5mNHdSN0wtMg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-30-012",
+    "date": "2026-12-30",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Novo Nordisk Lost Its Crown, Launched a Pill, and Everyone Left—I Can’t Stop Buying - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2FHdG9vY19tY3VFWWJuckpLU25na05XcC10Ymlzc0t0LTQ0LUtTRDZtUUtRVE9lY3RKaVNENllWY0twTzh1dUZpRE8wMVdNN1NtMkpZNDk4UDRZTGt6Y3NpM1ZnNkpuTmRyb0VDc0",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2FHdG9vY19tY3VFWWJuckpLU25na05XcC10Ymlzc0t0LTQ0LUtTRDZtUUtRVE9lY3RKaVNENllWY0twTzh1dUZpRE8wMVdNN1NtMkpZNDk4UDRZTGt6Y3NpM1ZnNkpuTmRyb0VDc0J5U3o1d1NUNEdyRy1hdzM4a2VaQTJ0S09ZQlMwTUxNTVpPaV9NNlF5ejcyZkZJb05KaHhnRHE1cnplTVhPQVJPMXdWNmZrVW1ySjNSejJtRTE3UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-013",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Top Danish life science executives took on new roles in 2026: Here are the year's biggest moves - MedWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmdkJlMzlOX25nVXZERTlCTHpkSjAwZFVHOGk4dzNBVUFCNVBYTV9GYW1TTFZja0JGc0U2bk9Idi1ERkFkWU1ncjlZRVdoMnRxbjlJTjFaMzEzbzM0Q3E1cEIwTW9hM3hf?oc=5\" tar",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmdkJlMzlOX25nVXZERTlCTHpkSjAwZFVHOGk4dzNBVUFCNVBYTV9GYW1TTFZja0JGc0U2bk9Idi1ERkFkWU1ncjlZRVdoMnRxbjlJTjFaMzEzbzM0Q3E1cEIwTW9hM3hf?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sanofi-2026-12-30-014",
+    "date": "2026-12-30",
+    "companies": [
+      "sanofi"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "positive",
+    "title": "Sanofi cyberattack: nearly 440,000 data records claimed - FrenchBreaches",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbEpRYTExTlB4OU9HX2xmNUFpT0xWS0t2NmdBcEp6VUlEQ2d4Z2EzWlB6TXZ0OHhYYzVZcTdmZUpMWFk0XzBTVDJVRGVINHFZb1ItRXdub2hDRG9BQzZncWR2MGIwRW9mdVVtUVI5YW",
+    "sources": [
+      {
+        "name": "sanofi",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbEpRYTExTlB4OU9HX2xmNUFpT0xWS0t2NmdBcEp6VUlEQ2d4Z2EzWlB6TXZ0OHhYYzVZcTdmZUpMWFk0XzBTVDJVRGVINHFZb1ItRXdub2hDRG9BQzZncWR2MGIwRW9mdVVtUVI5YWs4OWtQczVPUTBBM29FLWY5QkhWQndXa2JmM0hxeWhhU3NXT2JYOXlQSVJaMERpUEE3YWVuTXkwWHlNZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-015",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+    "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-016",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Opinion: How the U.S. medical school association thinks about AI",
+    "summary": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
+    "sources": [
+      {
+        "name": "statnews",
+        "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "dr_reddy-2026-12-29-001",
     "date": "2026-12-29",
     "companies": [
@@ -234,6 +558,189 @@
       {
         "name": "statnews",
         "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-29-013",
+    "date": "2026-12-29",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TEVJF 13D / 13G Filings - Teva Pharmaceutical Industries Limited SEC 13D / 13G - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaC1pVVNtZFFJbzJvWXNnYUJWUE11eTFvYUJGZmpyeGhidHk3SG9WQ0pBb1hfTW9oYV8xcUpDTENOMWhCSEM2OXV5YU96ZUU0SjNvY1NXV2Fqc3h5SE54djMtWWN0bnZH?oc=5\" tar",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaC1pVVNtZFFJbzJvWXNnYUJWUE11eTFvYUJGZmpyeGhidHk3SG9WQ0pBb1hfTW9oYV8xcUpDTENOMWhCSEM2OXV5YU96ZUU0SjNvY1NXV2Fqc3h5SE54djMtWWN0bnZH?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-29-014",
+    "date": "2026-12-29",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "J&J Moves Forward With $5.5 Billion Settlement Over Talc Lawsuits - WSJ",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUEJqNXNrLVVCM18zdU9hMlpNVUVzcXZXUzVlRDNiZDVXMW9FRUJSZ2RGWmV2Vk56RTlsYTdtMFhfV0VSV2pmUWZNbWliek9iLWhNMlB2eExCSWx0bHdDXzhXNFBrTmVHNm",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUEJqNXNrLVVCM18zdU9hMlpNVUVzcXZXUzVlRDNiZDVXMW9FRUJSZ2RGWmV2Vk56RTlsYTdtMFhfV0VSV2pmUWZNbWliek9iLWhNMlB2eExCSWx0bHdDXzhXNFBrTmVHNmNjenBhcFBmc2VuQnhRUjFsYTJJMl9FVVc5WG01RnRUUDd1bnkwdWZvUEVhZEtDb3pGR0VSZWc1MHVhM1B6Tk92RGM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-29-015",
+    "date": "2026-12-29",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Ionis To Take AstraZeneca Payment As It Exits Wainua Development Partnership - Scrip",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxObkJxX2p6emlvWHdLMmNIOEVwZjJhMEhTOFZFeC1XZmp6Skp5Z1BuYmx0Ylo0eXRJc1hkRFdLeURHVGxFYVRTRHBzUlFiZU1KSWVxUGhMYWFRdVBQeFlZbklIZDA4T2EwX093dW82ek",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObkJxX2p6emlvWHdLMmNIOEVwZjJhMEhTOFZFeC1XZmp6Skp5Z1BuYmx0Ylo0eXRJc1hkRFdLeURHVGxFYVRTRHBzUlFiZU1KSWVxUGhMYWFRdVBQeFlZbklIZDA4T2EwX093dW82ekswTlliRzZUc0xhZHB3WWhmSUcwcVMxalpGcEt5TVhrMGZRSUJJUWdYOHJyVmFzQmlDYi11dy1VSHBWQXlhMnhKVTZZaV9MbkpBMVVDVWZGbVBTOWdhZW9ReWxQTjR1cUh0R1N5TkllcmlRd1BRMi1BTnhXN1ZNeXdZYU1r?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-29-016",
+    "date": "2026-12-29",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AstraZeneca has more drug projects than it can afford, CEO says - MedWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE42ZGJsN05mcTlVbkpiTHNvYnJDTDhtQlY4ZWEwdm1UdGt5WUVLSVVNUzlDMS11T2pEbjJFeXkybkNfZjZNajBydmdMZGNaWmExclNMbWhvMzJuU3B4TEhIMXBPQjBDcXRIaGlLSEZuMA",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42ZGJsN05mcTlVbkpiTHNvYnJDTDhtQlY4ZWEwdm1UdGt5WUVLSVVNUzlDMS11T2pEbjJFeXkybkNfZjZNajBydmdMZGNaWmExclNMbWhvMzJuU3B4TEhIMXBPQjBDcXRIaGlLSEZuMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cardinal-2026-12-29-017",
+    "date": "2026-12-29",
+    "companies": [
+      "cardinal"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cardinal Health Stock Climbs 36.6% YTD: What's Driving the Rally? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2pqQTQ0d0hyRUFVTVZaMTdOd0hxV0c5WkdiTmhYMjU4NEQ5cnZoSHltQUJhMk5CbVk1aGNMUnhnMFVJbDQtMmNpVVlZRDRlS1F1TVhwb3B5Z2FHaXQ3dEg1SFFYY1R0cWp4N1gxdV",
+    "sources": [
+      {
+        "name": "cardinal",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2pqQTQ0d0hyRUFVTVZaMTdOd0hxV0c5WkdiTmhYMjU4NEQ5cnZoSHltQUJhMk5CbVk1aGNMUnhnMFVJbDQtMmNpVVlZRDRlS1F1TVhwb3B5Z2FHaXQ3dEg1SFFYY1R0cWp4N1gxdVdGUnpwNkNhS25QRjBuOWxVSjNiQjRoZ0tRX25hYmpYTHZxY3lJUTczYlotdmM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cardinal-2026-12-29-018",
+    "date": "2026-12-29",
+    "companies": [
+      "cardinal"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cardinal Health Stock Climbs 36.6% YTD: What's Driving the Rally? - Zacks Investment Research",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXJfc1doQUd2cG1fTGc3VmVkcnJTUW9IQUQ0Rk1VcV95NkhiS21UQUdnbm9MaVQzUEQ2NWQ3c1MxQ1BrRGJjbGNGSGs5TzNaLUhmSi1ZU01SbzNyajBIUy1ja0RKUUQ0eHVqemxpY2",
+    "sources": [
+      {
+        "name": "cardinal",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXJfc1doQUd2cG1fTGc3VmVkcnJTUW9IQUQ0Rk1VcV95NkhiS21UQUdnbm9MaVQzUEQ2NWQ3c1MxQ1BrRGJjbGNGSGs5TzNaLUhmSi1ZU01SbzNyajBIUy1ja0RKUUQ0eHVqemxpY21oWXdockt4M2tNSVBUVkFjUXctV2ZUMnJ6dHBCWWRjeHNNZ0czaFlBMnZMZWlDaV9zeVNJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pfizer-2026-12-29-019",
+    "date": "2026-12-29",
+    "companies": [
+      "pfizer"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Should Expanded Cancer Drug Approval Require Action From Pfizer (PFE) Investors? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVQ0UzBJbW9MZzEyWG11aFJ4eFJfOWtmaUU1aFNQV2R2SmEyb2NHVlJYM21Namc4SGJGazZwaG9RNlZPTWNERXU0cWtxYWo3eWRHa0ExdEYtbWNqd0VYVlJhbWdyMEFudk1LaENFV3",
+    "sources": [
+      {
+        "name": "pfizer_news",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVQ0UzBJbW9MZzEyWG11aFJ4eFJfOWtmaUU1aFNQV2R2SmEyb2NHVlJYM21Namc4SGJGazZwaG9RNlZPTWNERXU0cWtxYWo3eWRHa0ExdEYtbWNqd0VYVlJhbWdyMEFudk1LaENFV3hpSXdEaUNhNlQ2aWEyekYtN0JENFJwSDVWRWljTDZfYzA2QTc2cXEzdXd1TzJFNjg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pfizer-2026-12-29-020",
+    "date": "2026-12-29",
+    "companies": [
+      "pfizer"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is Pfizer (PFE) Fully Valued After Its Recent Oncology Moves? - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWURNVldLOUJhRUZiREdmamlaMGtKWUVYcFcwNlY2RFd0bGlkZ1lDZGJkelo2OEM0SXZ1QmtxWElWcHNrRHk5Z3RiTEg2NnN2UVhGQVBTRExadS1ONERhMnNKYzNvY3YzbHBXTm5VMz",
+    "sources": [
+      {
+        "name": "pfizer_news",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWURNVldLOUJhRUZiREdmamlaMGtKWUVYcFcwNlY2RFd0bGlkZ1lDZGJkelo2OEM0SXZ1QmtxWElWcHNrRHk5Z3RiTEg2NnN2UVhGQVBTRExadS1ONERhMnNKYzNvY3YzbHBXTm5VMzdOZEVVOGJDTXpQVEFwOEszQ0xlcHZaZW0wbG02MV9DM0MwY0JIcGtzYl9Ka2NfM0RaUXZORFU1RVlTdHVQMmlGU3VxR2JUX2YxZmhCNTNKVE9ZS0tXVnNwU2pqTXhJcElz0gHWAUFVX3lxTE9wYmdGLTNtN2RmaFAxVXhEM1dIdHVCNXJpeTVocVJMQ0ZxSnlHdTJkdTFQeFdWcS1GMTlTdF9fclBiSm1UdkpzWUI5TVFYb3dCYTBmVWZjVUQ3Qzg1U29OMVVDV1Q0am8xMDRINTJFSTdaOUJuZnBHMEZRSDNrNlNxRXZpSElPOWltblBydzFBUS15ZXhkc2FDSngwLWlEb2RNR21WVWNacl9wQWU4SU1TMXE1OTY0YWtBeTRIN1AwNkhmdTM5VGlYVzk3X2o5cnRMVnN2UlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-29-021",
+    "date": "2026-12-29",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
+    "summary": "Moderna may be done paying settlement money to Roivant and Arbutus Biopharma, after an appeals court sided with the global Covid-19 vaccinemaker in a closely watched patent case.\n\n A federal appeals c",
+    "sources": [
+      {
+        "name": "endpoints_news",
+        "url": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
         "type": "rss"
       }
     ]
@@ -1152,6 +1659,86 @@
     ]
   },
   {
+    "id": "teva-2026-12-28-046",
+    "date": "2026-12-28",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Teva Pharmaceutical Industries (TEVA) Could Shut Haarlem Factory With 250 Jobs At Risk - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SMEY2c0lGeXVJSlNyZzlTLUVsX0RoZnFsZ3ZsbDU0WEttT1E3U0hBSDNmZ01HMUlNeFRCeDQ3NzJYeEZLZ3dzazZ6NGZnQ29zNllhOFY4aUQ?oc=5\" target=\"_blank\">Teva Pha",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SMEY2c0lGeXVJSlNyZzlTLUVsX0RoZnFsZ3ZsbDU0WEttT1E3U0hBSDNmZ01HMUlNeFRCeDQ3NzJYeEZLZ3dzazZ6NGZnQ29zNllhOFY4aUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dr_reddy-2026-12-28-047",
+    "date": "2026-12-28",
+    "companies": [
+      "dr_reddy"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Dr. Reddy's Laboratories Limited Announces Resignation of Chief Executive Officer Erez Israeli - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXNYTWRzNm53VkVYV0RtaE5fRU02b0pWeTYzQi1lZjdUZjZxbFJad01pS1VaME9KTjQyMk93RjJueHVwNHYxZ1FFSm1VOUdBbTFGOUZ5U21DU00zOHFid3lsLXJYdUFTVk1QV0tEem",
+    "sources": [
+      {
+        "name": "dr_reddy",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXNYTWRzNm53VkVYV0RtaE5fRU02b0pWeTYzQi1lZjdUZjZxbFJad01pS1VaME9KTjQyMk93RjJueHVwNHYxZ1FFSm1VOUdBbTFGOUZ5U21DU00zOHFid3lsLXJYdUFTVk1QV0tEem9oZnBXdFRGUTJCYlpBMUJ2OHFPaHRSNkE4NEhKYl9vOVl2TUVrdWlQUWVhLUNPZVVVRWROUnVpZVJSdGlwZWZmQXNucHBud25lS3pPNVlR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jnj-2026-12-28-048",
+    "date": "2026-12-28",
+    "companies": [
+      "jnj"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline - BioSpace",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxORERPRzZMMnY0VzdXOXE3QlFGMUJyTllod2RpRGcxWVhyZFVoSGFySTRaanIyZGZPeXFoQmtiNGppWDNCN1pKZkRGRGpwd2p3N0daRTVUOWFMMlNBVnZndzd3ZTd0aHBwR0tMSmIxeD",
+    "sources": [
+      {
+        "name": "jnj",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORERPRzZMMnY0VzdXOXE3QlFGMUJyTllod2RpRGcxWVhyZFVoSGFySTRaanIyZGZPeXFoQmtiNGppWDNCN1pKZkRGRGpwd2p3N0daRTVUOWFMMlNBVnZndzd3ZTd0aHBwR0tMSmIxeDJWSzRXem5tbW9LS0tuRkhUOThQTldkd1ZrWTBaMmhTR0Z5eHlRWUdvaUk3MFR3WFh6Qjk3QzV4bF9sNWJTZEZLemtkTGJWaVdEal9wZmczS01aN2JTMkNtQXBlYk80eG9l?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-049",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Hims & Hers Is Down 81% From Its High, and 27% of the Float Is Betting on More Pain - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFlDZG9mNVhndjBNZWNNNm9xbng4S2xuTG5MMzFLRmo0OXQ1M21XNTlUR0NXaDJUMlNrNFZNa0YwU2dCVFRKRnljcjV0b25RSjd1S2pETWF3N0pEamJjeGhSckd4Rko0Nlozc2xjOF",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFlDZG9mNVhndjBNZWNNNm9xbng4S2xuTG5MMzFLRmo0OXQ1M21XNTlUR0NXaDJUMlNrNFZNa0YwU2dCVFRKRnljcjV0b25RSjd1S2pETWF3N0pEamJjeGhSckd4Rko0Nlozc2xjOFJkT0dFVjNidHhsNEhQREZRZnZLNDEtRmhPcVpiQ0xBdW5STzJOaXJfUlJUT1UwelFrcEN6c3A0anFRMG5UR05ILTFaRk40Zml1MnVyRmtBZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "pfizer-2026-12-27-001",
     "date": "2026-12-27",
     "companies": [
@@ -1416,6 +2003,27 @@
       {
         "name": "google_news_pharma",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3RJY1dBcDN6UjJRclowMjVjV3VUbUZCMlZTbTVTOFBDNHNkM3k2blAtcWZ3T1d2SDZIbUhBUjZFanJZbUJObVdEcFZwb1Z3bUt1WklnYVhPVWNROWg0VEZVSldPdWRJUHNyTkJ4aFB5SzRhdFVKSlJ2UHJzcTJyMGlZcFAtbk9lOGIyNlNURkxiRUtkWEFzZFp5cDdjRV91NWVxeGs5M212bjN2RGNXRnBJbVppWUREU2Nn0gG7AUFVX3lxTE1ndEljV0FwM3pSMlFyWjAyNWNXdVRtRkIyVlNtNVM4UEM0c2QzeTZuUC1xZndPV3ZINkhtSEFSNkVqclltQk5tV0RwVnBvVndtS3VaSWdhWE9VY1E5aDRURlVKV091ZElQc3JOQnhoUHlLNGF0VUpKUnZQcnNxMnIwaVlwUC1uT2U4YjI2U1RGTGJFS2RYQXNkWnlwN2NFX3U1ZXF4azkzbXZuM3ZEY1dGcEltWmlZRERTY2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2026-12-27-014",
+    "date": "2026-12-27",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Novo Nordisk's Next Big Catalyst Arrives in January (Hint: It's a Weight-Loss Drug) - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbXFtTFdGbWFLNmJfUWwwcHJaSTVEQ0tHdXlRU2NtTm1XWkZQQjZUZGo3dWtmZDVtVXlFQjBrdnhfY0ZsWnBBQnlIajhhbDFRSFU1ckcyVzYyVURkaHJlSHk2X3pDT3NqUmVaZGFtcV",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbXFtTFdGbWFLNmJfUWwwcHJaSTVEQ0tHdXlRU2NtTm1XWkZQQjZUZGo3dWtmZDVtVXlFQjBrdnhfY0ZsWnBBQnlIajhhbDFRSFU1ckcyVzYyVURkaHJlSHk2X3pDT3NqUmVaZGFtcVF1X0ktTEtNR01VbktYVV9Td0ZSLXdIYjBFaFFRRTlwZmpIVzhzX1B5bENjV1BCQnpqbHBDZzUybUo?oc=5",
         "type": "rss"
       }
     ]
