@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T16:10:46.787936Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "eli_lilly-2026-12-31-013",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+      "companies": [
+        "eli_lilly",
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "glp1_obesity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/"
+    },
+    {
+      "rank": 2,
+      "event_id": "dr_reddy-2026-12-31-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Dr. Reddy's Laboratories slides Thursday, underperforms market - MarketWatch",
+      "companies": [
+        "dr_reddy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnFDYkxsVDBMZlNoODhYVXJEeUZESXZMaUg4aDJWZWNLdG40TTBfZG91eVl6dGZMdjZJNlpST3F4cXhJX21zYjdzUFNEWm02b29kNk5EcHBFWlAwSDhua09RR1U0ZVVaTDhWcl9PZU9xeFpJSnhkRUNOM1dXamlTendKLXYxTWhwOExUTDZRVlN5NzZCYWVCTEJNVXN5Qzk1NEZXWXFYSzA1ajFaVDRTT2Z3WUNqQm8?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-31-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Dr. Reddy’s Laboratories Receives ₹90,92,823 GST Penalty Order for FY 2022-23 - TipRanks",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMG9zTTJfT202Q2wzd2hVVnpNM0hXT0pvM3ZpNHNrbzV3RWJ1MVVSN1NVYUNCZ3UyRS1XQUtickxHclVnaG85Z0dNc1pOT1RYVC01b3UwVUc0X3JRdVFvQ0gxVGV0Y1VPMDQ2OUFQNWdkdmxhS3FjU1VKR0k3WnFfVFdkamxhZndxOV9BOVFRcml2UW5hWmJ2bWhzcTZaX3o3a3I5R3NIR3ljb3R0dDdqejV1VjFsUjZpRDZIc09JR3N2QQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "sun_pharma-2026-12-31-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Vikas Bansi joins Sun Pharma as CEO - Consumer Healthcare Business - Exchange4Media",
+      "companies": [
+        "sun_pharma"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "patent_cliff",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWU1qUEMyazI0YUVkVkpMWGcwcV9QdUdmYzhIeUJreGlsNjFsRklTNW5lYldvblNKRGtwMXdLOExUa3ZSSkpMcTE3V0tob3JpLVFJWkNQZ2d2Yi1odEdqVVU0b290ZjFEb0NYWldFcS1QbnNJajViTm9uMldxVjRNM1Y2RjBSdUZKODJ1WHFtcldOT3IyaldaeE1DR25zVmZVUzMzbWxVZkpYdlhTbXFBckgzSDhpdlhWRE1XSXMzRklJbF9uRTFj?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-31-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nifty Pharma index slips 3%; Wockhardt, Biocon, Sun, Glenmark fall up to 5% - Business Standard",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzNTM3Z1U01vOXdWZndxbUx0VEkwaVF4OG5pN3BXUFE2Y0xRSmZPZ29tcU5BQzdwM1ItOHNSTUJGVktGSEotUTlGektHZFBUeFlTd1N1bnY0bC1yaC02d2lENzRlMlJqS3hOZ19oak9qWG9yOS1EaWRBWEYyNGlzblg5SmtRanpFQm9LTW90S0xCMnJYdHlBN01xVlM5MDNRNkxZX19FUVAwVTZIM3F4UU5CRldud1dQdmJrWVRzbEpKRmRxQXlnbzNpRF9hRWgxSHfSAdcBQVVfeXFMT0paR0RadGRvbldmNnVQQVU4VmZDSXZHUnZPdi1UUm05WkNrMGtFLWtJRThmRUJLRWIzWXZoeTBfYTlNNkpUNWdOb21tbGZfOFRDNzlqWWRTTTByNnk4YTUyQmVNN2xaLWpjSExXT1FDMVNzVDJLNnZsNzRoSW13Zl9iLUdxUmFSOUtoY1lwNEpvUndycjdiQVZTVEpLVDMwXzY2YjdYU1VvcS0wNjd3dU56UGp1MUV6YmNoaWV0UXVJcFVnSV80NC1JUXVSTmJyNDR6UjlOaUU?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "patent_cliff": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "gmp_inspection": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "glp1_obesity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 13,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 13,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "jnj",
+        "count": 4
+      },
+      {
+        "id": "cardinal",
+        "count": 2
+      },
+      {
+        "id": "dr_reddy",
+        "count": 1
+      },
+      {
+        "id": "sun_pharma",
+        "count": 1
+      },
+      {
+        "id": "pfizer",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "drug_approval",
+        "count": 11
+      },
+      {
+        "id": "industry_general",
+        "count": 9
+      },
+      {
+        "id": "patent_cliff",
+        "count": 1
+      },
+      {
+        "id": "gmp_inspection",
+        "count": 1
+      },
+      {
+        "id": "glp1_obesity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 429,
+    "dup_title": 280,
+    "too_old": 83,
+    "gate1_blocked": 13,
+    "gate2_blocked": 18,
+    "passed": 35,
+    "pass_rate": "23.5%",
+    "gate2_block_rate": "12.1%",
+    "gate2_samples": [
+      "Debt to assets ratio of Lonza Group AG (GEM) – EURONEXT:1LONN - TradingView",
+      "Lonza Group AG (GEM) Financial Statements – EURONEXT:1LONN - TradingView",
+      "J&J moves forward with $5.5 billion talc settlement - CBS News",
+      "Johnson & Johnson moves ahead with $5.5B talc settlement - The Journal Record",
+      "Johnson & Johnson expects to pay $3 billion in talc settlement in early 2027 - The San Joaquin Valle"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 13 則事件，焦點為J&J、Cardinal、Dr. Reddy's相關動態：「Lilly cuts Zepbound price to take on Novo’s new obesity m...」。主要關注主題為藥物核准、產業通用、專利懸崖，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway（GLP-1 減重、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Dr. Reddy's Laboratories slides Thursday, underperforms market - MarketWatch（藥物核准、產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
