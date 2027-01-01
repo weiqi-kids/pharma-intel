@@ -1,0 +1,253 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:30:56.421097Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "novo_nordisk-2027-01-01-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Novo Nordisk (NYSE: NVO) Trades At Deep Valuation Discount As Earnings Outlook Darkens - Foreign Policy Journal",
+      "companies": [
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkVvV3NwbHBBcWp2U1U0R0hmRGJJd1ZDSkdXcHJ1NXZXYjlUeENxUmtqMHZ1RnVQOHE1OU9JUDdBNDU1SXIxY01BNXFHLUtDTElFOXZFcGJwYVowQk04cGpCaXJvckVKMVphMEZrVVNTYVA1S2d2RGdJN0pLa0tRN2c1b0I3Y2hsdGFUNzZ3OHhEYXEyWTFnalQzNC1aQjFraGhOd0pRd1RkTzlTY0JObGdTeG96WjR1QkZSZnEtWHc4U2xNc3pZWVQtcTQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "eli_lilly-2027-01-01-004",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Eli Lilly (LLY) Heats Up Obesity Drug Rivalry with Novo Nordisk with New Year Discount - TipRanks",
+      "companies": [
+        "eli_lilly",
+        "novo_nordisk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "glp1_obesity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVzdOWk5OWEh2MVFPMGVhdC1oZ2Y2R1plSVlIQzk3OVNjSFJnN29WMlVueV9wUTNoRm5FeDVHeWsxSk9EbDR4ZTN3cVBibG1BVk5hZlNJSVlGVjdXZ05oalFOWnlNUjUtUHlyb2RITVROQno5Rm54Q0VqV2NhSmlSM2tPdmQtV3FiWW41MUJuUWx3dzhTMlBmNUcwQVBGQlAydVhZQ1BOaGU0d3VOX1ZOWUtSVFE3OEswWTdzcHpTTQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "sun_pharma-2027-01-01-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Sun Pharmaceutical Industries rises Friday, outperforms market - MarketWatch",
+      "companies": [
+        "sun_pharma"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFJBck1DcUltTjh1NTZVa1c4M0N3a2xTYVFlalYxblgycVJTeDRxOUlVeTg2VVJ6Rl9qb1B2bFhpN3BtVG1IV0hMV3NnZDBIV3d3OUNjTnNLTnNlNHpMRndTbnh4NE1EYTdaWDVRLWlpNDBLSDNiWWhEVzNJOEJ0Q3kxN0RmS2txelg5M2pyLVRQeHFrc0xzR2Fod0xrRGtmRnppLXBVZzJIbF80emFCUmFtalBkQmZ4?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "lonza-2027-01-01-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Lonza Group AG Investor Update Call Transcript - GuruFocus",
+      "companies": [
+        "lonza"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IQ2hYb2dST1ZxYVg5QnVOektTUy1YeVF1N3Z5QlRxM0R4ZkJCQV9XZHd5LS1XTVJXUFRpWGp6M2xCN3phYV9RNGpwbmM4dTVxLUVYNDZIajlUNFlvM2pEZDlvdkxsRVBoUTBNdA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "astrazeneca-2027-01-01-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Astrazeneca Share Price Gains 0.14% on Thin Volume - JournalArta",
+      "companies": [
+        "astrazeneca"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWh3M0RNNF9malVEQTl6aHJPNEt4STZBMzNVeTNVcWFjdlNQMVl6eWR1OXE3X2liLVJiRmZQdlJtMUNUTi1uM0F6Y0FvU0JiTDZsOFRMcG5Kb3h3SjJtZVRCUnJrWVg1a1VXZmN3ZW5NaGtYdEtXeU9hX09MLVg1Vm5jNzJ0OGRnaEhrejZRcVNHY3hCZDJYS2xvZHY4Vk9NVVcyUWQtVHQ5aUE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.14,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "glp1_obesity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 7,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "novo_nordisk",
+        "count": 4
+      },
+      {
+        "id": "sun_pharma",
+        "count": 1
+      },
+      {
+        "id": "lonza",
+        "count": 1
+      },
+      {
+        "id": "astrazeneca",
+        "count": 1
+      },
+      {
+        "id": "eli_lilly",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "drug_approval",
+        "count": 7
+      },
+      {
+        "id": "industry_general",
+        "count": 6
+      },
+      {
+        "id": "glp1_obesity",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 449,
+    "dup_title": 298,
+    "too_old": 89,
+    "gate1_blocked": 11,
+    "gate2_blocked": 16,
+    "passed": 35,
+    "pass_rate": "23.2%",
+    "gate2_block_rate": "10.6%",
+    "gate2_samples": [
+      "Debt to assets ratio of Lonza Group AG (GEM) – EURONEXT:1LONN - TradingView",
+      "Lonza Group AG (GEM) Financial Statements – EURONEXT:1LONN - TradingView",
+      "J&J moves forward with $5.5 billion talc settlement - CBS News",
+      "Johnson & Johnson moves ahead with $5.5B talc settlement - The Journal Record",
+      "Johnson & Johnson's $2.2 Billion Bet on Future Growth - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 7 則事件，焦點為Novo、Sun Pharma、Lonza相關動態：「Novo Nordisk (NYSE: NVO) Trades At Deep Valuation Discoun...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Novo Nordisk (NYSE: NVO) Trades At Deep Valuation Discount As Earnings Outloo...（藥物核准、法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Eli Lilly (LLY) Heats Up Obesity Drug Rivalry with Novo Nordisk with New Year...（藥物核准、GLP-1 減重、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
