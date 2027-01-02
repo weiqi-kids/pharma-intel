@@ -1,5 +1,47 @@
 [
   {
+    "id": "sun_pharma-2027-01-02-001",
+    "date": "2027-01-02",
+    "companies": [
+      "sun_pharma"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sun Pharmaceutical Updates WINLEVI Prescribing Information for Acne Treatment Effective January 2027 - GeneOnline",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQRE1zdHRjMGF2VDlqdmpkWVBjOS1XejctVlhRbDBrblE5NW9RbmFoS0p0V2hHaE9WQWZobFdET1JpS0FYWjFzZ1pMVnZHWW9UNG53YUxwR0FpR3p0V2RMd0NrU0EzUFVaTFQyR3oxel",
+    "sources": [
+      {
+        "name": "sun_pharma",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRE1zdHRjMGF2VDlqdmpkWVBjOS1XejctVlhRbDBrblE5NW9RbmFoS0p0V2hHaE9WQWZobFdET1JpS0FYWjFzZ1pMVnZHWW9UNG53YUxwR0FpR3p0V2RMd0NrU0EzUFVaTFQyR3oxelc3NF9RTUlDUkh4U2NmZC1yY0hRNzZjN0dxcEJ1Um82ekxSYUhOZjhlWGhBT19fNHNvcVZwNGJEbmNtWXBkMWJiUk90MkNLcUE1R0xkcFdjWnBVUnJtY1pr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pfizer-2027-01-02-002",
+    "date": "2027-01-02",
+    "companies": [
+      "pfizer"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dr P Yogeswaran, Director – PLM Hub, Pfizer - Express Pharma",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWFVX3MzcTlES0stRXJHQ3JQeVRDU1pubkJRQVM2aGtObXFXZ211VWF3MlBVdXBZWVhfVkVpUktZS204WTFldl9jMUlZdjdVY2lxbDVUTFowOFRnd2JyQUM2Q1BJYjdRT3JVcmlGV2",
+    "sources": [
+      {
+        "name": "pfizer",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWFVX3MzcTlES0stRXJHQ3JQeVRDU1pubkJRQVM2aGtObXFXZ211VWF3MlBVdXBZWVhfVkVpUktZS204WTFldl9jMUlZdjdVY2lxbDVUTFowOFRnd2JyQUM2Q1BJYjdRT3JVcmlGV2tzTUhzNTVXYlh6b2diU1hWSDlSR2RoZGVhVDZWWVd3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "sun_pharma-2027-01-01-001",
     "date": "2027-01-01",
     "companies": [
@@ -144,6 +186,70 @@
       {
         "name": "novo_nordisk",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkVvV3NwbHBBcWp2U1U0R0hmRGJJd1ZDSkdXcHJ1NXZXYjlUeENxUmtqMHZ1RnVQOHE1OU9JUDdBNDU1SXIxY01BNXFHLUtDTElFOXZFcGJwYVowQk04cGpCaXJvckVKMVphMEZrVVNTYVA1S2d2RGdJN0pLa0tRN2c1b0I3Y2hsdGFUNzZ3OHhEYXEyWTFnalQzNC1aQjFraGhOd0pRd1RkTzlTY0JObGdTeG96WjR1QkZSZnEtWHc4U2xNc3pZWVQtcTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "roche-2027-01-01-008",
+    "date": "2027-01-01",
+    "companies": [
+      "roche",
+      "lonza"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lonza Group AG Signs Agreement to Acquire Large-Scale Biologics Site in Vacaville (US) from Roche Holding AG Call Transcript - GuruFocus",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE94Y1lkcE5ZSld3RlhOV2kyQnJNSUZ0U3hsZE1PWjlBS1R5Nkl3dzhldFEtNGtDbVBKaDhXSUZON3dyRWp0Yi1aalNpLVVhRDVMdWZBcHE4Sl9LcHp0STlsandVWTZpX2ZNanZ3VQ?oc=",
+    "sources": [
+      {
+        "name": "lonza",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94Y1lkcE5ZSld3RlhOV2kyQnJNSUZ0U3hsZE1PWjlBS1R5Nkl3dzhldFEtNGtDbVBKaDhXSUZON3dyRWp0Yi1aalNpLVVhRDVMdWZBcHE4Sl9LcHp0STlsandVWTZpX2ZNanZ3VQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2027-01-01-009",
+    "date": "2027-01-01",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UnitedHealth Restructures Optum Rx as AstraZeneca Acquires Rhythm Pharmaceuticals and Distributors Face Lawsuit - GeneOnline",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdkRrQkZZWXVDMVRLYUpIdnlJRnRKdnhuQjl2bV9fV0hKNncxZVlFb2kyYzNPcnJXZ2puR3lOVTM2WmVOWFcyVWxFTFBGY0Y5UTctYndpbWZIVlQyY05JampRR2JKOWtPWklXc25qUV",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdkRrQkZZWXVDMVRLYUpIdnlJRnRKdnhuQjl2bV9fV0hKNncxZVlFb2kyYzNPcnJXZ2puR3lOVTM2WmVOWFcyVWxFTFBGY0Y5UTctYndpbWZIVlQyY05JampRR2JKOWtPWklXc25qUVM2dVFKUkc5WmlWcVhDYUgyR0lCMWlzeEtDd3dEVnIxZktSRVlTQ2NJSVlIQW1rb1JSTkxDRjZ5TUpETUFvX3Y4aWNVdmQtSUx2WHhnNG1UN1cxZHEtYWlWNWhrNlpfV0Y4ZGhfY01B?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "novo_nordisk-2027-01-01-010",
+    "date": "2027-01-01",
+    "companies": [
+      "novo_nordisk"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Could Glemway Make Novo Nordisk the Comeback Stock of 2027? - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnZtLXBvZ0FVUjNRdFNITUxqSDdWcG11UEl5cTFmaTUxUHQzcWpTRV9wdDRCNDJhVHI0ZDVJR09SekxKU2l5SzNWTTY4WEhWZHk3djZQSElDN3lQYUZSSXJabm5GWDNaaGRCeUhsdE",
+    "sources": [
+      {
+        "name": "novo_nordisk",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnZtLXBvZ0FVUjNRdFNITUxqSDdWcG11UEl5cTFmaTUxUHQzcWpTRV9wdDRCNDJhVHI0ZDVJR09SekxKU2l5SzNWTTY4WEhWZHk3djZQSElDN3lQYUZSSXJabm5GWDNaaGRCeUhsdE1VY3gtMHpjUTZtenU3U25YZ2ZtWjNJYzhjNlhZ?oc=5",
         "type": "rss"
       }
     ]
@@ -552,6 +658,47 @@
       {
         "name": "pfizer_news",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1R1N3hyTGMtUFdxOU02ZE1neEtmaGlCNjdWdmt1VlBXMm1PSDdBNmE0cmJqd2hKNjhOU2hOR1Q4ZzVDSURzYXo2eHRGbFFzOW12MXBYNkJnaUxHVmxaVllsb2pJWU4xXzIwU3lVeFBuRUQya293eVFfM08tS0tnQ01iMTEtN0h1YkJwWXF3NEJXQmp6SHNaYThmcjJXLXM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "teva-2026-12-31-021",
+    "date": "2026-12-31",
+    "companies": [
+      "teva"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TEVA Price Today: Teva Pharmaceutical Industries Limited Stock Price, Quote & Chart - mexc.co",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UaEZzQzVwcmFwRi00a1BXbjJqY1U0XzlwZ19pVXVZM1ZZc2xSMER6NVNaU3RZZTVsNTF4MDBKYzdyZ0xzakxid2NNTy1mQQ?oc=5\" target=\"_blank\">TEVA Price Today: Tev",
+    "sources": [
+      {
+        "name": "teva",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UaEZzQzVwcmFwRi00a1BXbjJqY1U0XzlwZ19pVXVZM1ZZc2xSMER6NVNaU3RZZTVsNTF4MDBKYzdyZ0xzakxid2NNTy1mQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dr_reddy-2026-12-31-022",
+    "date": "2026-12-31",
+    "companies": [
+      "dr_reddy"
+    ],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "Dr. Reddy's Laboratories (RDY): Dr. Reddy's gets INR 90.9M GST tax penalty order - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlFFYjhScE84QkFDRWs3SURjWHl0V3VWX29MS0dGM3hvX2p0R3RQWjk3TVJXN1NPdWVQMFJ0NGFMRDdtRGVrV2pqeC1TSjZiWU5JeUR2aDU0TVdLVG9wbTBBVlZLT0dhdFdoNENLOG",
+    "sources": [
+      {
+        "name": "dr_reddy",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlFFYjhScE84QkFDRWs3SURjWHl0V3VWX29MS0dGM3hvX2p0R3RQWjk3TVJXN1NPdWVQMFJ0NGFMRDdtRGVrV2pqeC1TSjZiWU5JeUR2aDU0TVdLVG9wbTBBVlZLT0dhdFdoNENLOGhJYlNUeG11eXZ1RUFvTTI4b2VheHZLSDRDVXFWVDd3Wl9PbTVTX0E?oc=5",
         "type": "rss"
       }
     ]
@@ -1285,6 +1432,27 @@
       {
         "name": "fda_drugs",
         "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "astrazeneca-2026-12-30-037",
+    "date": "2026-12-30",
+    "companies": [
+      "astrazeneca"
+    ],
+    "topics": [
+      "drug_approval",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AstraZeneca turns to Israeli biotech in deal worth up to $440m - Jewish News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOMlVnTXJIdnhNN3Q1SlBfX25CUVpTNFRRdFdzZ1IwOTI2V2VtWmxQc0ZabG90eURVc25kV2pySGY5TmtpOVhiSHdzUE9icmhJMnVITDE4ek01ZGo0dVN2QmU0aldGM1pRT01KOWNCTD",
+    "sources": [
+      {
+        "name": "astrazeneca",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMlVnTXJIdnhNN3Q1SlBfX25CUVpTNFRRdFdzZ1IwOTI2V2VtWmxQc0ZabG90eURVc25kV2pySGY5TmtpOVhiSHdzUE9icmhJMnVITDE4ek01ZGo0dVN2QmU0aldGM1pRT01KOWNCTDB5eGNvWXRsejlJUXpwaENfLWFoUlpqQ3lodndSanlOUEVIbGlTUnfSAZsBQVVfeXFMTnVycHhMaUtKaTNNMDMzNXVDdXlrOGs3NHNsVjVDZmFmcHY5V1dHdnNHcGhBQkVSRnhUOVNBZ2VEb0s3WHN2WFkwVDI0aUJZRS1sSW1FcmJqaFpKUUxUblNPNXcxTE1XSl9JcTBEc3htUXNudE5PTm9iSjR6dEVUSC10amRGVUE5SnNhN1FPLVI1V3pUcXFIeGN6UHc?oc=5",
         "type": "rss"
       }
     ]
@@ -3095,6 +3263,24 @@
       {
         "name": "pfizer_news",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXlHVGtBbEpJMWZDdFRWT3JmcENBX0N1Q3hFVm1zYkR0RFdQQTY5ZVI3TGprTkxTSjI1UnBUSmt5dUtZNi1BVm1wZzRKMlhsVWs5S2xkc3FMNVF5Zm5aU1A4elBuYm0yQnVPREIxNmkwcUQ1ZFVKVVFGV05MU0FLZ01Wd1gyVFpFTGhiUER4QXFBZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-054",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "drug_approval"
+    ],
+    "impact": "neutral",
+    "title": "CAH Renews CVS Deal Through 2032: A Boost to Long-Term Stability? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVpxeDhWYmJ4eUN6cnVUUVVOTUNzZUNUc2lnYnpoTnhrNE9lcWJpZ2RsQ0NzV1pfcl9pUGtqdldSNUJ2YXFVcGl3THBoNjFxYTVJOXJaYVYtVElycUlfWWx2UXRNajN0UTlEVnhPVV",
+    "sources": [
+      {
+        "name": "cardinal",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVpxeDhWYmJ4eUN6cnVUUVVOTUNzZUNUc2lnYnpoTnhrNE9lcWJpZ2RsQ0NzV1pfcl9pUGtqdldSNUJ2YXFVcGl3THBoNjFxYTVJOXJaYVYtVElycUlfWWx2UXRNajN0UTlEVnhPVVlLbTNaWGtVNVRYX3NabVhJS2ZfMENGS09BMmswbzBR?oc=5",
         "type": "rss"
       }
     ]

@@ -1,0 +1,136 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T15:14:34.366193Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "sun_pharma-2027-01-02-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Sun Pharmaceutical Updates WINLEVI Prescribing Information for Acne Treatment Effective January 2027 - GeneOnline",
+      "companies": [
+        "sun_pharma"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRE1zdHRjMGF2VDlqdmpkWVBjOS1XejctVlhRbDBrblE5NW9RbmFoS0p0V2hHaE9WQWZobFdET1JpS0FYWjFzZ1pMVnZHWW9UNG53YUxwR0FpR3p0V2RMd0NrU0EzUFVaTFQyR3oxelc3NF9RTUlDUkh4U2NmZC1yY0hRNzZjN0dxcEJ1Um82ekxSYUhOZjhlWGhBT19fNHNvcVZwNGJEbmNtWXBkMWJiUk90MkNLcUE1R0xkcFdjWnBVUnJtY1pr?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "pfizer-2027-01-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Dr P Yogeswaran, Director – PLM Hub, Pfizer - Express Pharma",
+      "companies": [
+        "pfizer"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drug_approval",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWFVX3MzcTlES0stRXJHQ3JQeVRDU1pubkJRQVM2aGtObXFXZ211VWF3MlBVdXBZWVhfVkVpUktZS204WTFldl9jMUlZdjdVY2lxbDVUTFowOFRnd2JyQUM2Q1BJYjdRT3JVcmlGV2tzTUhzNTVXYlh6b2diU1hWSDlSR2RoZGVhVDZWWVd3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drug_approval": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "sun_pharma",
+        "count": 1
+      },
+      {
+        "id": "pfizer",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "drug_approval",
+        "count": 2
+      },
+      {
+        "id": "industry_general",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 431,
+    "dup_title": 311,
+    "too_old": 85,
+    "gate1_blocked": 10,
+    "gate2_blocked": 16,
+    "passed": 9,
+    "pass_rate": "7.5%",
+    "gate2_block_rate": "13.3%",
+    "gate2_samples": [
+      "Debt to assets ratio of Lonza Group AG (GEM) – EURONEXT:1LONN - TradingView",
+      "Lonza Group AG at JPMorgan Healthcare Conference Transcript - GuruFocus",
+      "Lonza Group AG (GEM) Financial Statements – EURONEXT:1LONN - TradingView",
+      "J&J moves forward with $5.5 billion talc settlement - CBS News",
+      "Johnson & Johnson Baby Powder Settlement Reaches $5.5 Billion - Forbes"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為Sun Pharma、輝瑞相關動態：「Sun Pharmaceutical Updates WINLEVI Prescribing Informatio...」。主要關注主題為藥物核准、產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Sun Pharmaceutical Updates WINLEVI Prescribing Information for Acne Treatment...（藥物核准、產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Dr P Yogeswaran, Director – PLM Hub, Pfizer - Express Pharma（藥物核准、產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
